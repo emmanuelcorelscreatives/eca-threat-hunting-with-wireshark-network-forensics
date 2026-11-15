@@ -5,7 +5,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-A-workstation-edge.pcap",
+      "OP-A-workstation-edge.pcap",
       "-Y",
       "smb2",
       "-T",
@@ -26,7 +26,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-A-workstation-edge.pcap",
+      "OP-A-workstation-edge.pcap",
       "-Y",
       "ssh",
       "-T",
@@ -44,7 +44,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-A-workstation-edge.pcap",
+      "OP-A-workstation-edge.pcap",
       "-Y",
       "rdp || rdpudp",
       "-T",
@@ -62,7 +62,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-A-workstation-edge.pcap",
+      "OP-A-workstation-edge.pcap",
       "-Y",
       "tcp.port == 5985 || tcp.port == 5986",
       "-T",
@@ -80,7 +80,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-A-workstation-edge.pcap",
+      "OP-A-workstation-edge.pcap",
       "-Y",
       "_ws.malformed",
       "-T",
@@ -98,7 +98,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-B-server-segment.pcap",
+      "OP-B-server-segment.pcap",
       "-Y",
       "smb2",
       "-T",
@@ -116,7 +116,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-B-server-segment.pcap",
+      "OP-B-server-segment.pcap",
       "-Y",
       "ssh",
       "-T",
@@ -137,7 +137,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-B-server-segment.pcap",
+      "OP-B-server-segment.pcap",
       "-Y",
       "rdp || rdpudp",
       "-T",
@@ -155,7 +155,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-B-server-segment.pcap",
+      "OP-B-server-segment.pcap",
       "-Y",
       "tcp.port == 5985 || tcp.port == 5986",
       "-T",
@@ -173,7 +173,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-B-server-segment.pcap",
+      "OP-B-server-segment.pcap",
       "-Y",
       "_ws.malformed",
       "-T",

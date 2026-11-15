@@ -18,5 +18,4 @@ You will group IPv4 fragments by source, destination, protocol and Identificatio
 
 The next lesson, **Establish the Environment and Asset Roles**, places trustworthy observations in operational context.
 
-### Publication note
-Proposed public location: `materials/stage-6/lesson-6`. This path is not published yet; the downstream publisher must verify it before release.
+Open this downloaded folder at `materials/stage-6/lesson-6` and follow its setup before completing the worksheet.

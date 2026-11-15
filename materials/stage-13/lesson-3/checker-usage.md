@@ -22,4 +22,4 @@ The report's bounded HTTP byte-origin check identifies the captured GET header i
 
 ## Limits
 
-A passing report does not establish real incident provenance, authorization, collector coverage, zero drops, clock accuracy, an application's schedule, process identity, command-and-control, GUI operation, public repository placement, main-visual approval or completed learner homework. Keep the original packet file unchanged when a check fails and inspect the exact input/spec mismatch. Do not edit an expected answer to make a different capture pass. Refer to `native-validation.md` for actual native views and `answer-guide.md` for qualified synthetic results; use a separate source record and worksheet for each authorized-file assessment.
+Keep the original packet file unchanged when a check fails and inspect the exact input/spec mismatch. Do not edit an expected answer to make a different capture pass. Refer to `native-validation.md` for actual native views and `answer-guide.md` for qualified synthetic results; use a separate source record and worksheet for each authorized-file assessment.

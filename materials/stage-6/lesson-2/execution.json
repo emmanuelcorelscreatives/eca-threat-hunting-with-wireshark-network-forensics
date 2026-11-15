@@ -5,7 +5,7 @@
     {
       "name": "properties",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "-c",
         "-u",
         "-a",
@@ -20,7 +20,7 @@
     {
       "name": "conversations",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "synthetic-tcp-evidence.pcapng",
@@ -35,7 +35,7 @@
     {
       "name": "expert",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "synthetic-tcp-evidence.pcapng",
@@ -50,7 +50,7 @@
     {
       "name": "fields",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "synthetic-tcp-evidence.pcapng",
@@ -88,7 +88,7 @@
     {
       "name": "malformed",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "synthetic-tcp-evidence.pcapng",
@@ -106,7 +106,7 @@
     {
       "name": "tcp.analysis.retransmission",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "synthetic-tcp-evidence.pcapng",
@@ -124,7 +124,7 @@
     {
       "name": "tcp.analysis.lost_segment",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "synthetic-tcp-evidence.pcapng",
@@ -142,7 +142,7 @@
     {
       "name": "tcp.analysis.duplicate_ack",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "synthetic-tcp-evidence.pcapng",
@@ -160,7 +160,7 @@
     {
       "name": "tcp.analysis.out_of_order",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "synthetic-tcp-evidence.pcapng",
@@ -178,7 +178,7 @@
     {
       "name": "tcp.analysis.fast_retransmission",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "synthetic-tcp-evidence.pcapng",
@@ -196,7 +196,7 @@
     {
       "name": "tcp.flags.reset-1",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "synthetic-tcp-evidence.pcapng",
@@ -214,7 +214,7 @@
     {
       "name": "combined-filter",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "synthetic-tcp-evidence.pcapng",
         "-Y",

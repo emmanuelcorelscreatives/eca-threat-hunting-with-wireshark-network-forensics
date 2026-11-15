@@ -1,5 +1,4 @@
 {
-  "projectId": "cmuxy27lt009pjkfot4ok0ivs",
   "sourcePcapngSha256": "50ca8dbf6fed032fe6cbdde995bc54c8a1a65d26323fcfaba941174a8a202b5e",
   "actualPlatform": "Ubuntu24.04/Linux isolated native Wireshark4.4.0",
   "liveCaptureStarted": false,
@@ -22,8 +21,12 @@
     },
     {
       "file": "05-properties.png",
-      "sha256": "1ff8aa56c8fb171fd499b74f7c6c5a925db55366805865da54f3a2555ec2b9f9",
-      "action": "Capture File Properties of PCAPNG"
+      "sha256": "b9e208b9d37b1d058e41f1dd3f8fae303ba4472321b290ed4af5a89a21b16850",
+      "action": "Capture File Properties of PCAPNG",
+      "originalScreenshotHashes": {
+        "sha256": "1ff8aa56c8fb171fd499b74f7c6c5a925db55366805865da54f3a2555ec2b9f9"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "file": "04-redirect.png",

@@ -49,7 +49,6 @@ No TLS frames, TLS handshake, encrypted application records, host-file telemetry
 
 An authorized endpoint file/process record would be a different, later request if the question becomes whether the PUT reflects local staging; proxy or storage records might address application handling. Do not report those unsupplied records as findings. Historical-case and Windows claims remain unavailable. The separate controlled TLS/host and native Linux observations below and in native-validation.md complete supplemental practice only.
 
-
 ## Checked supplemental TLS and host-staging answers
 
 The additional capture is an actual loopback collection, not a synthetic TLS handshake. actual-tls-fields.stdout.txt records streams 0, 1, 2 and server port 57371. The clients use ports 47020, 47026, 58416. Both IPs are 127.0.0.1, so ip.src alone does not identify outbound direction. The TLS 1.3 handshake and encrypted records remain visible without keys; TLS record lengths include protocol overhead and cannot establish plaintext file bytes. A legacy ClientHello display label alone is insufficient to select negotiated TLS version.
@@ -57,7 +56,6 @@ The additional capture is an actual loopback collection, not a synthetic TLS han
 The actual host log records a 164-byte source copied into staged.bin, both hash 3acbd74955ddb5ba64b30699adcc635f3abd4b99af07d658a9f9acedc3ea393b. It then reads [0,52), [52,104), [104,156), sending 52 bytes per connection. Each server-received slice matches its client-read slice hash; total observed receive is 156 bytes and 8 bytes remain unsent. The concatenation hash 78db0139ce3386568948b26ee0ac3ad14e00982f6207ce6c5bac92f964ccfebd differs from the complete file hash. The receiver tls field is null after shutdown; it is not a negotiated-version observation. Client logs report TLSv1.3. Host copy/read/send/receive events establish the controlled workflow; packets alone cannot reveal the staged path or exact plaintext slices.
 
 About one second and three seconds separate client read starts. This compressed lab timeline does not establish low-rate behavior over hours or any actual off-hours policy. The original fixture separately supplies the long sparse timeline. Benign synchronization and maintenance remain competing explanations in an unknown case. Host instrumentation here proves only this harmless author experiment, not the original case or a learner's own work.
-
 
 Host log nanosecond times below are quoted directly from raw JSON integer tokens with decimal integer arithmetic, preserving all digits. JavaScript Number parsing rounds19-digit Unix nanoseconds and must not be used for exact timestamp transcription.
 

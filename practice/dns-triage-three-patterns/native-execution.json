@@ -1,7 +1,6 @@
 {
   "at": "2026-11-12T07:05:20.421176+00:00",
-  "projectId": "cmuxy27i9008vjkfoq97eq50b",
-  "sourceCapturePath": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/dns-case-materials-20261112T0800Z/kit/practice.pcap",
+  "sourceCapturePath": "practice.pcap",
   "sourceCaptureSha256": "26bba345bacf2df2245c46032dbb0e020816af8b790e204463ef65d76e323ca4",
   "sourcePreserved": true,
   "liveCaptureStarted": false,
@@ -85,5 +84,5 @@
       ]
     }
   ],
-  "scope": "Raw evidence only; independent review required."
+  "scope": "Historical GUI observations of the earlier fixed-direction Ethernet model; sourceCaptureSha256 identifies that original capture. DNS event bytes/frame citations unchanged; not a GUI run of the corrected capture."
 }

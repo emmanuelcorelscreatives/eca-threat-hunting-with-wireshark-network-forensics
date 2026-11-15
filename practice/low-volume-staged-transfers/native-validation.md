@@ -1,6 +1,6 @@
 # Native Linux evidence map
 
-These are actual Ubuntu 24.04.5 LTS native Qt Wireshark 4.4.0 observations in isolated Xvfb sessions with fresh profiles. All source PCAP bytes were preserved; opening a saved capture did not start a live capture. Source SHA-256 and exact PNG SHA-256 are in the native receipt JSON files. The original 34-frame synthetic capture and actual loopback TLS capture remain distinct. This is not Windows evidence or main-video visual approval.
+These are actual Ubuntu 24.04.5 LTS native Qt Wireshark 4.4.0 observations in isolated Xvfb sessions with fresh profiles. All source PCAP bytes were preserved; opening a saved capture did not start a live capture. Source SHA-256 and exact PNG SHA-256 are in the native receipt JSON files. The original 34-frame synthetic capture and actual loopback TLS capture remain distinct. This is not Windows evidence.
 
 For practice.pcap: native-v3-00-full.png shows the full packet list. native-v3-01-date-local.png shows the Date and Time of Day display; native-v3-02-time-menu.png shows its checked radio selection. The process zone was UTC, as recorded by the collection environment and host OS receipt. native-v3-03-properties.png shows the34frames and first/last times. This native4.4 classic-PCAP reader reports length2569bytes,16below the actual2585filesystem bytes; this UI accounting is distinct from2017packet bytes. Do not treat the summary counter as a file hash or alter the capture.
 

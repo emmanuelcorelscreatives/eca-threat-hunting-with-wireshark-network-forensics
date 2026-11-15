@@ -9,6 +9,5 @@
   "returnPath": "not independently measured; no response captured is not no response sent",
   "clockOffset": "unverified; packet timestamps are fixture design",
   "addressMapping": "not supplied",
-  "approval": "not supplied",
   "originalDraftAddressReconciliation": "10.77.10.* ->192.0.2.*, 10.77.20.* ->198.51.100.*, 10.77.30.* ->203.0.113.*. No original case evidence."
 }

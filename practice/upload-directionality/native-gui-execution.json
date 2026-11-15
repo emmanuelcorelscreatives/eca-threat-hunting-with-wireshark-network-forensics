@@ -32,6 +32,5 @@
     }
   ],
   "sourceCapturesPreserved": true,
-  "independentApproval": "See native-independent-approvals.json after review",
   "failedRawAttemptsRetainedOutsideKit": true
 }

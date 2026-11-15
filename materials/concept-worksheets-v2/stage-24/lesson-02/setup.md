@@ -1,6 +1,6 @@
 # Setup
 
-**Status:** Draft supporting artifact for separate review; not visual approval. It contains no case evidence or finding.
+**Exercise type:** Supplemental concept practice.
 
 **Downloads:** `setup.md`, `worksheet.md`, and `answer-guide.md`. No shared dataset, capture, credential, or external setup file is required. The verified six-packet DNS fixture is supplemental, not an input.
 

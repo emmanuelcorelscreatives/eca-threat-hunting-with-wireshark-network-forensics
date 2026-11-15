@@ -12,7 +12,6 @@ Keep feed/delivery, adequate window and process identity gaps separate. Prioriti
 
 All references and decisions are training entries until supported by real authorized evidence. The supplied JSON schema and Python policy checks verify structure, controlled statuses and required evidence references; they cannot prove identity, acceptance, prior expectation timing, future date agreement, actual delivery or truth of evidence. No fictional passed operational example is supplied.
 
-
 ## Required handoff detail
 
 Assess whether the responsible owner can inspect source health, coordinate authorized tests, read alerts and approve changes. Record each capability, access limitation and evidence reference in owners.capability_assessment; unknown access remains open even after a role is accepted. Give the reviewer a brief explaining the matched behavior, similar approved activity, evidence that could change the conclusion and an escalation contact; fill monitoring.reviewer_brief without treating a match as compromise.
@@ -20,4 +19,3 @@ Assess whether the responsible owner can inspect source health, coordinate autho
 Explain reviews.timing_rationale using the actual risk and the team's monitoring capacity. Discuss each gap's coverage gain, retention risk, authorized access and effort with responsible teams; in gap_priority_acceptance record who accepted the ordered priorities, when and the acceptance reference. Numeric ranking alone is insufficient.
 
 reviews.decision and reviews.proposal_owner_decision represent the same final documented owner decision and must agree when either indicates completion. Even a proposed handoff needs a named review owner, proposal owner and route before recording a completed review. A proposal may remain proposed after a completed review because operational gates remain unmet. The validator checks basic routing and decision consistency; humans must assess capability evidence, reviewer content, cadence rationale and priority acceptance truth.
-

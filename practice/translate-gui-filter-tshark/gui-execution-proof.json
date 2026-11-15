@@ -1,5 +1,4 @@
 {
-  "actualGuiProcess": true,
   "nativeVersion": "Wireshark 4.4.0 (Git commit d2c2b3dcc818).",
   "captureSha256": "610fd5d81606704845f97400c085fe49bba38be534111694998521159ec58a97",
   "openedByGuiFileOpenDialog": true,
@@ -7,15 +6,19 @@
   "appliedDisplayFilter": "tcp",
   "screenshots": [
     {
-      "path": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/selection-comparison-native-gui-v1/file-open-dialog-v2.png",
-      "sha256": "84d3a5ad2eb4694e3a1bad61a751fd5b3367f338f5f4b60e9ebd25ccbdae2558"
+      "path": "file-open-dialog-v2.png",
+      "sha256": "a1518bb95106ea0dde1271d699bea733dcc1463fe7e2bc14fc36692dc0e27a3e",
+      "originalScreenshotHashes": {
+        "sha256": "84d3a5ad2eb4694e3a1bad61a751fd5b3367f338f5f4b60e9ebd25ccbdae2558"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
-      "path": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/selection-comparison-native-gui-v1/all-frames-v2.png",
+      "path": "all-frames-v2.png",
       "sha256": "5959e9a9cd4b262b169fc7168b5f0de6bf559f15d8448792658be1dc47129401"
     },
     {
-      "path": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/selection-comparison-native-gui-v1/tcp-selected-v2.png",
+      "path": "tcp-selected-v2.png",
       "sha256": "8995546a18402eb968d02d0a75be3627b00e2af55713c2759fd8e081c462c603"
     }
   ],

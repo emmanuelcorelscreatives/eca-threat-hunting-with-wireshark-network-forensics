@@ -4,6 +4,5 @@
   "hostEventsSha256": "191c4e71dc7210a010015875aaae4c1e40045b1936168b7a4b79c299120f2736",
   "realCollection": true,
   "loopbackOnly": true,
-  "privateKeysOmitted": true,
-  "collectionCode": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/build-low-volume-actual-v1.py"
+  "privateKeysOmitted": true
 }

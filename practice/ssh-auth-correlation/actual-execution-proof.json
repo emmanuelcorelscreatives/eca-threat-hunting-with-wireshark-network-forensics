@@ -1,6 +1,5 @@
 {
   "at": "2026-11-12T01:48:43.039355+00:00",
-  "projectId": "cmuxy28hw00hdjkfod8r3uvbo",
   "syntheticTrainingAliases": true,
   "actualControlledSshSession": true,
   "rawCaptureSha256": "5a936758971df135ef1491e4bdd9c9cd94eacca0459d88a4d5b65ba270090899",
@@ -32,10 +31,10 @@
     {
       "name": "decoded-frames",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/controlled-ssh-correlation-v1/public-fixture-v1/ssh-auth-practice.pcap",
+        "ssh-auth-practice.pcap",
         "-o",
         "ip.check_checksum:TRUE",
         "-o",
@@ -80,10 +79,10 @@
     {
       "name": "ssh-frames",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/controlled-ssh-correlation-v1/public-fixture-v1/ssh-auth-practice.pcap",
+        "ssh-auth-practice.pcap",
         "-Y",
         "ssh",
         "-T",
@@ -98,10 +97,10 @@
     {
       "name": "protocol-hierarchy",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/controlled-ssh-correlation-v1/public-fixture-v1/ssh-auth-practice.pcap",
+        "ssh-auth-practice.pcap",
         "-q",
         "-z",
         "io,phs"
@@ -113,10 +112,10 @@
     {
       "name": "tcp-conversations",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/controlled-ssh-correlation-v1/public-fixture-v1/ssh-auth-practice.pcap",
+        "ssh-auth-practice.pcap",
         "-q",
         "-z",
         "conv,tcp"
@@ -128,14 +127,13 @@
     {
       "name": "capture-info",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/controlled-ssh-correlation-v1/public-fixture-v1/ssh-auth-practice.pcap"
+        "capinfos",
+        "ssh-auth-practice.pcap"
       ],
       "exitCode": 0,
       "stdoutSha256": "fb907b02004d19e37149c66065e9779f63ce924b6949f4f0c121173a29e39833",
       "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     }
   ],
-  "privateKeysExcluded": true,
-  "materialApproved": false
+  "privateKeysExcluded": true
 }

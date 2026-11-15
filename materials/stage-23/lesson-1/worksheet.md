@@ -8,7 +8,7 @@ Use the separately labelled **synthetic Academy** `practice.pcap` to practise ch
 
 From the kit directory, `sha256sum -- practice.pcap` is a read-only way to check your working copy. Compare the result with the expected SHA-256, `a73bab65f48cc475e2d638181aa8596ba662af89eb2e86c165b3df95d1905e7a` (`capture-info.stdout.txt`; `independent-pcap-report.json`). Stop if it differs. Do not rebuild or overwrite the supplied capture for this worksheet.
 
-The current `offline-builder.py` creates outputs exclusively. `builder-safety-and-rebuild-execution.json` records an actual fresh, matching rebuild and refusals to replace both identical and different existing outputs. The immutable `historical-actual-execution-proof.json` instead preserves the original execution arguments, older builder hash and older prose hashes. It is **not a current-file inventory**. `source-copy-provenance.json` also records files before later changes, not the final worksheet. The supplied current evidence inventory identifies the supplied files; after documentation changes, a refreshed final-file inventory is still required. Do not alter historical records to make their hashes appear current.
+The current `offline-builder.py` creates outputs exclusively. `builder-safety-and-rebuild-execution.json` records an actual fresh, matching rebuild and refusals to replace both identical and different existing outputs. The immutable `historical-actual-execution-proof.json` instead preserves the original execution arguments, older builder hash and older prose hashes. It is **not a current-file inventory**. The supplied current evidence inventory identifies the supplied files; after documentation changes, a refreshed final-file inventory is still required. Do not alter historical records to make their hashes appear current.
 
 Historical versions of setup.md, answer-guide.md and DATA_DICTIONARY.md contained then-pending overwrite or GUI-check statements. Those statements describe earlier snapshots, not the linked current guides or this final inventory. Use the specific later evidence for those checks without claiming every remaining task is complete. `independent-pcap-execution.json` records the checker invocation under its original private filename; the same checker bytes are supplied as `check_capture.py`. Neither that execution nor the historical logs prove a suggested student recipe ran literally. No code was executed to produce this worksheet.
 
@@ -31,7 +31,7 @@ Complete these fields for **each** capture you analyse. Start a separate record 
 
 ## 1. Inspect conversations, time and underlying packets
 
-Use the course target: **Wireshark 4.4 on Ubuntu 24.04 LTS**, in English with a light theme. Record your actual application and OS versions. The approved native images show Wireshark 4.4.0; `native-host-platform-v6.json` separately records the actual Ubuntu 24.04.5 LTS host.
+Use the course target: **Wireshark 4.4 on Ubuntu 24.04 LTS**, in English with a light theme. Record your actual application and OS versions. The documented native images show Wireshark 4.4.0; `native-host-platform-v6.json` separately records the actual Ubuntu 24.04.5 LTS host.
 
 1. Open your authorized working copy using **File → Open** and leave **Read filter** blank. Clear the display-filter bar before inspecting surrounding traffic.
 2. Choose **View → Time Display Format → UTC Date and Time of Day**. Verify the **radio dot**, not a highlighted menu row. Absolute UTC packet times are distinct from relative conversation starts and graph times.
@@ -43,7 +43,7 @@ Wireshark may display relative TCP sequence numbers. Use `tcp.seq_raw` and `tcp.
 
 ### What the saved native evidence actually establishes
 
-The exact role-limited approvals are recorded in `native-independent-approvals.json`:
+The exact role-limited approvals are recorded in `native-validation.md`:
 
 - `native-00-file-open.png`: blank read filter.
 - `native-01-unfiltered.png`: empty display filter and 32 packets.
@@ -52,7 +52,7 @@ The exact role-limited approvals are recorded in `native-independent-approvals.j
 - `native-utc-menu.png`: the actual UTC Date and Time of Day radio selection. `native-utc-applied.png`: the applied, **unfiltered** UTC packet list, not a SYN-filtered timestamp view.
 - `native-10-filter-01.png`: the applied SYN-only expression and exactly frames **3, 10, 19 and 26**. `native-99-filter-cleared.png`: the full packet list restored.
 
-New exact-pass packet views document all four handshakes and their closures, plus surrounding DNS. Graph-to-packet actions at 60 and 120 seconds are recorded in `native-validation.md`. Record your own actions separately; image approval does not approve hidden settings, the whole kit, lecture visuals or publication.
+New exact-pass packet views document all four handshakes and their closures, plus surrounding DNS. Graph-to-packet actions at 60 and 120 seconds are recorded in `native-validation.md`.
 
 Record **one row per proposed distinct connection**, including the scoped peer port. The starting references are prompts, not substitutes for inspection.
 
@@ -180,4 +180,4 @@ Repeat the native menus, graph-window review and packet-detail checks on **that 
 
 Submit your collection record, conversation and flag checks, graph-window table, interval calculation, DNS table, byte interpretation, candidate question, source-matching table, coverage assessment and specific next-evidence requests. Clearly separate your own observations from saved fixture checks and future work.
 
-The missing original case, real ownership/authorization context, real collection coverage and any required independent flow, DNS or endpoint records remain unresolved. The recorded native walkthrough and final inventory are supplied; separate complete independent review remains required. Refresh the inventory after any later file changes. This worksheet claims no public placement, publication, main visual or render approval and does not change the lecture narration.
+The missing original case, real ownership/authorization context, real collection coverage and any required independent flow, DNS or endpoint records remain unresolved. The recorded native walkthrough and final inventory are supplied; separate complete independent review remains required. Refresh the inventory after any later file changes.

@@ -19,7 +19,6 @@
 
 For comparison, imagine two work-shift-long captures: a peer appearing only briefly in one and separate contacts recurring in another. Explain why the second deserves packet and schedule checks, yet neither the long window nor outbound byte totals proves confirmed loss. The next lesson is *Measure Bytes Without Double Counting*; do not pre-empt it by treating frame-byte sums as unique transferred-file sizes.
 
-
 ## Additional real encrypted-flow and staging lab
 
 8. Open actual-tls-staging.pcap. Record its distinct SHA-256 and compare the three tcp.stream IDs and port pairs in actual-tls-fields.stdout.txt. Which endpoints are clients and server when both addresses are 127.0.0.1? Inspect TLS handshake and encrypted records; explain why visible record lengths are not plaintext file byte counts. Do not infer encryption from a TCP handshake alone.

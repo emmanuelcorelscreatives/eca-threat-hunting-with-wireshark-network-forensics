@@ -1,5 +1,4 @@
 {
-  "projectId": "cmuxy282e00dpjkfokyfw5fpt",
   "scope": "Separate actual controlled Academy loopback h2/TLS1.3 and h3/QUIC v1 sessions. Not original lesson case evidence. Captured both directions on Linux loopback interface lo.",
   "captureSha256": "2e14c980c3e861338945dda8050274e8b430321220a5bfc5ed9d42186bedbc28",
   "keylogSha256": "8bffa68249001cc9b35b827aa6b44b0d9a40b41c8ce5371511afd642fe87bdc0",

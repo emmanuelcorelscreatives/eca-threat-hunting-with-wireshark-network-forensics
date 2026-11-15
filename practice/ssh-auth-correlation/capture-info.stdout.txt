@@ -1,4 +1,4 @@
-File name:           /var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/controlled-ssh-correlation-v1/public-fixture-v1/ssh-auth-practice.pcap
+File name:           ssh-auth-practice.pcap
 File type:           Wireshark/tcpdump/... - pcap
 File encapsulation:  Ethernet
 File timestamp precision:  microseconds (6)

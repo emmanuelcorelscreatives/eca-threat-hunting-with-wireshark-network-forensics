@@ -42,7 +42,7 @@ These are learner reproduction commands, not a claim of new execution. Existing 
 ```sh
 for phase in pre post; do
   tshark -r scratch/${phase}_action-working.pcap -o tcp.check_checksum:TRUE -o udp.check_checksum:TRUE -o ip.check_checksum:TRUE -T fields -E header=y -E separator=, -e frame.number -e frame.time_epoch -e ip.src -e ip.dst -e tcp.srcport -e tcp.dstport -e tcp.flags -e tcp.seq_raw -e tcp.ack_raw -e tcp.len -e tcp.payload -e udp.srcport -e udp.dstport -e ip.checksum.status -e tcp.checksum.status -e udp.checksum.status > scratch/${phase}-decoded.csv
-  tshark -r scratch/${phase}_action-working.pcap -Y '_ws.malformed || ip.checksum.status == 0 || tcp.checksum.status == 0 || udp.checksum.status == 0' -T fields -e frame.number > scratch/${phase}-bad-frames.txt
+  tshark -r scratch/${phase}_action-working.pcap -o tcp.check_checksum:TRUE -o udp.check_checksum:TRUE -o ip.check_checksum:TRUE -Y '_ws.malformed || ip.checksum.status == 0 || tcp.checksum.status == 0 || udp.checksum.status == 0' -T fields -e frame.number > scratch/${phase}-bad-frames.txt
   tshark -r scratch/${phase}_action-working.pcap -q -z conv,tcp > scratch/${phase}-conversations.txt
 done
 ```

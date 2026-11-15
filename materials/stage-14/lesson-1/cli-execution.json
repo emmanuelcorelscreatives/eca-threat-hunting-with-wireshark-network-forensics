@@ -3,7 +3,7 @@
     "output": "capinfos.txt",
     "command": [
       "capinfos",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/tls-visible-owned-materials-v1/kit/fixtures/tls13-visible-handshake-supplemental.pcapng"
+      "tls13-visible-handshake-supplemental.pcapng"
     ],
     "exit": 0,
     "sha256": "4caa85b0c1e9fbf2a552ee87f3271d44421c8866537d032ec0bcec538bbfb8ba"
@@ -13,7 +13,7 @@
     "command": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/tls-visible-owned-materials-v1/kit/fixtures/tls13-visible-handshake-supplemental.pcapng",
+      "tls13-visible-handshake-supplemental.pcapng",
       "-Y",
       "tls.handshake.type == 1 || tls.handshake.type == 2",
       "-T",
@@ -51,7 +51,7 @@
     "command": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/tls-visible-owned-materials-v1/kit/fixtures/tls13-visible-handshake-supplemental.pcapng",
+      "tls13-visible-handshake-supplemental.pcapng",
       "-Y",
       "tls.record.content_type == 23",
       "-T",
@@ -73,7 +73,7 @@
     "command": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/tls-visible-owned-materials-v1/kit/fixtures/tls13-visible-handshake-supplemental.pcapng",
+      "tls13-visible-handshake-supplemental.pcapng",
       "-V"
     ],
     "exit": 0,
@@ -84,7 +84,7 @@
     "command": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/tls-visible-owned-materials-v1/kit/fixtures/tls13-visible-handshake-supplemental.pcapng",
+      "tls13-visible-handshake-supplemental.pcapng",
       "-T",
       "fields",
       "-E",

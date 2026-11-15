@@ -4,13 +4,13 @@
   "profileSha256": "a3d8dfb00a69eb89046d21dbb0260fc193f3569372ada8bdb7cff67cb770a4c4",
   "environment": {
     "TZ": "UTC",
-    "WIRESHARK_CONFIG_DIR": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/verify-automation-materials-v1/kit-v2/config"
+    "WIRESHARK_CONFIG_DIR": "config"
   },
   "runs": [
     {
       "name": "a-all",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -58,7 +58,7 @@
     {
       "name": "a-dns",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -108,7 +108,7 @@
     {
       "name": "a-http",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -158,7 +158,7 @@
     {
       "name": "a-response",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -208,7 +208,7 @@
     {
       "name": "b-all",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -256,7 +256,7 @@
     {
       "name": "b-dns",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -306,7 +306,7 @@
     {
       "name": "b-http",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -356,7 +356,7 @@
     {
       "name": "b-response",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",

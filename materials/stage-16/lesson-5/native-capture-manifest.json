@@ -1,5 +1,4 @@
 {
-  "actualGuiProcess": true,
   "platform": "Ubuntu native Linux Wireshark4.4.0 isolated Xvfb",
   "captureSha256": "e877752e81975be02c15f3e3bb5b7d55d7ddb1c64dc2a2bbadc4a60016e22169",
   "records": [

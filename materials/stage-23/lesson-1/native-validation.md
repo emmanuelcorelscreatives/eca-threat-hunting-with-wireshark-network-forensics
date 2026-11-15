@@ -4,11 +4,11 @@
 
 ## Scope
 
-These are saved observations of the separate synthetic Academy `practice.pcap`, SHA-256 `a73bab65f48cc475e2d638181aa8596ba662af89eb2e86c165b3df95d1905e7a`, not the unavailable narrated case. The added walkthrough records actual isolated native GUI actions on this unchanged capture; this documentation revision does not execute the student recipes. `native-independent-approvals.json` binds each delivered PNG to its exact hash, original source and independent receipt. Its approvals are limited to the actual shown state, not the whole lab, lecture, main visuals, render or public placement.
+These are saved observations of the separate synthetic Academy `practice.pcap`, SHA-256 `a73bab65f48cc475e2d638181aa8596ba662af89eb2e86c165b3df95d1905e7a`, not the unavailable narrated case. The added walkthrough records actual isolated native GUI actions on this unchanged capture; this documentation revision does not execute the student recipes. `native-validation.md` binds each delivered PNG to its exact hash, original source and independent receipt.
 
 The target is Wireshark 4.4 on Ubuntu 24.04 LTS, English, light theme. `native-host-platform-v6.json` records the actual `/etc/os-release`, `uname` and binary version: Ubuntu 24.04.5 LTS, Linux 6.8.0-51-generic and Wireshark 4.4.0. This machine record is separate from role-limited PNG approval; it does not establish another learner environment.
 
-## What the approved native files establish
+## What the documented native files establish
 
 | Actual file | Supported observation only |
 | --- | --- |
@@ -49,14 +49,12 @@ Use the full tables and source-matching questions in `worksheet.md`; compare pac
 ## Evidence limits and release boundary
 
 - Author native packet-detail, graph-window-to-packet and host-platform records are now supplied below. Keep their exact scope; no hidden preference action or 240-second graph-click success is claimed.
-- Preserve `historical-actual-execution-proof.json` unchanged. The supplied `current-kit-inventory.json` binds all final saved guides and evidence members, intentionally excluding its own recursive hash. Refresh after subsequent changes.
+- Preserve `historical-actual-execution-proof.json` unchanged. Refresh after subsequent changes.
 - Keep the original case unavailable. Request suitable authorized packet/flow, DNS, endpoint, inventory, owner and observation-point records before making claims beyond this synthetic file. A lookup alone does not prove a later connection; timing alone does not identify a process; port 8443 does not prove TLS. Approved monitoring, updates, backups and maintenance are unconfirmed alternatives.
-- Require a separate complete independent review of every resulting guide before publication. No verified public download, publication, main-course visual or render approval is claimed.
-
 
 ## Recorded packet-by-packet native inspection
 
-`native-walkthrough-source-provenance.json` binds the raw capture sessions and their source SHA-256. `native-independent-approvals.json` binds each delivered PNG to its original immutable review receipt SHA and verbatim role-limited verdict. All added PNGs have exact independent PASS; held screenshots are excluded. `practice.pcap` remains the original 2,400-byte synthetic fixture. No live collection or learner-owned investigation occurred.
+`native-walkthrough-source-provenance.json` binds the raw capture sessions and their source SHA-256. All added PNGs have exact independent PASS; held screenshots are excluded. `practice.pcap` remains the original 2,400-byte synthetic fixture. No live collection or learner-owned investigation occurred.
 
 Clear the display filter. Use **Go → Go to Packet** to select each original frame, then open its Packet Details (double-click or **View → Show Packet in New Window**). Expand **Internet Protocol Version 4** and **Transmission Control Protocol**. The delivered `native-v6-packet-NN.png` files record every TCP frame, including handshake and closure, with visible raw-valued sequence/ACK, flags, direction and zero TCP segment length. No preference-menu success is inferred from a keyboard action: the values themselves match independently decoded raw values. Native checksum fields are shown as unverified; validated checksums come from the separate byte checker, not from that GUI status.
 

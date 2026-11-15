@@ -1,10 +1,9 @@
 {
-  "projectId": "cmuxy27c1007djkfonbuwm6sd",
   "commands": [
     {
       "name": "tshark-version",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-v"
       ],
       "exitCode": 0
@@ -12,7 +11,7 @@
     {
       "name": "capinfos-version",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "-v"
       ],
       "exitCode": 0
@@ -21,11 +20,11 @@
       "name": "build-a",
       "argv": [
         "python3",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/academy-offline-builder.py",
+        "academy-offline-builder.py",
         "--spec",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/source-a.json",
+        "source-a.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/source-a.pcap"
+        "source-a.pcap"
       ],
       "exitCode": 0
     },
@@ -33,49 +32,49 @@
       "name": "rebuild-a",
       "argv": [
         "python3",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/academy-offline-builder.py",
+        "academy-offline-builder.py",
         "--spec",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/source-a.json",
+        "source-a.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/rebuild-a.pcap"
+        "rebuild-a.pcap"
       ],
       "exitCode": 0
     },
     {
       "name": "convert-a",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/editcap",
+        "editcap",
         "-F",
         "pcapng",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/source-a.pcap",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/original-a.pcapng"
+        "source-a.pcap",
+        "original-a.pcapng"
       ],
       "exitCode": 0
     },
     {
       "name": "hash-original-a",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "-H",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/original-a.pcapng"
+        "original-a.pcapng"
       ],
       "exitCode": 0
     },
     {
       "name": "hash-working-a",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "-H",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/working-a.pcapng"
+        "working-a.pcapng"
       ],
       "exitCode": 0
     },
     {
       "name": "summary-a",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/working-a.pcapng",
+        "working-a.pcapng",
         "-C",
         "Default",
         "-n",
@@ -92,9 +91,9 @@
     {
       "name": "scoped-a",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/working-a.pcapng",
+        "working-a.pcapng",
         "-C",
         "Default",
         "-n",
@@ -111,9 +110,9 @@
     {
       "name": "Y-alone-a",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/working-a.pcapng",
+        "working-a.pcapng",
         "-C",
         "Default",
         "-n",
@@ -132,9 +131,9 @@
     {
       "name": "fields-a",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/working-a.pcapng",
+        "working-a.pcapng",
         "-C",
         "Default",
         "-n",
@@ -190,9 +189,9 @@
     {
       "name": "malformed-a",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/working-a.pcapng",
+        "working-a.pcapng",
         "-C",
         "Default",
         "-n",
@@ -209,11 +208,11 @@
       "name": "build-b",
       "argv": [
         "python3",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/academy-offline-builder.py",
+        "academy-offline-builder.py",
         "--spec",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/source-b.json",
+        "source-b.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/source-b.pcap"
+        "source-b.pcap"
       ],
       "exitCode": 0
     },
@@ -221,49 +220,49 @@
       "name": "rebuild-b",
       "argv": [
         "python3",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/academy-offline-builder.py",
+        "academy-offline-builder.py",
         "--spec",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/source-b.json",
+        "source-b.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/rebuild-b.pcap"
+        "rebuild-b.pcap"
       ],
       "exitCode": 0
     },
     {
       "name": "convert-b",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/editcap",
+        "editcap",
         "-F",
         "pcapng",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/source-b.pcap",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/original-b.pcapng"
+        "source-b.pcap",
+        "original-b.pcapng"
       ],
       "exitCode": 0
     },
     {
       "name": "hash-original-b",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "-H",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/original-b.pcapng"
+        "original-b.pcapng"
       ],
       "exitCode": 0
     },
     {
       "name": "hash-working-b",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "-H",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/working-b.pcapng"
+        "working-b.pcapng"
       ],
       "exitCode": 0
     },
     {
       "name": "summary-b",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/working-b.pcapng",
+        "working-b.pcapng",
         "-C",
         "Default",
         "-n",
@@ -280,9 +279,9 @@
     {
       "name": "scoped-b",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/working-b.pcapng",
+        "working-b.pcapng",
         "-C",
         "Default",
         "-n",
@@ -299,9 +298,9 @@
     {
       "name": "Y-alone-b",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/working-b.pcapng",
+        "working-b.pcapng",
         "-C",
         "Default",
         "-n",
@@ -320,9 +319,9 @@
     {
       "name": "fields-b",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/working-b.pcapng",
+        "working-b.pcapng",
         "-C",
         "Default",
         "-n",
@@ -378,9 +377,9 @@
     {
       "name": "malformed-b",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/working-b.pcapng",
+        "working-b.pcapng",
         "-C",
         "Default",
         "-n",
@@ -397,11 +396,11 @@
       "name": "build-c",
       "argv": [
         "python3",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/academy-offline-builder.py",
+        "academy-offline-builder.py",
         "--spec",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/source-c.json",
+        "source-c.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/source-c.pcap"
+        "source-c.pcap"
       ],
       "exitCode": 0
     },
@@ -409,49 +408,49 @@
       "name": "rebuild-c",
       "argv": [
         "python3",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/academy-offline-builder.py",
+        "academy-offline-builder.py",
         "--spec",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/source-c.json",
+        "source-c.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/rebuild-c.pcap"
+        "rebuild-c.pcap"
       ],
       "exitCode": 0
     },
     {
       "name": "convert-c",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/editcap",
+        "editcap",
         "-F",
         "pcapng",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/source-c.pcap",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/original-c.pcapng"
+        "source-c.pcap",
+        "original-c.pcapng"
       ],
       "exitCode": 0
     },
     {
       "name": "hash-original-c",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "-H",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/original-c.pcapng"
+        "original-c.pcapng"
       ],
       "exitCode": 0
     },
     {
       "name": "hash-working-c",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "-H",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/working-c.pcapng"
+        "working-c.pcapng"
       ],
       "exitCode": 0
     },
     {
       "name": "summary-c",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/working-c.pcapng",
+        "working-c.pcapng",
         "-C",
         "Default",
         "-n",
@@ -468,9 +467,9 @@
     {
       "name": "scoped-c",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/working-c.pcapng",
+        "working-c.pcapng",
         "-C",
         "Default",
         "-n",
@@ -487,9 +486,9 @@
     {
       "name": "Y-alone-c",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/working-c.pcapng",
+        "working-c.pcapng",
         "-C",
         "Default",
         "-n",
@@ -508,9 +507,9 @@
     {
       "name": "fields-c",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/working-c.pcapng",
+        "working-c.pcapng",
         "-C",
         "Default",
         "-n",
@@ -566,9 +565,9 @@
     {
       "name": "malformed-c",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage8l3-v1/kit/working-c.pcapng",
+        "working-c.pcapng",
         "-C",
         "Default",
         "-n",

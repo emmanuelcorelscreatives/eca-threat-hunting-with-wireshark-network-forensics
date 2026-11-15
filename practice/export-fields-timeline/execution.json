@@ -1,6 +1,5 @@
 {
   "actualPlatform": "Ubuntu 24.04 Linux",
-  "sourceLectureChanged": false,
   "synthetic": true,
   "captures": {
     "practice.pcap": "1134d823fa04606322a0136ea80914935c76a3e8ae89786a4aa9bc5c9ff943e8",
@@ -16,7 +15,7 @@
         "--spec",
         "dns-baseline-spec.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/export-fields-timeline-completion-v1/rebuild/practice.pcap"
+        "practice.pcap"
       ],
       "exitCode": 0,
       "stdoutSha256": "36ae1d350c783417c70e1f85852f25f65f2e6a32b291ee27047014029d950bac",
@@ -30,7 +29,7 @@
         "--spec",
         "dns-baseline-spec.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/export-fields-timeline-completion-v1/rebuild/practice.pcap"
+        "practice.pcap"
       ],
       "exitCode": 1,
       "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -44,7 +43,7 @@
         "--spec",
         "repeated-a-spec.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/export-fields-timeline-completion-v1/rebuild/repeated-a.pcap"
+        "repeated-a.pcap"
       ],
       "exitCode": 0,
       "stdoutSha256": "6d03600b29411e91296e8269494e08a46c84b322693aee41adb5796eb46dc1bc",
@@ -58,7 +57,7 @@
         "--spec",
         "repeated-a-spec.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/export-fields-timeline-completion-v1/rebuild/repeated-a.pcap"
+        "repeated-a.pcap"
       ],
       "exitCode": 1,
       "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -79,7 +78,7 @@
     {
       "name": "tshark-version",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-v"
       ],
       "exitCode": 0,
@@ -89,7 +88,7 @@
     {
       "name": "field-registry",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-G",
         "fields"
       ],
@@ -100,7 +99,7 @@
     {
       "name": "timeline",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "working-copy.pcap",
         "-Y",
@@ -137,7 +136,7 @@
     {
       "name": "repeated-all",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "repeated-a.pcap",
         "-Y",
@@ -174,7 +173,7 @@
     {
       "name": "repeated-first",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "repeated-a.pcap",
         "-Y",
@@ -211,7 +210,7 @@
     {
       "name": "repeated-last",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "repeated-a.pcap",
         "-Y",
@@ -248,7 +247,7 @@
     {
       "name": "baseline-packet-details",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-V"
@@ -260,7 +259,7 @@
     {
       "name": "baseline-checksum-fields",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-o",
@@ -285,7 +284,7 @@
     {
       "name": "repeat-packet-details",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "repeated-a.pcap",
         "-V"
@@ -297,7 +296,7 @@
     {
       "name": "repeat-checksum-fields",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "repeated-a.pcap",
         "-o",

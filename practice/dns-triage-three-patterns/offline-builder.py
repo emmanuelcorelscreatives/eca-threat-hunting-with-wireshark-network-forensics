@@ -29,7 +29,10 @@ def build(cards):
    pseudo=socket.inet_aton(source)+socket.inet_aton(dest)+struct.pack('!BBH',0,17,len(udp));uc=checksum(pseudo+udp) or 65535
    udp=udp[:6]+struct.pack('!H',uc)+udp[8:]; frame+=1
    ip=struct.pack('!BBHHHBBH4s4s',0x45,0,20+len(udp),frame,0,64,17,0,socket.inet_aton(source),socket.inet_aton(dest));ip=ip[:10]+struct.pack('!H',checksum(ip))+ip[12:]
-   eth=bytes.fromhex('0200000000530200000000100800')+ip+udp
+   client_mac=bytes.fromhex({'192.0.2.10':'020000000010','192.0.2.20':'020000000020','192.0.2.30':'020000000030'}[src])
+   resolver_mac=bytes.fromhex('020000000053')
+   ethernet_header=(client_mac+resolver_mac if response else resolver_mac+client_mac)+bytes.fromhex('0800')
+   eth=ethernet_header+ip+udp
    ts=1762905600+offset+(.05 if response else 0); sec=int(ts);usec=round((ts-sec)*1000000)
    out.extend(struct.pack('<IIII',sec,usec,len(eth),len(eth))+eth)
  return bytes(out)

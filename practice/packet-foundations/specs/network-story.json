@@ -5,9 +5,6 @@
   "purpose": "Practice who, when and decoded-protocol observations across a UTC midnight boundary; a DNS answer address is not an observed connection to that address.",
   "scope": "Supplemental offline teaching fixture. Not the unavailable case in the saved narration, production traffic, proof of compromise or an observed user action.",
   "observationPoint": "Authored synthetic link, not a real collector or measured coverage claim",
-  "sourceLessonProjects": [
-    "cmuxy26gj000djkfoj3fdqmqd"
-  ],
   "events": [
     {
       "name": "portal.academy.example",

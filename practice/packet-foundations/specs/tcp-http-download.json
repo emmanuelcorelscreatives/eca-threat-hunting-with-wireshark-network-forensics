@@ -5,11 +5,6 @@
   "purpose": "Practice a complete TCP setup, a plain-text HTTP request/response and orderly close. Receipt of bytes does not show that a user opened or executed a file.",
   "scope": "Supplemental offline teaching fixture. Not the unavailable case in the saved narration, production traffic, proof of compromise or an observed user action.",
   "observationPoint": "Authored synthetic link, not a real collector or measured coverage claim",
-  "sourceLessonProjects": [
-    "cmuxy26he000jjkfocq5mfzan",
-    "cmuxy27290051jkfow11227fq",
-    "cmuxy27iy0091jkfok88zxsml"
-  ],
   "events": [
     {
       "timestamp": "2025-01-16T12:00:00.000000Z",

@@ -4,7 +4,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-A-workstation-edge.pcap",
+        "OP-A-workstation-edge.pcap",
         "-T",
         "fields",
         "-E",
@@ -38,7 +38,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-A-workstation-edge.pcap",
+        "OP-A-workstation-edge.pcap",
         "-V"
       ],
       "returncode": 0,
@@ -48,7 +48,7 @@
     {
       "argv": [
         "capinfos",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-A-workstation-edge.pcap"
+        "OP-A-workstation-edge.pcap"
       ],
       "returncode": 0,
       "stderr": "",
@@ -58,7 +58,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-A-workstation-edge.pcap",
+        "OP-A-workstation-edge.pcap",
         "-q",
         "-z",
         "conv,tcp"
@@ -71,7 +71,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-A-workstation-edge.pcap",
+        "OP-A-workstation-edge.pcap",
         "-Y",
         "_ws.malformed"
       ],
@@ -83,7 +83,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-B-server-segment.pcap",
+        "OP-B-server-segment.pcap",
         "-T",
         "fields",
         "-E",
@@ -117,7 +117,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-B-server-segment.pcap",
+        "OP-B-server-segment.pcap",
         "-V"
       ],
       "returncode": 0,
@@ -127,7 +127,7 @@
     {
       "argv": [
         "capinfos",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-B-server-segment.pcap"
+        "OP-B-server-segment.pcap"
       ],
       "returncode": 0,
       "stderr": "",
@@ -137,7 +137,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-B-server-segment.pcap",
+        "OP-B-server-segment.pcap",
         "-q",
         "-z",
         "conv,tcp"
@@ -150,7 +150,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internal-hop-kit-v1/OP-B-server-segment.pcap",
+        "OP-B-server-segment.pcap",
         "-Y",
         "_ws.malformed"
       ],

@@ -8,7 +8,7 @@
         "-a",
         "-e",
         "-u",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/controlled-tls-real-v1/cmuxy281000ddjkfo8qdyv7fr/controlled-tls-session.pcapng"
+        "controlled-tls-session.pcapng"
       ],
       "exitCode": 0,
       "stdoutSha256": "5d78b4c9b4d80b44e591782664150d5efc921d5caaea041591a45dc2e835d9dc",
@@ -21,7 +21,7 @@
         "-o",
         "tls.keylog_file:",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/controlled-tls-real-v1/cmuxy281000ddjkfo8qdyv7fr/controlled-tls-session.pcapng",
+        "controlled-tls-session.pcapng",
         "-Y",
         "tls",
         "-T",
@@ -46,7 +46,7 @@
         "-o",
         "tls.keylog_file:",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/controlled-tls-real-v1/cmuxy281000ddjkfo8qdyv7fr/controlled-tls-session.pcapng",
+        "controlled-tls-session.pcapng",
         "-Y",
         "http or http2",
         "-T",
@@ -63,9 +63,9 @@
       "argv": [
         "tshark",
         "-o",
-        "tls.keylog_file:/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/controlled-tls-real-v1/cmuxy281000ddjkfo8qdyv7fr/controlled-tls-session.keys",
+        "tls.keylog_file:controlled-tls-session.keys",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/controlled-tls-real-v1/cmuxy281000ddjkfo8qdyv7fr/controlled-tls-session.pcapng",
+        "controlled-tls-session.pcapng",
         "-Y",
         "http",
         "-T",
@@ -100,7 +100,7 @@
         "-o",
         "tls.keylog_file:",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/controlled-tls-real-v1/cmuxy281000ddjkfo8qdyv7fr/controlled-tls-session.pcapng",
+        "controlled-tls-session.pcapng",
         "-q",
         "-z",
         "follow,tls,ascii,0"
@@ -114,9 +114,9 @@
       "argv": [
         "tshark",
         "-o",
-        "tls.keylog_file:/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/controlled-tls-real-v1/cmuxy281000ddjkfo8qdyv7fr/controlled-tls-session.keys",
+        "tls.keylog_file:controlled-tls-session.keys",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/controlled-tls-real-v1/cmuxy281000ddjkfo8qdyv7fr/controlled-tls-session.pcapng",
+        "controlled-tls-session.pcapng",
         "-q",
         "-z",
         "follow,tls,ascii,0"

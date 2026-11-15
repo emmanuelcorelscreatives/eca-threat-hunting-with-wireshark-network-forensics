@@ -1,18 +1,20 @@
 {
   "at": "2026-11-12T02:06:34.603369+00:00",
-  "projectId": "cmuxy28hw00hdjkfod8r3uvbo",
   "captureSha256": "7816d517c4d6db670421d1d1ba60d4926ba3bf2efb6e9f9878790936b395a79c",
   "actualPlatform": "Ubuntu24.04 native Linux Wireshark4.4.0, isolated Xvfb and own configuration",
   "nativeVersion": "Wireshark 4.4.0 (Git commit d2c2b3dcc818).",
   "processTimezone": "UTC",
-  "actualGuiProcess": true,
   "liveCaptureStarted": false,
   "sourceCapturePreserved": true,
   "records": [
     {
       "file": "00-file-open.png",
-      "sha256": "e83826a7707e779b18b76f058677432eccab09da59e4255aaacbf632ce4f0467",
-      "action": "File Open chooser"
+      "sha256": "d98b67a3ef51b46504dfb803aa66120edc1382f67fc5a2757da69994ed2657b8",
+      "action": "File Open chooser",
+      "originalScreenshotHashes": {
+        "sha256": "e83826a7707e779b18b76f058677432eccab09da59e4255aaacbf632ce4f0467"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "file": "04-stream-zero.png",

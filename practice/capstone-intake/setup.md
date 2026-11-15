@@ -6,4 +6,4 @@ Read the brief, inventory, register, rules, and dictionary; then complete `works
 
 **Design checks, not executed validation:** The inventory has four data rows with the five headers in `DATA_DICTIONARY.md`; the register has three data rows with its seven specified headers. All three register entries lack a supplied capture file. Check that your worksheet names the four designated assets, uses the brief’s window, and distinguishes stated coverage from verified coverage. No packet result is expected.
 
-The prior draft proposed `README.md` and `intake-worksheet.md` under `drafts/cmuxy294800n1jkfo4uw8xlbw/stage-24/lesson-01/`. This kit uses the required names `setup.md` and `worksheet.md` instead. That repository location and the draft’s path-dependent Python checks have not been verified or run.
+Use the actual filenames in this directory: `setup.md` and `worksheet.md`. This is an intake exercise, not a completed packet investigation; the register deliberately identifies unavailable captures.

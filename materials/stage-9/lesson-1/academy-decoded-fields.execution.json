@@ -1,10 +1,10 @@
 {
   "at": "2026-11-12T04:04:53.023Z",
-  "binary": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+  "binary": "tshark",
   "argv": [
     "-n",
     "-r",
-    "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-academy-dns-collection-v1/academy-loopback-dns.pcap",
+    "academy-loopback-dns.pcap",
     "-o",
     "ip.check_checksum:TRUE",
     "-o",

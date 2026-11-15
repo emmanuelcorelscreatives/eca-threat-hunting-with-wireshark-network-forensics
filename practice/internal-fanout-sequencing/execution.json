@@ -14,7 +14,7 @@
         "--capture",
         "practice.pcap",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internalfanout-materials-v1/rebuilt-practice.pcap"
+        "rebuilt-practice.pcap"
       ],
       "exitCode": 0,
       "stdout": "practice.pcap-0.txt",
@@ -23,7 +23,7 @@
     {
       "command": [
         "cmp",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internalfanout-materials-v1/rebuilt-practice.pcap",
+        "rebuilt-practice.pcap",
         "practice.pcap"
       ],
       "exitCode": 0,
@@ -45,7 +45,7 @@
     },
     {
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-o",
@@ -93,7 +93,7 @@
     },
     {
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -109,7 +109,7 @@
     },
     {
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -131,11 +131,11 @@
         "--capture",
         "practice.pcap",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internalfanout-materials-v1/rebuilt-practice.pcap"
+        "rebuilt-practice.pcap"
       ],
       "exitCode": 1,
       "expected": "Refused overwrite",
-      "stderr": "Traceback (most recent call last):\n  File \"/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internalfanout-materials-v1/kit/build_fixture.py\", line 52, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internalfanout-materials-v1/kit/build_fixture.py\", line 50, in main\n    with pathlib.Path(args.output).open('xb') as f:f.write(data)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: '/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internalfanout-materials-v1/rebuilt-practice.pcap'\n"
+      "stderr": "Traceback (most recent call last):\n  File \"build_fixture.py\", line 52, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"build_fixture.py\", line 50, in main\n    with pathlib.Path(args.output).open('xb') as f:f.write(data)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: 'rebuilt-practice.pcap'\n"
     },
     {
       "command": [
@@ -146,7 +146,7 @@
         "--capture",
         "baseline-synthetic.pcap",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internalfanout-materials-v1/rebuilt-baseline-synthetic.pcap"
+        "rebuilt-baseline-synthetic.pcap"
       ],
       "exitCode": 0,
       "stdout": "baseline-synthetic.pcap-0.txt",
@@ -155,7 +155,7 @@
     {
       "command": [
         "cmp",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internalfanout-materials-v1/rebuilt-baseline-synthetic.pcap",
+        "rebuilt-baseline-synthetic.pcap",
         "baseline-synthetic.pcap"
       ],
       "exitCode": 0,
@@ -177,7 +177,7 @@
     },
     {
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "baseline-synthetic.pcap",
         "-o",
@@ -225,7 +225,7 @@
     },
     {
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "baseline-synthetic.pcap",
         "-Y",
@@ -241,7 +241,7 @@
     },
     {
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "baseline-synthetic.pcap",
         "-Y",
@@ -263,11 +263,11 @@
         "--capture",
         "baseline-synthetic.pcap",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internalfanout-materials-v1/rebuilt-baseline-synthetic.pcap"
+        "rebuilt-baseline-synthetic.pcap"
       ],
       "exitCode": 1,
       "expected": "Refused overwrite",
-      "stderr": "Traceback (most recent call last):\n  File \"/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internalfanout-materials-v1/kit/build_fixture.py\", line 52, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internalfanout-materials-v1/kit/build_fixture.py\", line 50, in main\n    with pathlib.Path(args.output).open('xb') as f:f.write(data)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: '/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/internalfanout-materials-v1/rebuilt-baseline-synthetic.pcap'\n"
+      "stderr": "Traceback (most recent call last):\n  File \"build_fixture.py\", line 52, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"build_fixture.py\", line 50, in main\n    with pathlib.Path(args.output).open('xb') as f:f.write(data)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: 'rebuilt-baseline-synthetic.pcap'\n"
     }
   ]
 }

@@ -5,9 +5,6 @@
   "purpose": "Compare HTTP User-Agent and content-type claims with visible URL-encoded, JSON-text, and multipart bodies; identify a finite-capture limit.",
   "scope": "Authored offline supplemental exercise, not packets from the saved empty walkthrough or a real case.",
   "observationPoint": "Isolated synthetic link; modeled visibility is not a measured collection claim.",
-  "sourceLessonProjects": [
-    "cmuxy27kc009djkfoss6wp4h3"
-  ],
   "events": [
     {
       "timestamp": "2025-02-20T10:00:00.000000Z",

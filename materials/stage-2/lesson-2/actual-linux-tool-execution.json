@@ -22,7 +22,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/wireshark",
+        "wireshark",
         "--version"
       ],
       "user": "ubuntu uid1000 ordinary user",
@@ -32,7 +32,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "--version"
       ],
       "user": "ubuntu uid1000 ordinary user",
@@ -42,7 +42,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "--version"
       ],
       "user": "ubuntu uid1000 ordinary user",
@@ -52,7 +52,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/editcap",
+        "editcap",
         "--version"
       ],
       "user": "ubuntu uid1000 ordinary user",
@@ -62,17 +62,17 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/mergecap",
+        "mergecap",
         "--version"
       ],
       "user": "ubuntu uid1000 ordinary user",
       "returncode": 1,
       "stdout": "",
-      "stderr": "runuser: failed to execute /var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/mergecap: No such file or directory\n"
+      "stderr": "runuser: failed to execute mergecap: No such file or directory\n"
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/dumpcap",
+        "dumpcap",
         "--version"
       ],
       "user": "ubuntu uid1000 ordinary user",
@@ -82,7 +82,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/dumpcap",
+        "dumpcap",
         "-D"
       ],
       "user": "ubuntu uid1000 ordinary user",

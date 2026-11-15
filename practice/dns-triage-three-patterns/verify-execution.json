@@ -4,8 +4,9 @@
     "verify.sh",
     "."
   ],
+  "at": "2026-11-15T04:42:43.227366+00:00",
   "exitCode": 0,
-  "nativeToolsDirectory": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run",
   "stdoutFile": "verify.stdout.txt",
-  "stderrFile": "verify.stderr.txt"
+  "stderrFile": "verify.stderr.txt",
+  "scope": "Fresh verification of corrected 17-frame offline DNS fixture; no GUI execution or collection"
 }

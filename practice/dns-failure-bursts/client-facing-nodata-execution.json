@@ -1,9 +1,9 @@
 {
   "argv": [
-    "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.6.9-source-v1/build/run/tshark",
+    "tshark",
     "-n",
     "-r",
-    "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage9l2-fullkit-v1/kit/fixtures/client-facing.pcap",
+    "client-facing.pcap",
     "-Y",
     "dns.flags.response == 1 && dns.flags.rcode == 0 && dns.count.answers == 0",
     "-T",

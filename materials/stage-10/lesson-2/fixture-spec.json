@@ -5,9 +5,6 @@
   "purpose": "Observed versus proposed redirects, complete and partial HTTP bodies, benign alternative",
   "scope": "New offline supplemental practice; not the unavailable narrated incident",
   "observationPoint": "Authored synthetic link; no live collector",
-  "sourceLessonProjects": [
-    "cmuxy27jp0097jkfooieg8gqa"
-  ],
   "events": [
     {
       "timestamp": "2025-01-16T12:00:00.000000Z",

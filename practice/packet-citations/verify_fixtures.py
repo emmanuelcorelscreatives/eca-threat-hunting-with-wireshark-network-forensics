@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
 """Independently parse PCAP records and decode supplied synthetic fixtures."""
 from pathlib import Path
-import argparse,struct,subprocess,os,json,tempfile,hashlib
+import argparse,struct,subprocess,os,json,tempfile,hashlib,platform
 p=argparse.ArgumentParser();p.add_argument('--directory',type=Path,default=Path(__file__).resolve().parent);p.add_argument('--export',type=Path);a=p.parse_args()
-def tool(n):
- d=Path(os.environ.get('WIRESHARK_BIN_DIR','/nonexistent'))/n
- return str(d) if d.is_file() else n
+def tool(name):
+ directory=os.environ.get('WIRESHARK_BIN_DIR')
+ if directory:
+  for filename in (name,name+'.exe'):
+   executable=Path(directory)/filename
+   if executable.is_file():return str(executable)
+ return name
 def read(path):
  b=path.read_bytes()
  if b[:4] not in (b'\xd4\xc3\xb2\xa1',b'\xa1\xb2\xc3\xd4'):
@@ -41,5 +45,7 @@ assert len({x['tcp.stream'] for x in ar})==1
 mapping=[{'mergedFrame':x['frame'],'candidates':[{'file':n,'frame':y['frame']} for n in names[:2] for y in raw[n] if key(x)==key(y)],'status':'ambiguous duplicate' if key(x)==key(A[3]) else 'unique byte/time match within supplied sources'} for x in M]
 if a.export:
  E=read(a.export);assert [key(x) for x in E]==[key(x) for x in R],'Export is not precisely A4/A5';decode(a.export)
-report={'synthetic':True,'hostOS':Path('/etc/os-release').read_text(),'versions':{n:subprocess.run([tool(n),'--version'],capture_output=True,text=True,check=True).stdout.splitlines()[0] for n in ['tshark','editcap','mergecap']},'files':{n:{'sha256':hashlib.sha256((a.directory/n).read_bytes()).hexdigest(),'records':raw[n],'decode':D[n]} for n in names},'mergedMapping':mapping,'exportVerified':str(a.export) if a.export else None,'noCollectionProvenanceOrClockValidation':True}
+release_file=Path('/etc/os-release')
+host_platform=release_file.read_text() if release_file.is_file() else platform.platform()
+report={'synthetic':True,'hostOS':host_platform,'versions':{n:subprocess.run([tool(n),'--version'],capture_output=True,text=True,check=True).stdout.splitlines()[0] for n in ['tshark','editcap','mergecap']},'files':{n:{'sha256':hashlib.sha256((a.directory/n).read_bytes()).hexdigest(),'records':raw[n],'decode':D[n]} for n in names},'mergedMapping':mapping,'exportVerified':str(a.export) if a.export else None,'noCollectionProvenanceOrClockValidation':True}
 print(json.dumps(report,indent=2))

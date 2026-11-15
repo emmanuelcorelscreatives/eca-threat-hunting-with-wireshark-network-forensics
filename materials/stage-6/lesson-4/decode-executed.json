@@ -1,17 +1,14 @@
 {
   "at": "2026-11-12T00:38:42.812802+00:00",
-  "projectId": "cmuxy274e005jjkfozotmlm10",
-  "capturePath": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy274e005jjkfozotmlm10/practice.pcap",
+  "capturePath": "practice.pcap",
   "captureSha256": "e3c4b9f4f6be6e69a2c6fda82e2d33bf94c61816c7d3e8c14695304b58e99b54",
   "binaryVersion": "TShark (Wireshark) 4.4.0 (Git commit d2c2b3dcc818).",
   "binarySha256": "382ed0c190adcdb8d16e649953ba883ead291c7c983e4ffe86f3600815e9b72c",
-  "reviewSource": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/completed-actual-capture-kit-independent-review-v1/cmuxy274e005jjkfozotmlm10.json",
-  "reviewSha256": "6dc1b055afb99b635f8d4a6c2713e3db62455ada8263f987410e9072898e8222",
   "commands": [
     {
       "at": "2026-11-12T00:38:42.345633+00:00",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-T",
@@ -37,7 +34,7 @@
         "-e",
         "http.file_data"
       ],
-      "cwd": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy274e005jjkfozotmlm10",
+      "cwd": "[internal identifier omitted]",
       "timezone": "UTC",
       "exitCode": 0,
       "stdout": "command-01.stdout.txt",
@@ -48,7 +45,7 @@
     {
       "at": "2026-11-12T00:38:42.595206+00:00",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-d",
@@ -76,7 +73,7 @@
         "-e",
         "http.file_data"
       ],
-      "cwd": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy274e005jjkfozotmlm10",
+      "cwd": "[internal identifier omitted]",
       "timezone": "UTC",
       "exitCode": 0,
       "stdout": "command-02.stdout.txt",
@@ -87,6 +84,5 @@
   ],
   "sourceCapturePreserved": true,
   "allCommandsAccepted": true,
-  "guiVerified": false,
-  "materialApproved": false
+  "guiVerified": false
 }

@@ -9,7 +9,7 @@
         "python3",
         "-m",
         "venv",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage9l4-materials-completion-v1/venv"
+        "venv"
       ],
       "returncode": 0,
       "stdout": "venv.stdout.txt",
@@ -18,7 +18,7 @@
     {
       "label": "pip",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage9l4-materials-completion-v1/venv/bin/python",
+        "python",
         "-m",
         "pip",
         "install",
@@ -33,12 +33,12 @@
     {
       "label": "build",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage9l4-materials-completion-v1/venv/bin/python",
+        "python",
         "practice/dns-pivot/build_fixtures.py",
         "--plan",
         "practice/dns-pivot/fixtures/fixture-plan.json",
         "--output-dir",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage9l4-materials-completion-v1/rebuilt"
+        "rebuilt"
       ],
       "returncode": 0,
       "stdout": "build.stdout.txt",
@@ -47,12 +47,12 @@
     {
       "label": "verify",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage9l4-materials-completion-v1/venv/bin/python",
+        "python",
         "practice/dns-pivot/verify_fixtures.py",
         "--plan",
         "practice/dns-pivot/fixtures/fixture-plan.json",
         "--tshark",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark"
+        "tshark"
       ],
       "returncode": 0,
       "stdout": "verify.stdout.txt",
@@ -61,14 +61,14 @@
     {
       "label": "verify-rebuilt",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage9l4-materials-completion-v1/venv/bin/python",
+        "python",
         "practice/dns-pivot/verify_fixtures.py",
         "--plan",
         "practice/dns-pivot/fixtures/fixture-plan.json",
         "--capture-dir",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage9l4-materials-completion-v1/rebuilt",
+        "rebuilt",
         "--tshark",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark"
+        "tshark"
       ],
       "returncode": 0,
       "stdout": "verify-rebuilt.stdout.txt",
@@ -77,12 +77,12 @@
     {
       "label": "refuse-existing",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage9l4-materials-completion-v1/venv/bin/python",
+        "python",
         "practice/dns-pivot/build_fixtures.py",
         "--plan",
         "practice/dns-pivot/fixtures/fixture-plan.json",
         "--output-dir",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage9l4-materials-completion-v1/rebuilt"
+        "rebuilt"
       ],
       "returncode": 1,
       "stdout": "refuse-existing.stdout.txt",
@@ -96,7 +96,7 @@
         "--spec",
         "practice/dns-pivot/limited-fixture-plan.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage9l4-materials-completion-v1/limited-rebuilt.pcap"
+        "limited-rebuilt.pcap"
       ],
       "returncode": 0,
       "stdout": "limited-build.stdout.txt",
@@ -105,7 +105,7 @@
     {
       "label": "client-facing-decoded",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice/dns-pivot/fixtures/client-facing.pcap",
         "-T",
@@ -158,7 +158,7 @@
     {
       "label": "client-facing-conversations",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice/dns-pivot/fixtures/client-facing.pcap",
         "-q",
@@ -172,7 +172,7 @@
     {
       "label": "upstream-only-decoded",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice/dns-pivot/fixtures/upstream-only.pcap",
         "-T",
@@ -225,7 +225,7 @@
     {
       "label": "upstream-only-conversations",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice/dns-pivot/fixtures/upstream-only.pcap",
         "-q",
@@ -239,7 +239,7 @@
     {
       "label": "no-dns-decoded",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice/dns-pivot/fixtures/no-dns.pcap",
         "-T",
@@ -292,7 +292,7 @@
     {
       "label": "no-dns-conversations",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice/dns-pivot/fixtures/no-dns.pcap",
         "-q",
@@ -306,7 +306,7 @@
     {
       "label": "limited-practice-decoded",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice/dns-pivot/limited-practice.pcap",
         "-T",
@@ -359,7 +359,7 @@
     {
       "label": "limited-practice-conversations",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice/dns-pivot/limited-practice.pcap",
         "-q",
@@ -373,7 +373,7 @@
     {
       "label": "client-facing-dns",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice/dns-pivot/fixtures/client-facing.pcap",
         "-Y",
@@ -408,7 +408,7 @@
     {
       "label": "upstream-only-dns",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice/dns-pivot/fixtures/upstream-only.pcap",
         "-Y",
@@ -443,7 +443,7 @@
     {
       "label": "no-dns-filter",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice/dns-pivot/fixtures/no-dns.pcap",
         "-Y",
@@ -465,15 +465,14 @@
         "--plan",
         "practice/dns-pivot/fixtures/fixture-plan.json",
         "--capture-dir",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage9l4-materials-completion-v1/corrupt",
+        "corrupt",
         "--tshark",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark"
+        "tshark"
       ],
       "returncode": 1,
       "stdout": "reject-corrupt.stdout.txt",
       "stderr": "reject-corrupt.stderr.txt"
     }
   ],
-  "deterministicRebuild": true,
-  "sourceLectureChanged": false
+  "deterministicRebuild": true
 }

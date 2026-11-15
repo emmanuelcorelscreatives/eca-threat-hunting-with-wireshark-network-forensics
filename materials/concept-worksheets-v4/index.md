@@ -1,4 +1,4 @@
-# Reviewed concept worksheets
+# Concept worksheets
 
 Emmanuel Corels Academy · Threat Hunting with Wireshark: Network Forensics
 

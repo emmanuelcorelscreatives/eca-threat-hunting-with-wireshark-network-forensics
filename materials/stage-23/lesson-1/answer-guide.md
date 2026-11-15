@@ -10,7 +10,7 @@ The capture SHA-256 is `a73bab65f48cc475e2d638181aa8596ba662af89eb2e86c165b3df95
 
 The later `decoded-fields.execution.json` and `decoded-fields.stdout.csv` supply the previously missing decoded flags. `independent-pcap-execution.json` and `independent-pcap-report.json` record a separate raw-byte parser that did not import the builder. The recorded checker invocation used `independent-classic-pcap-checker-v2.py`; the supplied copy is `check_capture.py`, with matching checker hash. Student recipes are not transcripts of those original arguments. This documentation revision executes nothing.
 
-`historical-actual-execution-proof.json` remains an immutable historical snapshot, including its older builder and prose hashes and then-pending GUI status. It is not a current inventory. The supplied `current-kit-inventory.json` binds these final saved guide and evidence bytes and intentionally excludes its own recursive hash. Separate complete independent review is required before publication; regenerate the inventory if files subsequently change.
+`historical-actual-execution-proof.json` remains an immutable historical snapshot, including its older builder and prose hashes and then-pending GUI status. It is not a supplied files.
 
 ## Counts, time and byte meanings
 

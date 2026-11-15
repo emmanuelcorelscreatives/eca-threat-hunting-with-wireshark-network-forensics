@@ -54,7 +54,7 @@ Content-type: text/html
 <HTML><BODY BGCOLOR="#ffffff">
 <pre>
 
-s_server -accept 127.0.0.1:53449 -cert /var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/servernames-materials-v1/generated-v2/certificate.pem -key /tmp/academy-tls-262d_wtj/key.pem -tls1_3 -www -naccept 1 
+s_server -accept 127.0.0.1:53449 -cert certificate.pem -key /tmp/academy-tls-262d_wtj/key.pem -tls1_3 -www -naccept 1
 Secure Renegotiation IS supported
 Ciphers supported in s_server binary
 TLSv1.3    :TLS_AES_256_GCM_SHA384    TLSv1.3    :TLS_CHACHA20_POLY1305_SHA256 

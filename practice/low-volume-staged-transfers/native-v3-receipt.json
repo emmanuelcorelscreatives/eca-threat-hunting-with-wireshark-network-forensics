@@ -1,7 +1,6 @@
 {
   "at": "2026-11-12T07:07:24.051836+00:00",
-  "projectId": "cmuxy28lm00idjkfohrcbtirs",
-  "sourceCapturePath": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy28lm00idjkfohrcbtirs/practice.pcap",
+  "sourceCapturePath": "practice.pcap",
   "sourceCaptureSha256": "bf5c781e12dc5fb86b65b724464bb70e944b1eb483910fd00facad9d2004f0bd",
   "sourcePreserved": true,
   "liveCaptureStarted": false,
@@ -53,7 +52,7 @@
     },
     {
       "file": "03-properties.png",
-      "sha256": "30982e6ffdc6d35d1fbf750f458ed0b8055c15978664378bd0baf5bdf8a7e818",
+      "sha256": "7b89ff54b073e6ad4b4569ed2d6eb1c0736ef95ce4fb38d0587501ff7c6cb42b",
       "role": "Actual native Capture Properties",
       "visibleWindows": [
         {
@@ -62,10 +61,14 @@
         },
         {
           "id": "2097185",
-          "name": "Wireshark \u00b7 Capture File Properties \u00b7 practice.pcap"
+          "name": "Wireshark · Capture File Properties · practice.pcap"
         }
       ],
-      "deliveredFile": "native-v3-03-properties.png"
+      "deliveredFile": "native-v3-03-properties.png",
+      "originalScreenshotHashes": {
+        "sha256": "30982e6ffdc6d35d1fbf750f458ed0b8055c15978664378bd0baf5bdf8a7e818"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "file": "04-conversations-default.png",
@@ -78,7 +81,7 @@
         },
         {
           "id": "2097199",
-          "name": "Wireshark \u00b7 Conversations \u00b7 practice.pcap"
+          "name": "Wireshark · Conversations · practice.pcap"
         }
       ],
       "deliveredFile": "native-v3-04-conversations-default.png"
@@ -94,7 +97,7 @@
         },
         {
           "id": "2097199",
-          "name": "Wireshark \u00b7 Conversations \u00b7 practice.pcap"
+          "name": "Wireshark · Conversations · practice.pcap"
         }
       ],
       "deliveredFile": "native-v3-05-conversations-tcp.png"
@@ -134,7 +137,7 @@
         },
         {
           "id": "2097207",
-          "name": "Wireshark \u00b7 Follow TCP Stream (tcp.stream eq 1) \u00b7 practice.pcap"
+          "name": "Wireshark · Follow TCP Stream (tcp.stream eq 1) · practice.pcap"
         }
       ],
       "deliveredFile": "native-v3-07-follow.png"
@@ -150,11 +153,11 @@
         },
         {
           "id": "2097207",
-          "name": "Wireshark \u00b7 Follow TCP Stream (tcp.stream eq 1) \u00b7 practice.pcap"
+          "name": "Wireshark · Follow TCP Stream (tcp.stream eq 1) · practice.pcap"
         },
         {
           "id": "2097219",
-          "name": "Wireshark \u00b7 I/O Graphs \u00b7 practice.pcap"
+          "name": "Wireshark · I/O Graphs · practice.pcap"
         }
       ],
       "deliveredFile": "native-v3-09-graph-default.png"
@@ -170,11 +173,11 @@
         },
         {
           "id": "2097207",
-          "name": "Wireshark \u00b7 Follow TCP Stream (tcp.stream eq 1) \u00b7 practice.pcap"
+          "name": "Wireshark · Follow TCP Stream (tcp.stream eq 1) · practice.pcap"
         },
         {
           "id": "2097219",
-          "name": "Wireshark \u00b7 I/O Graphs \u00b7 practice.pcap"
+          "name": "Wireshark · I/O Graphs · practice.pcap"
         }
       ],
       "deliveredFile": "native-v3-10-graph-60.png"
@@ -190,11 +193,11 @@
         },
         {
           "id": "2097207",
-          "name": "Wireshark \u00b7 Follow TCP Stream (tcp.stream eq 1) \u00b7 practice.pcap"
+          "name": "Wireshark · Follow TCP Stream (tcp.stream eq 1) · practice.pcap"
         },
         {
           "id": "2097219",
-          "name": "Wireshark \u00b7 I/O Graphs \u00b7 practice.pcap"
+          "name": "Wireshark · I/O Graphs · practice.pcap"
         }
       ],
       "deliveredFile": "native-v3-11-graph-10.png"
@@ -202,12 +205,8 @@
   ],
   "scope": "Raw evidence only; independent review required.",
   "derivedFrom": {
-    "path": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/low-volume-native-v3/cmuxy28lm00idjkfohrcbtirs/captured.json",
+    "path": "captured.json",
     "sha256": "afea136dd072e3f792b632d2bfe485e2ade5bd65d80823ec4bd59c714ceab0af",
-    "excludedUnapprovedRoles": [
-      "08-restored.png",
-      "99-restored.png"
-    ],
     "reason": "Follow dialog remained open; these images are preserved in historical run but not included in current kit."
   }
 }

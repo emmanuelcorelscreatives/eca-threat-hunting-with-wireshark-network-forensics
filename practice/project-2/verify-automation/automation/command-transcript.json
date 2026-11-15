@@ -8,7 +8,7 @@
     {
       "name": "tshark-version",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "--version"
       ],
       "returncode": 0,
@@ -18,7 +18,7 @@
     {
       "name": "wireshark-version",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/wireshark",
+        "wireshark",
         "--version"
       ],
       "returncode": 0,
@@ -109,7 +109,7 @@
     {
       "name": "a-all",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -156,7 +156,7 @@
     {
       "name": "a-all-repeat",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -203,7 +203,7 @@
     {
       "name": "a-dns",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -252,7 +252,7 @@
     {
       "name": "a-dns-repeat",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -301,7 +301,7 @@
     {
       "name": "a-http",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -350,7 +350,7 @@
     {
       "name": "a-http-repeat",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -399,7 +399,7 @@
     {
       "name": "a-response",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -448,7 +448,7 @@
     {
       "name": "a-response-repeat",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -497,7 +497,7 @@
     {
       "name": "a-first-cookie",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -522,7 +522,7 @@
     {
       "name": "a-stats-unfiltered",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -540,7 +540,7 @@
     {
       "name": "a-stats-dns",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -558,7 +558,7 @@
     {
       "name": "a-readlimit-one",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -579,7 +579,7 @@
     {
       "name": "a-malformed",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -598,7 +598,7 @@
     {
       "name": "a-endpoints-dns",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -616,7 +616,7 @@
     {
       "name": "b-all",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -663,7 +663,7 @@
     {
       "name": "b-all-repeat",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -710,7 +710,7 @@
     {
       "name": "b-dns",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -759,7 +759,7 @@
     {
       "name": "b-dns-repeat",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -808,7 +808,7 @@
     {
       "name": "b-http",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -857,7 +857,7 @@
     {
       "name": "b-http-repeat",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -906,7 +906,7 @@
     {
       "name": "b-response",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -955,7 +955,7 @@
     {
       "name": "b-response-repeat",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -1004,7 +1004,7 @@
     {
       "name": "b-first-cookie",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -1029,7 +1029,7 @@
     {
       "name": "b-stats-unfiltered",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -1047,7 +1047,7 @@
     {
       "name": "b-stats-dns",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -1065,7 +1065,7 @@
     {
       "name": "b-readlimit-one",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -1086,7 +1086,7 @@
     {
       "name": "b-malformed",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -1105,7 +1105,7 @@
     {
       "name": "b-endpoints-dns",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",
@@ -1123,7 +1123,7 @@
     {
       "name": "merged-fields",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-C",
         "P2-Verify",
         "-r",

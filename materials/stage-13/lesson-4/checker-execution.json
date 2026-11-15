@@ -1,6 +1,6 @@
 {
   "exitCode": 0,
-  "stdout": "{\"pass\": true, \"baselineFrames\": 37, \"limitedFrames\": 36, \"requestFrames\": [4, 14, 24, 28], \"limitedTruncatedFrame\": 15, \"omittedBaselineFrame\": 6}\n",
+  "stdout": "{\n  \"pass\": true,\n  \"baselineFrames\": 37,\n  \"limitedFrames\": 36,\n  \"requestFrames\": [\n    4,\n    14,\n    24,\n    28\n  ],\n  \"limitedTruncatedFrame\": 15,\n  \"omittedBaselineFrame\": 6\n}",
   "negativeTests": [
     {
       "scenario": "mutated-byte",

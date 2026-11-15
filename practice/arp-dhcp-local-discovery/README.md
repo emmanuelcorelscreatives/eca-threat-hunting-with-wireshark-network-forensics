@@ -2,7 +2,7 @@
 
 This Academy-authored synthetic lab supplements the unchanged lecture's no-case-file interface rehearsal. It is not historical incident evidence. Both independent traces are supplied and decoded: client-facing-synthetic.pcap (17 frames) and relay-server-side-synthetic.pcap (2 frames). There is deliberately no ambiguous practice.pcap alias. No live traffic, production network or credentials are required.
 
-Use this complete directory at `practice/arp-dhcp-local-discovery/` in the Academy course repository. README.md is setup, DATA_DICTIONARY.md is schema, worksheet.md is the exercise and answer-guide.md is the worked solution. No alternate setup/SCHEMA/solutions filename is required. Publication and download auditing are separate release checks.
+Use this complete directory at `practice/arp-dhcp-local-discovery/` in the Academy course repository. README.md is setup, DATA_DICTIONARY.md is schema, worksheet.md is the exercise and answer-guide.md is the worked solution. No alternate setup/SCHEMA/solutions filename is required.
 
 Install Python 3.11+ and Wireshark/TShark through your approved local packages. The generator needs only Python's standard library. From this directory run:
 

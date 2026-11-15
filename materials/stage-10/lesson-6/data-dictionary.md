@@ -8,4 +8,4 @@ Each scenario has `role`, capture `file`, server `port`, visible `sni`, a `simul
 
 `captures/endpoint.jsonl` contains two authored mock records on the same host/time basis: artifact `mock-artifact-A` and process creation `ordinary-helper` with null `linked_artifact_id`. The timestamp permits alignment; absence of the link does not prove non-execution. No mock artifact hash or filename is derived from packets. The excerpt is incomplete by design.
 
-`commands-and-evidence.json` records executed filter, conversation-scope and raw follow checks with exit codes/stdout/stderr. `checker-rejection-proof.json` records deliberate invalid-copy rejection. `current-kit-inventory.json` binds every other delivered file by SHA256 and length; its own hash belongs to the publication receipt to avoid recursive self-hashing.
+`commands-and-evidence.json` records executed filter, conversation-scope and raw follow checks with exit codes/stdout/stderr. `checker-rejection-proof.json` records deliberate invalid-copy rejection.

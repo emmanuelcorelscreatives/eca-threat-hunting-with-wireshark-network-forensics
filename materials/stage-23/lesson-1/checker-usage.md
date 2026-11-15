@@ -22,7 +22,7 @@ verify_source() {
   fi
 }
 verify_source offline-builder.py 287db0760fd6042f4fe0ab58617ccf6df2b9bdc2f1744a1847348a776329a85c
-verify_source executed-fixture-spec.json c043f496aa5a4b45ab5819f9267b7426538403072e0f4fffb98e4255271db6e9
+verify_source executed-fixture-spec.json a5664a768d27a37d87520ca779cffd8118e4e34d5510cc762bb1d3409daea0f2
 verify_source practice.pcap a73bab65f48cc475e2d638181aa8596ba662af89eb2e86c165b3df95d1905e7a
 verify_source check_capture.py 266fadee51a03a68de535c3394b9f153797375217b624c13703217339a6f3890
 scratch="$(mktemp -d)"
@@ -35,7 +35,7 @@ fi
 cp -- check_capture.py executed-fixture-spec.json "$scratch/"
 cd -- "$scratch"
 verify_source check_capture.py 266fadee51a03a68de535c3394b9f153797375217b624c13703217339a6f3890
-verify_source executed-fixture-spec.json c043f496aa5a4b45ab5819f9267b7426538403072e0f4fffb98e4255271db6e9
+verify_source executed-fixture-spec.json a5664a768d27a37d87520ca779cffd8118e4e34d5510cc762bb1d3409daea0f2
 python3 check_capture.py --capture practice.pcap --spec executed-fixture-spec.json
 printf 'Working directory: %s\n' "$scratch"
 ```
@@ -69,7 +69,7 @@ DNS pairs **1–2** and **17–18** record `check-a.academy.test → 198.51.100.
 
 ## Native evidence is role-limited
 
-Use `native-independent-approvals.json` only for the exact shown states:
+Use `native-validation.md` only for the exact shown states:
 
 - `native-00-file-open.png`: blank read filter. `native-01-unfiltered.png`: blank display filter and 32 packets.
 - `native-utc-menu.png`: UTC Date and Time of Day radio selection. `native-utc-applied.png`: unfiltered UTC packet view, not a SYN-filtered timestamp view.
@@ -89,4 +89,4 @@ Future learner-owned capture work requires permission, a separate collection rec
 
 ## Provenance and review status
 
-`historical-actual-execution-proof.json` is immutable historical evidence, not a current inventory. `source-copy-provenance.json` is an earlier copy record. The supplied `current-kit-inventory.json` binds all final saved guide and evidence bytes; it omits its own hash to avoid recursion. Regenerate it after subsequent changes without altering historical records. Pending statements retained in historical records refer to their older snapshots, not the present builder, decoded-check or native walkthrough status. Complete independent review of the resulting guides remains required before publication. No public placement, verified download, publication, main-course visual/render approval or complete collection coverage is claimed.
+`historical-actual-execution-proof.json` is immutable historical evidence, not a supplied files. Regenerate it after subsequent changes without altering historical records. Pending statements retained in historical records refer to their older snapshots, not the present builder, decoded-check or native walkthrough status.

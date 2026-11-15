@@ -1,4 +1,4 @@
-File name:           /var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/quiet-callback-materials-v1/kit/dns.pcap
+File name:           dns.pcap
 Number of packets:   12
 Capture duration:    900.020000 seconds
 First packet time:   2025-01-16 12:00:00.000000

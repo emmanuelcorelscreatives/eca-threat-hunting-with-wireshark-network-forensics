@@ -5,9 +5,6 @@
   "purpose": "Supplemental offline practice in DNS timing, direction, retries and visible request-label estimates",
   "scope": "Authored synthetic client-resolver link; a separate Academy exercise; the saved lesson supplies no case capture or incident findings; not evidence of compromise",
   "observationPoint": "Designed client-resolver link only; resolver upstream and actual endpoint telemetry unobserved",
-  "sourceLessonProjects": [
-    "cmuxy285300edjkfoew93jqc6"
-  ],
   "events": [
     {
       "timestamp": "2025-02-05T09:00:10.000000Z",

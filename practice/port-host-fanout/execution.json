@@ -8,7 +8,7 @@
         "--plan",
         "packet-plan.csv",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/agent-fanout-kit-v1/rebuilt.pcap"
+        "rebuilt.pcap"
       ],
       "exitCode": 0,
       "stdout": "execution-0.txt",
@@ -17,7 +17,7 @@
     {
       "command": [
         "cmp",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/agent-fanout-kit-v1/rebuilt.pcap",
+        "rebuilt.pcap",
         "practice.pcap"
       ],
       "exitCode": 0,
@@ -43,7 +43,7 @@
     },
     {
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "--version"
       ],
       "exitCode": 0,
@@ -52,7 +52,7 @@
     },
     {
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-o",
@@ -94,7 +94,7 @@
     },
     {
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -122,7 +122,7 @@
     },
     {
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -150,7 +150,7 @@
     },
     {
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -183,11 +183,11 @@
         "--plan",
         "packet-plan.csv",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/agent-fanout-kit-v1/rebuilt.pcap"
+        "rebuilt.pcap"
       ],
       "exitCode": 1,
       "expected": "Refused overwrite",
-      "stderr": "Traceback (most recent call last):\n  File \"/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/agent-fanout-kit-v1/kit/build_fixture.py\", line 10, in <module>\n    with a.output.open('xb') as f:f.write(generate(dict(version=1,synthetic=True,events=events)))\n         ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: '/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/agent-fanout-kit-v1/rebuilt.pcap'\n"
+      "stderr": "Traceback (most recent call last):\n  File \"build_fixture.py\", line 10, in <module>\n    with a.output.open('xb') as f:f.write(generate(dict(version=1,synthetic=True,events=events)))\n         ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: 'rebuilt.pcap'\n"
     }
   ]
 }

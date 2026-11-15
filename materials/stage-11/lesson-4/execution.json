@@ -8,11 +8,11 @@
       "name": "build",
       "argv": [
         "python3",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage11l4-name-resolution-v1/kit/build.py",
+        "build.py",
         "--spec",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage11l4-name-resolution-v1/kit/fixture-spec.json",
+        "fixture-spec.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage11l4-name-resolution-v1/kit/practice.pcap"
+        "practice.pcap"
       ],
       "exitCode": 0,
       "stdoutSha256": "ca6109dd206de30f364caa556b1095a0d819e2920820ec8c86b6fb3ac98019ce",
@@ -22,11 +22,11 @@
       "name": "rebuild",
       "argv": [
         "python3",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage11l4-name-resolution-v1/kit/build.py",
+        "build.py",
         "--spec",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage11l4-name-resolution-v1/kit/fixture-spec.json",
+        "fixture-spec.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage11l4-name-resolution-v1/rebuild.pcap"
+        "rebuild.pcap"
       ],
       "exitCode": 0,
       "stdoutSha256": "ca6109dd206de30f364caa556b1095a0d819e2920820ec8c86b6fb3ac98019ce",
@@ -36,11 +36,11 @@
       "name": "overwrite-refusal",
       "argv": [
         "python3",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage11l4-name-resolution-v1/kit/build.py",
+        "build.py",
         "--spec",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage11l4-name-resolution-v1/kit/fixture-spec.json",
+        "fixture-spec.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage11l4-name-resolution-v1/kit/practice.pcap"
+        "practice.pcap"
       ],
       "exitCode": 1,
       "stdoutSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -49,10 +49,10 @@
     {
       "name": "fields",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage11l4-name-resolution-v1/kit/practice.pcap",
+        "practice.pcap",
         "-o",
         "ip.check_checksum:TRUE",
         "-o",
@@ -131,10 +131,10 @@
     {
       "name": "llmnr",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage11l4-name-resolution-v1/kit/practice.pcap",
+        "practice.pcap",
         "-Y",
         "udp.port == 5355"
       ],
@@ -145,10 +145,10 @@
     {
       "name": "nbns",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage11l4-name-resolution-v1/kit/practice.pcap",
+        "practice.pcap",
         "-Y",
         "nbns"
       ],
@@ -159,10 +159,10 @@
     {
       "name": "dns",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage11l4-name-resolution-v1/kit/practice.pcap",
+        "practice.pcap",
         "-Y",
         "dns && (udp.port == 53 || tcp.port == 53)"
       ],
@@ -173,10 +173,10 @@
     {
       "name": "later-tcp",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage11l4-name-resolution-v1/kit/practice.pcap",
+        "practice.pcap",
         "-Y",
         "tcp"
       ],
@@ -187,10 +187,10 @@
     {
       "name": "malformed",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage11l4-name-resolution-v1/kit/practice.pcap",
+        "practice.pcap",
         "-Y",
         "_ws.malformed"
       ],
@@ -201,10 +201,10 @@
     {
       "name": "full-dissection",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage11l4-name-resolution-v1/kit/practice.pcap",
+        "practice.pcap",
         "-V"
       ],
       "exitCode": 0,

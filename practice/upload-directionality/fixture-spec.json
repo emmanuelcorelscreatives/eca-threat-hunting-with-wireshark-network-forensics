@@ -5,9 +5,6 @@
   "purpose": "Supplemental offline HTTP and FTP directionality practice. The required encrypted-session comparison is not yet implemented.",
   "scope": "Authored documentation-network traffic only; not the unavailable capture in the saved narration, observed production evidence, proof of authorization, or confirmed data loss.",
   "observationPoint": "Imagined isolated full-duplex link for authored events only; no measured real-world collection coverage.",
-  "sourceLessonProjects": [
-    "cmuxy28l000i7jkfobq21necv"
-  ],
   "events": [
     {
       "timestamp": "2025-01-16T12:00:00.100000Z",

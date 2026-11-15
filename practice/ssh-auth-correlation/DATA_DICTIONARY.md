@@ -12,7 +12,6 @@
 
 The original lecture offers conditional Windows and SSH branches and states that no original case was supplied. This new supplementary SSH exercise does not alter that history or fabricate a 4624 event. No production asset names, customer records or existing user documents were collected. All new practice records came from the restricted loopback lab created solely for this course.
 
-
 ## Native UI length counter
 
 The recorded Wireshark4.4.0 Properties Length counter is 8,848 bytes, while the exact PCAP file is 8,864 bytes and its captured packet data totals 8,408 bytes. See `NATIVE_UI_LENGTH.md`, the read-only verifier and SHA-bound source proof for why these quantities differ. The original screenshots and accurate UI receipts remain unchanged.

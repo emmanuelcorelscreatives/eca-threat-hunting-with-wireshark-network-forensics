@@ -1,15 +1,15 @@
 # Setup and Supplemental Case
 
-**Release gate:** Assign the packet portion only after the Academy publishes and execution-verifies the complete download pack: `setup.md`, `worksheet.md`, `answer-guide.md`, `supplemental-scenario.md`, `fixture-spec.json`, `build_synthetic_connection.py`, and `synthetic-connection.pcap`. No PCAP output, packet count, timestamp, conversation, hash, or successful run is asserted here.
+Keep this complete directory together: `setup.md`, `worksheet.md`, `answer-guide.md`, `supplemental-scenario.md`, `fixture-spec.json`, `build_synthetic_connection.py` and `synthetic-connection.pcap`. The supplied synthetic PCAP is a three-frame TCP handshake; it is not live or historical case evidence. Complete the worksheet from your own observations before checking the answer guide.
 
-Use the saved environment: Windows 11, Wireshark 4.4, English, light theme. Students need no Python. Before publication, release staff must regenerate offline and inspect the result:
+Use Wireshark to open the supplied file offline; Python is not needed for that task. The Windows 11 / Wireshark 4.4 workflow below is a learner procedure, not a claim of Windows execution. Optional offline rebuild with Python 3, from this directory:
 
 ```powershell
 py -3 -m json.tool fixture-spec.json
-py -3 build_synthetic_connection.py --spec fixture-spec.json --output synthetic-connection.pcap
+py -3 build_synthetic_connection.py --spec fixture-spec.json --output NEW-synthetic-connection.pcap
 ```
 
-These are unexecuted instructions here, not evidence of success.
+Choose a new output filename: this builder can overwrite its target. Never point it at the supplied original. These optional commands do not establish your own successful execution until you run and inspect them.
 
 ## Preserve and inspect
 

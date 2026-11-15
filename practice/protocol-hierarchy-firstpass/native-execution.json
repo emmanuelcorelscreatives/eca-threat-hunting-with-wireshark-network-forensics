@@ -3,8 +3,7 @@
   "runs": [
     {
       "at": "2026-11-12T06:57:37.440431+00:00",
-      "projectId": "cmuxy277b0067jkfo0k01r09t",
-      "sourceCapturePath": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy277b0067jkfo0k01r09t/practice.pcap",
+      "sourceCapturePath": "practice.pcap",
       "sourceCaptureSha256": "e10afad728c59c439fda842c80ef7b18f366c20922299ea3919b558f2ac09337",
       "sourcePreserved": true,
       "liveCaptureStarted": false,
@@ -32,7 +31,7 @@
             },
             {
               "id": "2097176",
-              "name": "Wireshark \u00b7 Protocol Hierarchy Statistics \u00b7 practice.pcap"
+              "name": "Wireshark · Protocol Hierarchy Statistics · practice.pcap"
             }
           ]
         },
@@ -58,7 +57,7 @@
             },
             {
               "id": "2097193",
-              "name": "Wireshark \u00b7 Protocol Hierarchy Statistics \u00b7 practice.pcap"
+              "name": "Wireshark · Protocol Hierarchy Statistics · practice.pcap"
             }
           ]
         },
@@ -73,7 +72,7 @@
             },
             {
               "id": "2097193",
-              "name": "Wireshark \u00b7 Protocol Hierarchy Statistics \u00b7 practice.pcap"
+              "name": "Wireshark · Protocol Hierarchy Statistics · practice.pcap"
             }
           ]
         },
@@ -99,7 +98,7 @@
             },
             {
               "id": "2097205",
-              "name": "Wireshark \u00b7 Protocol Hierarchy Statistics \u00b7 practice.pcap"
+              "name": "Wireshark · Protocol Hierarchy Statistics · practice.pcap"
             }
           ]
         }
@@ -108,8 +107,7 @@
     },
     {
       "at": "2026-11-12T07:07:46.607546+00:00",
-      "projectId": "cmuxy277b0067jkfo0k01r09t",
-      "sourceCapturePath": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy277b0067jkfo0k01r09t/practice.pcap",
+      "sourceCapturePath": "practice.pcap",
       "sourceCaptureSha256": "e10afad728c59c439fda842c80ef7b18f366c20922299ea3919b558f2ac09337",
       "sourcePreserved": true,
       "liveCaptureStarted": false,
@@ -126,7 +124,7 @@
             },
             {
               "id": "2097172",
-              "name": "Wireshark \u00b7 Packet 10 \u00b7 practice.pcap"
+              "name": "Wireshark · Packet 10 · practice.pcap"
             }
           ]
         }

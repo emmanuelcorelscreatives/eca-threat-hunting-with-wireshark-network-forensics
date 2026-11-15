@@ -7,11 +7,11 @@
       "name": "safe-rebuild",
       "argv": [
         "python3",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/timing-direction-completion-v1/kit/offline-builder.py",
+        "offline-builder.py",
         "--spec",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/timing-direction-completion-v1/kit/executed-fixture-spec.json",
+        "executed-fixture-spec.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/timing-direction-completion-v1/rebuild-v2/practice.pcap"
+        "practice.pcap"
       ],
       "returncode": 0,
       "stdout": "safe-rebuild.stdout.txt",
@@ -21,11 +21,11 @@
       "name": "overwrite-refused",
       "argv": [
         "python3",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/timing-direction-completion-v1/kit/offline-builder.py",
+        "offline-builder.py",
         "--spec",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/timing-direction-completion-v1/kit/executed-fixture-spec.json",
+        "executed-fixture-spec.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/timing-direction-completion-v1/rebuild-v2/practice.pcap"
+        "practice.pcap"
       ],
       "returncode": 1,
       "stdout": "overwrite-refused.stdout.txt",
@@ -34,7 +34,7 @@
     {
       "name": "decoded-dns",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -77,7 +77,7 @@
     {
       "name": "all-dns",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -118,7 +118,7 @@
     {
       "name": "requests",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -159,7 +159,7 @@
     {
       "name": "responses",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -200,7 +200,7 @@
     {
       "name": "capinfos-count",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "-c",
         "practice.pcap"
       ],

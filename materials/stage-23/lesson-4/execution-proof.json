@@ -4,9 +4,9 @@
     {
       "args": [
         "python3",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage23l4-complete-kit-v1/cmuxy292e00mjjkfohg5zkwii/builder.py",
+        "builder.py",
         "--spec",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage23l4-complete-kit-v1/cmuxy292e00mjjkfohg5zkwii/fixture-spec.json",
+        "fixture-spec.json",
         "--output",
         "/tmp/tmp_e_yim0o/rebuilt.pcap"
       ],
@@ -16,9 +16,9 @@
     },
     {
       "args": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage23l4-complete-kit-v1/cmuxy292e00mjjkfohg5zkwii/practice.pcap",
+        "practice.pcap",
         "-T",
         "fields",
         "-E",
@@ -52,13 +52,13 @@
     },
     {
       "args": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage23l4-complete-kit-v1/cmuxy292e00mjjkfohg5zkwii/practice.pcap",
+        "practice.pcap",
         "-Y",
         "tcp.port == 80 && ip.addr == 198.51.100.20 && ip.addr == 192.0.2.11 && frame.time_epoch >= 1741082400.000000 && frame.time_epoch < 1741082401.000000",
         "-w",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage23l4-complete-kit-v1/cmuxy292e00mjjkfohg5zkwii/C01-original.pcapng"
+        "C01-original.pcapng"
       ],
       "returncode": 0,
       "stdout": "C01-extract.stdout.txt",
@@ -66,13 +66,13 @@
     },
     {
       "args": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage23l4-complete-kit-v1/cmuxy292e00mjjkfohg5zkwii/practice.pcap",
+        "practice.pcap",
         "-Y",
         "tcp.port == 80 && ip.addr == 198.51.100.20 && ip.addr == 192.0.2.12 && frame.time_epoch >= 1741082460.000000 && frame.time_epoch < 1741082461.000000",
         "-w",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage23l4-complete-kit-v1/cmuxy292e00mjjkfohg5zkwii/C02-original.pcapng"
+        "C02-original.pcapng"
       ],
       "returncode": 0,
       "stdout": "C02-extract.stdout.txt",
@@ -80,13 +80,13 @@
     },
     {
       "args": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage23l4-complete-kit-v1/cmuxy292e00mjjkfohg5zkwii/practice.pcap",
+        "practice.pcap",
         "-Y",
         "tcp.port == 80 && ip.addr == 198.51.100.20 && ip.addr == 192.0.2.13 && frame.time_epoch >= 1741082520.000000 && frame.time_epoch < 1741082521.000000",
         "-w",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage23l4-complete-kit-v1/cmuxy292e00mjjkfohg5zkwii/C03-original.pcapng"
+        "C03-original.pcapng"
       ],
       "returncode": 0,
       "stdout": "C03-extract.stdout.txt",
@@ -94,13 +94,13 @@
     },
     {
       "args": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage23l4-complete-kit-v1/cmuxy292e00mjjkfohg5zkwii/practice.pcap",
+        "practice.pcap",
         "-Y",
         "tcp.port == 80 && ip.addr == 198.51.100.20 && ip.addr == 192.0.2.14 && frame.time_epoch >= 1741082580.000000 && frame.time_epoch < 1741082581.000000",
         "-w",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage23l4-complete-kit-v1/cmuxy292e00mjjkfohg5zkwii/C04-original.pcapng"
+        "C04-original.pcapng"
       ],
       "returncode": 0,
       "stdout": "C04-extract.stdout.txt",
@@ -108,13 +108,13 @@
     },
     {
       "args": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage23l4-complete-kit-v1/cmuxy292e00mjjkfohg5zkwii/practice.pcap",
+        "practice.pcap",
         "-Y",
         "tcp.port == 80 && ip.addr == 198.51.100.20 && ip.addr == 192.0.2.15 && frame.time_epoch >= 1741082640.000000 && frame.time_epoch < 1741082641.000000",
         "-w",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage23l4-complete-kit-v1/cmuxy292e00mjjkfohg5zkwii/C05-original.pcapng"
+        "C05-original.pcapng"
       ],
       "returncode": 0,
       "stdout": "C05-extract.stdout.txt",
@@ -126,7 +126,7 @@
         "-m",
         "zipfile",
         "-t",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage23l4-complete-kit-v1/cmuxy292e00mjjkfohg5zkwii/captures-and-logs.zip"
+        "captures-and-logs.zip"
       ],
       "returncode": 0,
       "stdout": "inner-zip-test.stdout.txt",
@@ -134,11 +134,11 @@
     },
     {
       "args": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "-a",
         "-e",
         "-c",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage23l4-complete-kit-v1/cmuxy292e00mjjkfohg5zkwii/practice.pcap"
+        "practice.pcap"
       ],
       "returncode": 0,
       "stdout": "verified-capture-info.stdout.txt",
@@ -146,9 +146,9 @@
     },
     {
       "args": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage23l4-complete-kit-v1/cmuxy292e00mjjkfohg5zkwii/practice.pcap",
+        "practice.pcap",
         "-Y",
         "_ws.malformed",
         "-T",

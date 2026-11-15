@@ -31,7 +31,7 @@
 
 # Directory to start in when opening File Open dialog.
 # A path to a directory
-#gui.fileopen.dir: /var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/fragmentation-materials-worker-v1/kit-v2
+#gui.fileopen.dir: kit-v2
 
 # The preview timeout in the File Open dialog
 # A decimal number

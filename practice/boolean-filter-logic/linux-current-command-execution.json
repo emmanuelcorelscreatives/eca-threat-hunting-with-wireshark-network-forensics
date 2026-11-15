@@ -1,15 +1,14 @@
 {
   "at": "2026-11-12T00:06:06.951855+00:00",
-  "projectId": "cmuxy26yq0047jkfojipiv5ts",
-  "capturePath": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy26yq0047jkfojipiv5ts/practice.pcap",
+  "capturePath": "practice.pcap",
   "captureSha256": "a39a5ab5c482a49eb62652f502e7cdc8ea8de34294edb19309cbd8a1af03619c",
-  "binaryPath": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+  "binaryPath": "tshark",
   "binarySha256": "382ed0c190adcdb8d16e649953ba883ead291c7c983e4ffe86f3600815e9b72c",
   "version": "TShark (Wireshark) 4.4.0 (Git commit d2c2b3dcc818).\n\nCopyright 1998-2024 Gerald Combs <gerald@wireshark.org> and contributors.\nLicensed under the terms of the GNU General Public License (version 2 or later).\nThis is free software; see the file named COPYING in the distribution. There is\nNO WARRANTY; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\nCompiled (64-bit) using GCC 13.3.0, with GLib 2.80.0, with libpcap, without\nPOSIX capabilities, without libnl, with zlib 1.3, without zlib-ng, with PCRE2,\nwithout Lua, without GnuTLS, with Gcrypt 1.10.3, without Kerberos, without\nMaxMind, without nghttp2, without nghttp3, without brotli, without LZ4, without\nZstandard, without Snappy, without libxml2, without libsmi, with binary plugins.\n\nRunning on Linux 6.8.0-51-generic, with Intel(R) Xeon(R) CPU E5-2695 v4 @\n2.10GHz (with SSE4.2), with 257794 MB of physical memory, with GLib 2.80.0, with\nlibpcap 1.10.4 (with TPACKET_V3), with zlib 1.3, with PCRE2 10.42 2022-12-11,\nwith c-ares 1.27.0, with Gcrypt 1.10.3, with LC_TYPE=C.UTF-8, binary plugins\nsupported.\n",
   "commands": [
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -19,7 +18,7 @@
         "-e",
         "frame.number"
       ],
-      "cwd": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy26yq0047jkfojipiv5ts",
+      "cwd": "[internal identifier omitted]",
       "timezone": "UTC",
       "exitCode": 0,
       "stdoutFile": "command-01.stdout.txt",
@@ -29,7 +28,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -39,7 +38,7 @@
         "-e",
         "frame.number"
       ],
-      "cwd": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy26yq0047jkfojipiv5ts",
+      "cwd": "[internal identifier omitted]",
       "timezone": "UTC",
       "exitCode": 0,
       "stdoutFile": "command-02.stdout.txt",
@@ -49,7 +48,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -59,7 +58,7 @@
         "-e",
         "frame.number"
       ],
-      "cwd": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy26yq0047jkfojipiv5ts",
+      "cwd": "[internal identifier omitted]",
       "timezone": "UTC",
       "exitCode": 0,
       "stdoutFile": "command-03.stdout.txt",
@@ -69,7 +68,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -79,7 +78,7 @@
         "-e",
         "frame.number"
       ],
-      "cwd": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy26yq0047jkfojipiv5ts",
+      "cwd": "[internal identifier omitted]",
       "timezone": "UTC",
       "exitCode": 0,
       "stdoutFile": "command-04.stdout.txt",
@@ -89,7 +88,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -99,7 +98,7 @@
         "-e",
         "frame.number"
       ],
-      "cwd": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy26yq0047jkfojipiv5ts",
+      "cwd": "[internal identifier omitted]",
       "timezone": "UTC",
       "exitCode": 0,
       "stdoutFile": "command-05.stdout.txt",
@@ -109,7 +108,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -119,7 +118,7 @@
         "-e",
         "frame.number"
       ],
-      "cwd": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy26yq0047jkfojipiv5ts",
+      "cwd": "[internal identifier omitted]",
       "timezone": "UTC",
       "exitCode": 0,
       "stdoutFile": "command-06.stdout.txt",
@@ -129,7 +128,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -139,7 +138,7 @@
         "-e",
         "frame.number"
       ],
-      "cwd": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy26yq0047jkfojipiv5ts",
+      "cwd": "[internal identifier omitted]",
       "timezone": "UTC",
       "exitCode": 0,
       "stdoutFile": "command-07.stdout.txt",
@@ -149,7 +148,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -159,7 +158,7 @@
         "-e",
         "frame.number"
       ],
-      "cwd": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy26yq0047jkfojipiv5ts",
+      "cwd": "[internal identifier omitted]",
       "timezone": "UTC",
       "exitCode": 0,
       "stdoutFile": "command-08.stdout.txt",
@@ -169,7 +168,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -179,7 +178,7 @@
         "-e",
         "frame.number"
       ],
-      "cwd": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy26yq0047jkfojipiv5ts",
+      "cwd": "[internal identifier omitted]",
       "timezone": "UTC",
       "exitCode": 0,
       "stdoutFile": "command-09.stdout.txt",
@@ -189,7 +188,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -199,7 +198,7 @@
         "-e",
         "frame.number"
       ],
-      "cwd": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy26yq0047jkfojipiv5ts",
+      "cwd": "[internal identifier omitted]",
       "timezone": "UTC",
       "exitCode": 0,
       "stdoutFile": "command-10.stdout.txt",
@@ -209,7 +208,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -219,7 +218,7 @@
         "-e",
         "frame.number"
       ],
-      "cwd": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy26yq0047jkfojipiv5ts",
+      "cwd": "[internal identifier omitted]",
       "timezone": "UTC",
       "exitCode": 0,
       "stdoutFile": "command-11.stdout.txt",
@@ -229,7 +228,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -239,7 +238,7 @@
         "-e",
         "frame.number"
       ],
-      "cwd": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy26yq0047jkfojipiv5ts",
+      "cwd": "[internal identifier omitted]",
       "timezone": "UTC",
       "exitCode": 0,
       "stdoutFile": "command-12.stdout.txt",
@@ -249,7 +248,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -259,7 +258,7 @@
         "-e",
         "frame.number"
       ],
-      "cwd": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy26yq0047jkfojipiv5ts",
+      "cwd": "[internal identifier omitted]",
       "timezone": "UTC",
       "exitCode": 0,
       "stdoutFile": "command-13.stdout.txt",
@@ -269,7 +268,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -279,7 +278,7 @@
         "-e",
         "frame.number"
       ],
-      "cwd": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy26yq0047jkfojipiv5ts",
+      "cwd": "[internal identifier omitted]",
       "timezone": "UTC",
       "exitCode": 0,
       "stdoutFile": "command-14.stdout.txt",
@@ -289,7 +288,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-T",
@@ -305,7 +304,7 @@
         "-e",
         "tcp.flags.str"
       ],
-      "cwd": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy26yq0047jkfojipiv5ts",
+      "cwd": "[internal identifier omitted]",
       "timezone": "UTC",
       "exitCode": 0,
       "stdoutFile": "command-15.stdout.txt",
@@ -317,6 +316,5 @@
   "allCommandsAccepted": true,
   "sourceCapturePreserved": true,
   "guiVerified": false,
-  "windowsVerified": false,
-  "materialApprovalGranted": false
+  "windowsVerified": false
 }

@@ -54,11 +54,11 @@
     {
       "args": [
         "python3",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/weak-indicator-stage16l1-v1/kit/tools/build_capture.py",
+        "build_capture.py",
         "--scenario",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/weak-indicator-stage16l1-v1/kit/scenario.json",
+        "scenario.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/weak-indicator-stage16l1-v1/rebuild.pcap"
+        "rebuild.pcap"
       ],
       "exitCode": 0,
       "stdout": "rebuild.stdout.txt",
@@ -66,7 +66,7 @@
     },
     {
       "args": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "--version"
       ],
       "exitCode": 0,
@@ -75,9 +75,9 @@
     },
     {
       "args": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/weak-indicator-stage16l1-v1/kit/practice.pcap",
+        "practice.pcap",
         "-V"
       ],
       "exitCode": 0,
@@ -86,9 +86,9 @@
     },
     {
       "args": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/weak-indicator-stage16l1-v1/kit/practice.pcap",
+        "practice.pcap",
         "-q",
         "-z",
         "conv,tcp,ip.addr == 10.77.0.15 && frame.time_epoch >= 1739354400 && frame.time_epoch < 1739355000"
@@ -99,9 +99,9 @@
     },
     {
       "args": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/weak-indicator-stage16l1-v1/kit/practice.pcap",
+        "practice.pcap",
         "-q",
         "-z",
         "follow,tcp,ascii,1"
@@ -112,9 +112,9 @@
     },
     {
       "args": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/weak-indicator-stage16l1-v1/kit/practice.pcap",
+        "practice.pcap",
         "-Y",
         "ip.addr == 10.77.0.15 && ip.addr == 198.51.100.44 && frame.time_epoch >= 1739354400 && frame.time_epoch < 1739355000",
         "-T",
@@ -135,13 +135,13 @@
     {
       "args": [
         "python3",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/weak-indicator-stage16l1-v1/kit/tools/check_capture.py",
+        "check_capture.py",
         "--scenario",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/weak-indicator-stage16l1-v1/kit/scenario.json",
+        "scenario.json",
         "--capture",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/weak-indicator-stage16l1-v1/kit/practice.pcap",
+        "practice.pcap",
         "--tshark",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark"
+        "tshark"
       ],
       "exitCode": 0,
       "stdout": "independent-pcap-report.json"

@@ -13,15 +13,16 @@ Frame 1: 78 bytes on wire (624 bits), 78 bytes captured (624 bits)
     [Frame is marked: False]
     [Frame is ignored: False]
     [Protocols in frame: eth:ethertype:ip:udp:dns]
-Ethernet II, Src: 02:00:00:00:00:10 (02:00:00:00:00:10), Dst: 02:00:00:00:00:53 (02:00:00:00:00:53)
-    Destination: 02:00:00:00:00:53 (02:00:00:00:00:53)
+Ethernet II, Src: 02:00:00:00:00:10, Dst: 02:00:00:00:00:53
+    Destination: 02:00:00:00:00:53
+        Address: 02:00:00:00:00:53
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
-    Source: 02:00:00:00:00:10 (02:00:00:00:00:10)
+    Source: 02:00:00:00:00:10
+        Address: 02:00:00:00:00:10
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
-    [Stream index: 0]
 Internet Protocol Version 4, Src: 192.0.2.10, Dst: 192.0.2.53
     0100 .... = Version: 4
     .... 0101 = Header Length: 20 bytes (5)
@@ -41,7 +42,6 @@ Internet Protocol Version 4, Src: 192.0.2.10, Dst: 192.0.2.53
     [Header checksum status: Unverified]
     Source Address: 192.0.2.10
     Destination Address: 192.0.2.53
-    [Stream index: 0]
 User Datagram Protocol, Src Port: 53001, Dst Port: 53
     Source Port: 53001
     Destination Port: 53
@@ -49,7 +49,6 @@ User Datagram Protocol, Src Port: 53001, Dst Port: 53
     Checksum: 0x8799 [unverified]
     [Checksum Status: Unverified]
     [Stream index: 0]
-    [Stream Packet Number: 1]
     [Timestamps]
         [Time since first frame: 0.000000000 seconds]
         [Time since previous frame: 0.000000000 seconds]
@@ -90,15 +89,16 @@ Frame 2: 122 bytes on wire (976 bits), 122 bytes captured (976 bits)
     [Frame is marked: False]
     [Frame is ignored: False]
     [Protocols in frame: eth:ethertype:ip:udp:dns]
-Ethernet II, Src: 02:00:00:00:00:10 (02:00:00:00:00:10), Dst: 02:00:00:00:00:53 (02:00:00:00:00:53)
-    Destination: 02:00:00:00:00:53 (02:00:00:00:00:53)
+Ethernet II, Src: 02:00:00:00:00:53, Dst: 02:00:00:00:00:10
+    Destination: 02:00:00:00:00:10
+        Address: 02:00:00:00:00:10
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
-    Source: 02:00:00:00:00:10 (02:00:00:00:00:10)
+    Source: 02:00:00:00:00:53
+        Address: 02:00:00:00:00:53
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
-    [Stream index: 0]
 Internet Protocol Version 4, Src: 192.0.2.53, Dst: 192.0.2.10
     0100 .... = Version: 4
     .... 0101 = Header Length: 20 bytes (5)
@@ -118,7 +118,6 @@ Internet Protocol Version 4, Src: 192.0.2.53, Dst: 192.0.2.10
     [Header checksum status: Unverified]
     Source Address: 192.0.2.53
     Destination Address: 192.0.2.10
-    [Stream index: 0]
 User Datagram Protocol, Src Port: 53, Dst Port: 53001
     Source Port: 53
     Destination Port: 53001
@@ -126,7 +125,6 @@ User Datagram Protocol, Src Port: 53, Dst Port: 53001
     Checksum: 0x4083 [unverified]
     [Checksum Status: Unverified]
     [Stream index: 0]
-    [Stream Packet Number: 2]
     [Timestamps]
         [Time since first frame: 0.050000000 seconds]
         [Time since previous frame: 0.050000000 seconds]
@@ -181,15 +179,16 @@ Frame 3: 78 bytes on wire (624 bits), 78 bytes captured (624 bits)
     [Frame is marked: False]
     [Frame is ignored: False]
     [Protocols in frame: eth:ethertype:ip:udp:dns]
-Ethernet II, Src: 02:00:00:00:00:10 (02:00:00:00:00:10), Dst: 02:00:00:00:00:53 (02:00:00:00:00:53)
-    Destination: 02:00:00:00:00:53 (02:00:00:00:00:53)
+Ethernet II, Src: 02:00:00:00:00:10, Dst: 02:00:00:00:00:53
+    Destination: 02:00:00:00:00:53
+        Address: 02:00:00:00:00:53
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
-    Source: 02:00:00:00:00:10 (02:00:00:00:00:10)
+    Source: 02:00:00:00:00:10
+        Address: 02:00:00:00:00:10
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
-    [Stream index: 0]
 Internet Protocol Version 4, Src: 192.0.2.10, Dst: 192.0.2.53
     0100 .... = Version: 4
     .... 0101 = Header Length: 20 bytes (5)
@@ -209,7 +208,6 @@ Internet Protocol Version 4, Src: 192.0.2.10, Dst: 192.0.2.53
     [Header checksum status: Unverified]
     Source Address: 192.0.2.10
     Destination Address: 192.0.2.53
-    [Stream index: 0]
 User Datagram Protocol, Src Port: 53002, Dst Port: 53
     Source Port: 53002
     Destination Port: 53
@@ -217,7 +215,6 @@ User Datagram Protocol, Src Port: 53002, Dst Port: 53
     Checksum: 0x8797 [unverified]
     [Checksum Status: Unverified]
     [Stream index: 1]
-    [Stream Packet Number: 1]
     [Timestamps]
         [Time since first frame: 0.000000000 seconds]
         [Time since previous frame: 0.000000000 seconds]
@@ -258,15 +255,16 @@ Frame 4: 122 bytes on wire (976 bits), 122 bytes captured (976 bits)
     [Frame is marked: False]
     [Frame is ignored: False]
     [Protocols in frame: eth:ethertype:ip:udp:dns]
-Ethernet II, Src: 02:00:00:00:00:10 (02:00:00:00:00:10), Dst: 02:00:00:00:00:53 (02:00:00:00:00:53)
-    Destination: 02:00:00:00:00:53 (02:00:00:00:00:53)
+Ethernet II, Src: 02:00:00:00:00:53, Dst: 02:00:00:00:00:10
+    Destination: 02:00:00:00:00:10
+        Address: 02:00:00:00:00:10
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
-    Source: 02:00:00:00:00:10 (02:00:00:00:00:10)
+    Source: 02:00:00:00:00:53
+        Address: 02:00:00:00:00:53
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
-    [Stream index: 0]
 Internet Protocol Version 4, Src: 192.0.2.53, Dst: 192.0.2.10
     0100 .... = Version: 4
     .... 0101 = Header Length: 20 bytes (5)
@@ -286,7 +284,6 @@ Internet Protocol Version 4, Src: 192.0.2.53, Dst: 192.0.2.10
     [Header checksum status: Unverified]
     Source Address: 192.0.2.53
     Destination Address: 192.0.2.10
-    [Stream index: 0]
 User Datagram Protocol, Src Port: 53, Dst Port: 53002
     Source Port: 53
     Destination Port: 53002
@@ -294,7 +291,6 @@ User Datagram Protocol, Src Port: 53, Dst Port: 53002
     Checksum: 0x4081 [unverified]
     [Checksum Status: Unverified]
     [Stream index: 1]
-    [Stream Packet Number: 2]
     [Timestamps]
         [Time since first frame: 0.050000000 seconds]
         [Time since previous frame: 0.050000000 seconds]
@@ -349,15 +345,16 @@ Frame 5: 90 bytes on wire (720 bits), 90 bytes captured (720 bits)
     [Frame is marked: False]
     [Frame is ignored: False]
     [Protocols in frame: eth:ethertype:ip:udp:dns]
-Ethernet II, Src: 02:00:00:00:00:10 (02:00:00:00:00:10), Dst: 02:00:00:00:00:53 (02:00:00:00:00:53)
-    Destination: 02:00:00:00:00:53 (02:00:00:00:00:53)
+Ethernet II, Src: 02:00:00:00:00:10, Dst: 02:00:00:00:00:53
+    Destination: 02:00:00:00:00:53
+        Address: 02:00:00:00:00:53
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
-    Source: 02:00:00:00:00:10 (02:00:00:00:00:10)
+    Source: 02:00:00:00:00:10
+        Address: 02:00:00:00:00:10
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
-    [Stream index: 0]
 Internet Protocol Version 4, Src: 192.0.2.10, Dst: 192.0.2.53
     0100 .... = Version: 4
     .... 0101 = Header Length: 20 bytes (5)
@@ -377,7 +374,6 @@ Internet Protocol Version 4, Src: 192.0.2.10, Dst: 192.0.2.53
     [Header checksum status: Unverified]
     Source Address: 192.0.2.10
     Destination Address: 192.0.2.53
-    [Stream index: 0]
 User Datagram Protocol, Src Port: 53003, Dst Port: 53
     Source Port: 53003
     Destination Port: 53
@@ -385,7 +381,6 @@ User Datagram Protocol, Src Port: 53003, Dst Port: 53
     Checksum: 0x6510 [unverified]
     [Checksum Status: Unverified]
     [Stream index: 2]
-    [Stream Packet Number: 1]
     [Timestamps]
         [Time since first frame: 0.000000000 seconds]
         [Time since previous frame: 0.000000000 seconds]
@@ -426,15 +421,16 @@ Frame 6: 126 bytes on wire (1008 bits), 126 bytes captured (1008 bits)
     [Frame is marked: False]
     [Frame is ignored: False]
     [Protocols in frame: eth:ethertype:ip:udp:dns]
-Ethernet II, Src: 02:00:00:00:00:10 (02:00:00:00:00:10), Dst: 02:00:00:00:00:53 (02:00:00:00:00:53)
-    Destination: 02:00:00:00:00:53 (02:00:00:00:00:53)
+Ethernet II, Src: 02:00:00:00:00:53, Dst: 02:00:00:00:00:10
+    Destination: 02:00:00:00:00:10
+        Address: 02:00:00:00:00:10
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
-    Source: 02:00:00:00:00:10 (02:00:00:00:00:10)
+    Source: 02:00:00:00:00:53
+        Address: 02:00:00:00:00:53
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
-    [Stream index: 0]
 Internet Protocol Version 4, Src: 192.0.2.53, Dst: 192.0.2.10
     0100 .... = Version: 4
     .... 0101 = Header Length: 20 bytes (5)
@@ -454,7 +450,6 @@ Internet Protocol Version 4, Src: 192.0.2.53, Dst: 192.0.2.10
     [Header checksum status: Unverified]
     Source Address: 192.0.2.53
     Destination Address: 192.0.2.10
-    [Stream index: 0]
 User Datagram Protocol, Src Port: 53, Dst Port: 53003
     Source Port: 53
     Destination Port: 53003
@@ -462,7 +457,6 @@ User Datagram Protocol, Src Port: 53, Dst Port: 53003
     Checksum: 0x90d6 [unverified]
     [Checksum Status: Unverified]
     [Stream index: 2]
-    [Stream Packet Number: 2]
     [Timestamps]
         [Time since first frame: 0.050000000 seconds]
         [Time since previous frame: 0.050000000 seconds]
@@ -523,15 +517,16 @@ Frame 7: 90 bytes on wire (720 bits), 90 bytes captured (720 bits)
     [Frame is marked: False]
     [Frame is ignored: False]
     [Protocols in frame: eth:ethertype:ip:udp:dns]
-Ethernet II, Src: 02:00:00:00:00:10 (02:00:00:00:00:10), Dst: 02:00:00:00:00:53 (02:00:00:00:00:53)
-    Destination: 02:00:00:00:00:53 (02:00:00:00:00:53)
+Ethernet II, Src: 02:00:00:00:00:10, Dst: 02:00:00:00:00:53
+    Destination: 02:00:00:00:00:53
+        Address: 02:00:00:00:00:53
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
-    Source: 02:00:00:00:00:10 (02:00:00:00:00:10)
+    Source: 02:00:00:00:00:10
+        Address: 02:00:00:00:00:10
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
-    [Stream index: 0]
 Internet Protocol Version 4, Src: 192.0.2.10, Dst: 192.0.2.53
     0100 .... = Version: 4
     .... 0101 = Header Length: 20 bytes (5)
@@ -551,7 +546,6 @@ Internet Protocol Version 4, Src: 192.0.2.10, Dst: 192.0.2.53
     [Header checksum status: Unverified]
     Source Address: 192.0.2.10
     Destination Address: 192.0.2.53
-    [Stream index: 0]
 User Datagram Protocol, Src Port: 53004, Dst Port: 53
     Source Port: 53004
     Destination Port: 53
@@ -559,7 +553,6 @@ User Datagram Protocol, Src Port: 53004, Dst Port: 53
     Checksum: 0x651f [unverified]
     [Checksum Status: Unverified]
     [Stream index: 3]
-    [Stream Packet Number: 1]
     [Timestamps]
         [Time since first frame: 0.000000000 seconds]
         [Time since previous frame: 0.000000000 seconds]
@@ -600,15 +593,16 @@ Frame 8: 121 bytes on wire (968 bits), 121 bytes captured (968 bits)
     [Frame is marked: False]
     [Frame is ignored: False]
     [Protocols in frame: eth:ethertype:ip:udp:dns]
-Ethernet II, Src: 02:00:00:00:00:10 (02:00:00:00:00:10), Dst: 02:00:00:00:00:53 (02:00:00:00:00:53)
-    Destination: 02:00:00:00:00:53 (02:00:00:00:00:53)
+Ethernet II, Src: 02:00:00:00:00:53, Dst: 02:00:00:00:00:10
+    Destination: 02:00:00:00:00:10
+        Address: 02:00:00:00:00:10
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
-    Source: 02:00:00:00:00:10 (02:00:00:00:00:10)
+    Source: 02:00:00:00:00:53
+        Address: 02:00:00:00:00:53
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
-    [Stream index: 0]
 Internet Protocol Version 4, Src: 192.0.2.53, Dst: 192.0.2.10
     0100 .... = Version: 4
     .... 0101 = Header Length: 20 bytes (5)
@@ -628,7 +622,6 @@ Internet Protocol Version 4, Src: 192.0.2.53, Dst: 192.0.2.10
     [Header checksum status: Unverified]
     Source Address: 192.0.2.53
     Destination Address: 192.0.2.10
-    [Stream index: 0]
 User Datagram Protocol, Src Port: 53, Dst Port: 53004
     Source Port: 53
     Destination Port: 53004
@@ -636,7 +629,6 @@ User Datagram Protocol, Src Port: 53, Dst Port: 53004
     Checksum: 0x4c87 [unverified]
     [Checksum Status: Unverified]
     [Stream index: 3]
-    [Stream Packet Number: 2]
     [Timestamps]
         [Time since first frame: 0.050000000 seconds]
         [Time since previous frame: 0.050000000 seconds]
@@ -692,15 +684,16 @@ Frame 9: 85 bytes on wire (680 bits), 85 bytes captured (680 bits)
     [Frame is marked: False]
     [Frame is ignored: False]
     [Protocols in frame: eth:ethertype:ip:udp:dns]
-Ethernet II, Src: 02:00:00:00:00:10 (02:00:00:00:00:10), Dst: 02:00:00:00:00:53 (02:00:00:00:00:53)
-    Destination: 02:00:00:00:00:53 (02:00:00:00:00:53)
+Ethernet II, Src: 02:00:00:00:00:20, Dst: 02:00:00:00:00:53
+    Destination: 02:00:00:00:00:53
+        Address: 02:00:00:00:00:53
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
-    Source: 02:00:00:00:00:10 (02:00:00:00:00:10)
+    Source: 02:00:00:00:00:20
+        Address: 02:00:00:00:00:20
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
-    [Stream index: 0]
 Internet Protocol Version 4, Src: 192.0.2.20, Dst: 192.0.2.53
     0100 .... = Version: 4
     .... 0101 = Header Length: 20 bytes (5)
@@ -720,7 +713,6 @@ Internet Protocol Version 4, Src: 192.0.2.20, Dst: 192.0.2.53
     [Header checksum status: Unverified]
     Source Address: 192.0.2.20
     Destination Address: 192.0.2.53
-    [Stream index: 1]
 User Datagram Protocol, Src Port: 53005, Dst Port: 53
     Source Port: 53005
     Destination Port: 53
@@ -728,7 +720,6 @@ User Datagram Protocol, Src Port: 53005, Dst Port: 53
     Checksum: 0x7ec3 [unverified]
     [Checksum Status: Unverified]
     [Stream index: 4]
-    [Stream Packet Number: 1]
     [Timestamps]
         [Time since first frame: 0.000000000 seconds]
         [Time since previous frame: 0.000000000 seconds]
@@ -753,7 +744,6 @@ Domain Name System (query)
             [Label Count: 4]
             Type: A (1) (Host Address)
             Class: IN (0x0001)
-
 Frame 10: 85 bytes on wire (680 bits), 85 bytes captured (680 bits)
     Encapsulation type: Ethernet (1)
     Arrival Time: Nov 12, 2025 00:00:15.050000000 UTC
@@ -769,15 +759,16 @@ Frame 10: 85 bytes on wire (680 bits), 85 bytes captured (680 bits)
     [Frame is marked: False]
     [Frame is ignored: False]
     [Protocols in frame: eth:ethertype:ip:udp:dns]
-Ethernet II, Src: 02:00:00:00:00:10 (02:00:00:00:00:10), Dst: 02:00:00:00:00:53 (02:00:00:00:00:53)
-    Destination: 02:00:00:00:00:53 (02:00:00:00:00:53)
+Ethernet II, Src: 02:00:00:00:00:53, Dst: 02:00:00:00:00:20
+    Destination: 02:00:00:00:00:20
+        Address: 02:00:00:00:00:20
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
-    Source: 02:00:00:00:00:10 (02:00:00:00:00:10)
+    Source: 02:00:00:00:00:53
+        Address: 02:00:00:00:00:53
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
-    [Stream index: 0]
 Internet Protocol Version 4, Src: 192.0.2.53, Dst: 192.0.2.20
     0100 .... = Version: 4
     .... 0101 = Header Length: 20 bytes (5)
@@ -797,7 +788,6 @@ Internet Protocol Version 4, Src: 192.0.2.53, Dst: 192.0.2.20
     [Header checksum status: Unverified]
     Source Address: 192.0.2.53
     Destination Address: 192.0.2.20
-    [Stream index: 1]
 User Datagram Protocol, Src Port: 53, Dst Port: 53005
     Source Port: 53
     Destination Port: 53005
@@ -805,7 +795,6 @@ User Datagram Protocol, Src Port: 53, Dst Port: 53005
     Checksum: 0xfe3f [unverified]
     [Checksum Status: Unverified]
     [Stream index: 4]
-    [Stream Packet Number: 2]
     [Timestamps]
         [Time since first frame: 0.050000000 seconds]
         [Time since previous frame: 0.050000000 seconds]
@@ -852,15 +841,16 @@ Frame 11: 85 bytes on wire (680 bits), 85 bytes captured (680 bits)
     [Frame is marked: False]
     [Frame is ignored: False]
     [Protocols in frame: eth:ethertype:ip:udp:dns]
-Ethernet II, Src: 02:00:00:00:00:10 (02:00:00:00:00:10), Dst: 02:00:00:00:00:53 (02:00:00:00:00:53)
-    Destination: 02:00:00:00:00:53 (02:00:00:00:00:53)
+Ethernet II, Src: 02:00:00:00:00:20, Dst: 02:00:00:00:00:53
+    Destination: 02:00:00:00:00:53
+        Address: 02:00:00:00:00:53
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
-    Source: 02:00:00:00:00:10 (02:00:00:00:00:10)
+    Source: 02:00:00:00:00:20
+        Address: 02:00:00:00:00:20
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
-    [Stream index: 0]
 Internet Protocol Version 4, Src: 192.0.2.20, Dst: 192.0.2.53
     0100 .... = Version: 4
     .... 0101 = Header Length: 20 bytes (5)
@@ -880,7 +870,6 @@ Internet Protocol Version 4, Src: 192.0.2.20, Dst: 192.0.2.53
     [Header checksum status: Unverified]
     Source Address: 192.0.2.20
     Destination Address: 192.0.2.53
-    [Stream index: 1]
 User Datagram Protocol, Src Port: 53006, Dst Port: 53
     Source Port: 53006
     Destination Port: 53
@@ -888,7 +877,6 @@ User Datagram Protocol, Src Port: 53006, Dst Port: 53
     Checksum: 0x7ec1 [unverified]
     [Checksum Status: Unverified]
     [Stream index: 5]
-    [Stream Packet Number: 1]
     [Timestamps]
         [Time since first frame: 0.000000000 seconds]
         [Time since previous frame: 0.000000000 seconds]
@@ -929,15 +917,16 @@ Frame 12: 85 bytes on wire (680 bits), 85 bytes captured (680 bits)
     [Frame is marked: False]
     [Frame is ignored: False]
     [Protocols in frame: eth:ethertype:ip:udp:dns]
-Ethernet II, Src: 02:00:00:00:00:10 (02:00:00:00:00:10), Dst: 02:00:00:00:00:53 (02:00:00:00:00:53)
-    Destination: 02:00:00:00:00:53 (02:00:00:00:00:53)
+Ethernet II, Src: 02:00:00:00:00:53, Dst: 02:00:00:00:00:20
+    Destination: 02:00:00:00:00:20
+        Address: 02:00:00:00:00:20
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
-    Source: 02:00:00:00:00:10 (02:00:00:00:00:10)
+    Source: 02:00:00:00:00:53
+        Address: 02:00:00:00:00:53
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
-    [Stream index: 0]
 Internet Protocol Version 4, Src: 192.0.2.53, Dst: 192.0.2.20
     0100 .... = Version: 4
     .... 0101 = Header Length: 20 bytes (5)
@@ -957,7 +946,6 @@ Internet Protocol Version 4, Src: 192.0.2.53, Dst: 192.0.2.20
     [Header checksum status: Unverified]
     Source Address: 192.0.2.53
     Destination Address: 192.0.2.20
-    [Stream index: 1]
 User Datagram Protocol, Src Port: 53, Dst Port: 53006
     Source Port: 53
     Destination Port: 53006
@@ -965,7 +953,6 @@ User Datagram Protocol, Src Port: 53, Dst Port: 53006
     Checksum: 0xfe3d [unverified]
     [Checksum Status: Unverified]
     [Stream index: 5]
-    [Stream Packet Number: 2]
     [Timestamps]
         [Time since first frame: 0.050000000 seconds]
         [Time since previous frame: 0.050000000 seconds]
@@ -1012,15 +999,16 @@ Frame 13: 97 bytes on wire (776 bits), 97 bytes captured (776 bits)
     [Frame is marked: False]
     [Frame is ignored: False]
     [Protocols in frame: eth:ethertype:ip:udp:dns]
-Ethernet II, Src: 02:00:00:00:00:10 (02:00:00:00:00:10), Dst: 02:00:00:00:00:53 (02:00:00:00:00:53)
-    Destination: 02:00:00:00:00:53 (02:00:00:00:00:53)
+Ethernet II, Src: 02:00:00:00:00:30, Dst: 02:00:00:00:00:53
+    Destination: 02:00:00:00:00:53
+        Address: 02:00:00:00:00:53
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
-    Source: 02:00:00:00:00:10 (02:00:00:00:00:10)
+    Source: 02:00:00:00:00:30
+        Address: 02:00:00:00:00:30
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
-    [Stream index: 0]
 Internet Protocol Version 4, Src: 192.0.2.30, Dst: 192.0.2.53
     0100 .... = Version: 4
     .... 0101 = Header Length: 20 bytes (5)
@@ -1040,7 +1028,6 @@ Internet Protocol Version 4, Src: 192.0.2.30, Dst: 192.0.2.53
     [Header checksum status: Unverified]
     Source Address: 192.0.2.30
     Destination Address: 192.0.2.53
-    [Stream index: 2]
 User Datagram Protocol, Src Port: 53007, Dst Port: 53
     Source Port: 53007
     Destination Port: 53
@@ -1048,7 +1035,6 @@ User Datagram Protocol, Src Port: 53007, Dst Port: 53
     Checksum: 0x1601 [unverified]
     [Checksum Status: Unverified]
     [Stream index: 6]
-    [Stream Packet Number: 1]
     [Timestamps]
         [Time since first frame: 0.000000000 seconds]
         [Time since previous frame: 0.000000000 seconds]
@@ -1089,15 +1075,16 @@ Frame 14: 113 bytes on wire (904 bits), 113 bytes captured (904 bits)
     [Frame is marked: False]
     [Frame is ignored: False]
     [Protocols in frame: eth:ethertype:ip:udp:dns]
-Ethernet II, Src: 02:00:00:00:00:10 (02:00:00:00:00:10), Dst: 02:00:00:00:00:53 (02:00:00:00:00:53)
-    Destination: 02:00:00:00:00:53 (02:00:00:00:00:53)
+Ethernet II, Src: 02:00:00:00:00:53, Dst: 02:00:00:00:00:30
+    Destination: 02:00:00:00:00:30
+        Address: 02:00:00:00:00:30
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
-    Source: 02:00:00:00:00:10 (02:00:00:00:00:10)
+    Source: 02:00:00:00:00:53
+        Address: 02:00:00:00:00:53
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
-    [Stream index: 0]
 Internet Protocol Version 4, Src: 192.0.2.53, Dst: 192.0.2.30
     0100 .... = Version: 4
     .... 0101 = Header Length: 20 bytes (5)
@@ -1117,7 +1104,6 @@ Internet Protocol Version 4, Src: 192.0.2.53, Dst: 192.0.2.30
     [Header checksum status: Unverified]
     Source Address: 192.0.2.53
     Destination Address: 192.0.2.30
-    [Stream index: 2]
 User Datagram Protocol, Src Port: 53, Dst Port: 53007
     Source Port: 53
     Destination Port: 53007
@@ -1125,7 +1111,6 @@ User Datagram Protocol, Src Port: 53, Dst Port: 53007
     Checksum: 0xea74 [unverified]
     [Checksum Status: Unverified]
     [Stream index: 6]
-    [Stream Packet Number: 2]
     [Timestamps]
         [Time since first frame: 0.050000000 seconds]
         [Time since previous frame: 0.050000000 seconds]
@@ -1180,15 +1165,16 @@ Frame 15: 97 bytes on wire (776 bits), 97 bytes captured (776 bits)
     [Frame is marked: False]
     [Frame is ignored: False]
     [Protocols in frame: eth:ethertype:ip:udp:dns]
-Ethernet II, Src: 02:00:00:00:00:10 (02:00:00:00:00:10), Dst: 02:00:00:00:00:53 (02:00:00:00:00:53)
-    Destination: 02:00:00:00:00:53 (02:00:00:00:00:53)
+Ethernet II, Src: 02:00:00:00:00:30, Dst: 02:00:00:00:00:53
+    Destination: 02:00:00:00:00:53
+        Address: 02:00:00:00:00:53
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
-    Source: 02:00:00:00:00:10 (02:00:00:00:00:10)
+    Source: 02:00:00:00:00:30
+        Address: 02:00:00:00:00:30
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
-    [Stream index: 0]
 Internet Protocol Version 4, Src: 192.0.2.30, Dst: 192.0.2.53
     0100 .... = Version: 4
     .... 0101 = Header Length: 20 bytes (5)
@@ -1208,7 +1194,6 @@ Internet Protocol Version 4, Src: 192.0.2.30, Dst: 192.0.2.53
     [Header checksum status: Unverified]
     Source Address: 192.0.2.30
     Destination Address: 192.0.2.53
-    [Stream index: 2]
 User Datagram Protocol, Src Port: 53008, Dst Port: 53
     Source Port: 53008
     Destination Port: 53
@@ -1216,7 +1201,6 @@ User Datagram Protocol, Src Port: 53008, Dst Port: 53
     Checksum: 0x14ff [unverified]
     [Checksum Status: Unverified]
     [Stream index: 7]
-    [Stream Packet Number: 1]
     [Timestamps]
         [Time since first frame: 0.000000000 seconds]
         [Time since previous frame: 0.000000000 seconds]
@@ -1257,15 +1241,16 @@ Frame 16: 113 bytes on wire (904 bits), 113 bytes captured (904 bits)
     [Frame is marked: False]
     [Frame is ignored: False]
     [Protocols in frame: eth:ethertype:ip:udp:dns]
-Ethernet II, Src: 02:00:00:00:00:10 (02:00:00:00:00:10), Dst: 02:00:00:00:00:53 (02:00:00:00:00:53)
-    Destination: 02:00:00:00:00:53 (02:00:00:00:00:53)
+Ethernet II, Src: 02:00:00:00:00:53, Dst: 02:00:00:00:00:30
+    Destination: 02:00:00:00:00:30
+        Address: 02:00:00:00:00:30
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
-    Source: 02:00:00:00:00:10 (02:00:00:00:00:10)
+    Source: 02:00:00:00:00:53
+        Address: 02:00:00:00:00:53
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
-    [Stream index: 0]
 Internet Protocol Version 4, Src: 192.0.2.53, Dst: 192.0.2.30
     0100 .... = Version: 4
     .... 0101 = Header Length: 20 bytes (5)
@@ -1285,7 +1270,6 @@ Internet Protocol Version 4, Src: 192.0.2.53, Dst: 192.0.2.30
     [Header checksum status: Unverified]
     Source Address: 192.0.2.53
     Destination Address: 192.0.2.30
-    [Stream index: 2]
 User Datagram Protocol, Src Port: 53, Dst Port: 53008
     Source Port: 53
     Destination Port: 53008
@@ -1293,7 +1277,6 @@ User Datagram Protocol, Src Port: 53, Dst Port: 53008
     Checksum: 0xe972 [unverified]
     [Checksum Status: Unverified]
     [Stream index: 7]
-    [Stream Packet Number: 2]
     [Timestamps]
         [Time since first frame: 0.050000000 seconds]
         [Time since previous frame: 0.050000000 seconds]
@@ -1348,15 +1331,16 @@ Frame 17: 97 bytes on wire (776 bits), 97 bytes captured (776 bits)
     [Frame is marked: False]
     [Frame is ignored: False]
     [Protocols in frame: eth:ethertype:ip:udp:dns]
-Ethernet II, Src: 02:00:00:00:00:10 (02:00:00:00:00:10), Dst: 02:00:00:00:00:53 (02:00:00:00:00:53)
-    Destination: 02:00:00:00:00:53 (02:00:00:00:00:53)
+Ethernet II, Src: 02:00:00:00:00:30, Dst: 02:00:00:00:00:53
+    Destination: 02:00:00:00:00:53
+        Address: 02:00:00:00:00:53
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
-    Source: 02:00:00:00:00:10 (02:00:00:00:00:10)
+    Source: 02:00:00:00:00:30
+        Address: 02:00:00:00:00:30
         .... ..1. .... .... .... .... = LG bit: Locally administered address (this is NOT the factory default)
         .... ...0 .... .... .... .... = IG bit: Individual address (unicast)
     Type: IPv4 (0x0800)
-    [Stream index: 0]
 Internet Protocol Version 4, Src: 192.0.2.30, Dst: 192.0.2.53
     0100 .... = Version: 4
     .... 0101 = Header Length: 20 bytes (5)
@@ -1376,7 +1360,6 @@ Internet Protocol Version 4, Src: 192.0.2.30, Dst: 192.0.2.53
     [Header checksum status: Unverified]
     Source Address: 192.0.2.30
     Destination Address: 192.0.2.53
-    [Stream index: 2]
 User Datagram Protocol, Src Port: 53009, Dst Port: 53
     Source Port: 53009
     Destination Port: 53
@@ -1384,7 +1367,6 @@ User Datagram Protocol, Src Port: 53009, Dst Port: 53
     Checksum: 0x13fd [unverified]
     [Checksum Status: Unverified]
     [Stream index: 8]
-    [Stream Packet Number: 1]
     [Timestamps]
         [Time since first frame: 0.000000000 seconds]
         [Time since previous frame: 0.000000000 seconds]

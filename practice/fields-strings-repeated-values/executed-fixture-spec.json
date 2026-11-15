@@ -5,9 +5,6 @@
   "purpose": "Supplemental offline display-filter practice for field presence, HTTP strings, repeated TCP ports and SYN values.",
   "scope": "New synthetic exercise; not the unavailable capture or observed evidence in the saved lecture.",
   "observationPoint": "Authored synthetic Ethernet frames, not a real collector.",
-  "sourceLessonProjects": [
-    "cmuxy26zi004djkfope7aui0r"
-  ],
   "events": [
     {
       "timestamp": "2025-02-03T09:00:00.000000Z",

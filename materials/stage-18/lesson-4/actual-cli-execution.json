@@ -3,9 +3,9 @@
   "commands": [
     {
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage18l4-current-kit-v1/cmuxy28id00hjjkfofayshnw9/ab.pcap",
+        "ab.pcap",
         "-T",
         "fields",
         "-e",
@@ -27,9 +27,9 @@
     },
     {
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage18l4-current-kit-v1/cmuxy28id00hjjkfofayshnw9/ab.pcap",
+        "ab.pcap",
         "-q",
         "-z",
         "conv,tcp"
@@ -38,9 +38,9 @@
     },
     {
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage18l4-current-kit-v1/cmuxy28id00hjjkfofayshnw9/ab.pcap",
+        "ab.pcap",
         "-Y",
         "_ws.malformed",
         "-T",
@@ -52,9 +52,9 @@
     },
     {
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage18l4-current-kit-v1/cmuxy28id00hjjkfofayshnw9/ab.pcap",
+        "ab.pcap",
         "-o",
         "ip.check_checksum:TRUE",
         "-o",
@@ -72,9 +72,9 @@
     },
     {
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage18l4-current-kit-v1/cmuxy28id00hjjkfofayshnw9/bc.pcap",
+        "bc.pcap",
         "-T",
         "fields",
         "-e",
@@ -96,9 +96,9 @@
     },
     {
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage18l4-current-kit-v1/cmuxy28id00hjjkfofayshnw9/bc.pcap",
+        "bc.pcap",
         "-q",
         "-z",
         "conv,tcp"
@@ -107,9 +107,9 @@
     },
     {
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage18l4-current-kit-v1/cmuxy28id00hjjkfofayshnw9/bc.pcap",
+        "bc.pcap",
         "-Y",
         "_ws.malformed",
         "-T",
@@ -121,9 +121,9 @@
     },
     {
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage18l4-current-kit-v1/cmuxy28id00hjjkfofayshnw9/bc.pcap",
+        "bc.pcap",
         "-o",
         "ip.check_checksum:TRUE",
         "-o",

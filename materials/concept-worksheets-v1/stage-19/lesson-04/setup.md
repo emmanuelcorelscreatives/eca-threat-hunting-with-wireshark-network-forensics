@@ -1,6 +1,6 @@
 # Setup and scope
 
-**Status:** Draft supporting artifact. This activity is explicitly synthetic; it is not a packet capture, captured incident, or observed result.
+**Exercise type:** Supplemental concept practice.
 
 ## Downloadable resources
 

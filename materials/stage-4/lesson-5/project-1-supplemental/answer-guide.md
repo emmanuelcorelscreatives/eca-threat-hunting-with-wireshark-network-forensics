@@ -12,7 +12,7 @@ The executed `tcp-conversations.stdout.txt` has `Filter:<No Filter>` and two TCP
 
 ## Three checked evidence cards
 
-All frame citations here refer to **the packaged `practice.pcap`** and the named fields in `all-frames.stdout.txt`; reproduce them in your own unchanged working copy before citing that copy. `frame.time_utc` is a human-readable UTC rendering, not an ISO-8601 field. `tcp.seq_raw`/`tcp.ack_raw` below are **absolute values from the export**, not Wireshark’s possibly relative sequence-number display.
+All frame citations here refer to **the packaged `practice.pcap`** and the named fields in `all-frames.stdout.txt`; reproduce them in your own unchanged working copy before citing that copy. `tcp.seq_raw`/`tcp.ack_raw` below are **absolute values from the export**, not Wireshark’s possibly relative sequence-number display.
 
 1. **A — candidate timing and endpoints:** Frame **14**, `Jan 16, 2025 12:02:15.000000000 UTC`: `ip.src=192.0.2.10`, `tcp.srcport=54002` → `ip.dst=203.0.113.77`, `tcp.dstport=80`; `frame.protocols=eth:ethertype:ip:tcp`, `tcp.stream=1`, `tcp.seq_raw=2000`, `tcp.ack_raw=0`, `tcp.len=0`, `frame.len=frame.cap_len=54`. Frames **15–16** show reverse and forward zero-payload TCP packets, including frame 15’s `tcp.ack_raw=2001` and frame 16’s `tcp.ack_raw=8001`. The JSON specification assigns the three packets S/SA/A flags, but **TCP flags were not exported in this executed TShark fields log**: do not claim a logged flags field. This supports locating an outbound connection sequence within coverage, not its application purpose. An authorized application could have initiated it; packets alone cannot identify the process or approval.
 

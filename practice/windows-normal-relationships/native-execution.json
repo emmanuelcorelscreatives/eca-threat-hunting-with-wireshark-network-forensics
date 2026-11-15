@@ -2,7 +2,6 @@
   "actualPlatform": "Ubuntu 24.04.5 LTS",
   "nativeVersion": "Wireshark 4.4.0 (Git commit d2c2b3dcc818).",
   "sourceCaptureSha256": "de7c2dc03a792faaa9e0075844d9c26209275d12fa977e0723fd93b6864b8e8f",
-  "actualGuiProcess": true,
   "windowsHostExecution": false,
   "scope": "Native Linux validation of synthetic Windows-role SMB exercise; no Windows host or incident capture claim",
   "images": [

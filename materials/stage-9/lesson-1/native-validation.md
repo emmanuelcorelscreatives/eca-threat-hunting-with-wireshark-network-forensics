@@ -4,7 +4,7 @@ Actual native Linux Wireshark 4.4.0 ran on Ubuntu 24.04 in isolated sessions wit
 
 ## Original synthetic fixture
 
-`native-independent-approvals.json` binds each delivered image to its exact SHA-256 and immutable independent review receipt. Original views establish File Open without a read filter, the opened full packet list, Properties, the checked UTC menu and applied timestamps, the accepted `dns` filter, and filter clearing.
+Original views establish File Open without a read filter, the opened full packet list, Properties, the checked UTC menu and applied timestamps, the accepted `dns` filter, and filter clearing.
 
 The additional `native-original-details-frame-1-dns-details.png` through `native-original-details-frame-4-dns-details.png` show expanded DNS Questions, Answers and response/request links for pairs 1 ↔ 4 and 2 ↔ 3. The other two `native-original-details-*` views show the accepted DNS filter and restored full four-frame view. These approvals are separate from the original all-frames CLI log and from builder predictions.
 
@@ -26,8 +26,8 @@ These checks demonstrate course methods. The learner's own-capture exercise rema
 
 ## Preserved history and current integrity
 
-`historical-actual-execution-proof.json` is the unchanged original manifest, including its old prose hashes, pending state and erroneous empty CSV headers. `source-copy-provenance.json` records its rename. `current-csv-header-verification.json` supplies the actual new read-only parse of the unchanged header-only worksheet: 33 columns and no data rows. It corrects the old claim without rewriting history.
+`historical-actual-execution-proof.json` is the unchanged original manifest, including its old prose hashes, pending state and erroneous empty CSV headers. `current-csv-header-verification.json` supplies the actual new read-only parse of the unchanged header-only worksheet: 33 columns and no data rows. It corrects the old claim without rewriting history.
 
-The current inventory binds this delivery. `builder-safety-and-rebuild-execution.json` records the exclusive-output builder's fresh byte-identical rebuild and two no-overwrite tests. The two JSON specifications deliberately remain byte-distinct historical variants; only `executed-fixture-spec.json` is the attested input. Setup now gives that file's complete 64-character hexadecimal hash, correcting a truncated display without changing the file.
+The supplied files binds this delivery. `builder-safety-and-rebuild-execution.json` records the exclusive-output builder's fresh byte-identical rebuild and two no-overwrite tests. The two JSON specifications deliberately remain byte-distinct historical variants; only `executed-fixture-spec.json` is the attested input. Setup now gives that file's complete 64-character hexadecimal hash, correcting a truncated display without changing the file.
 
 `setup-recipe-verification.json` records actual execution of the documented setup recipe with approved inputs. It also records four dedicated scratch cases: a missing first file, a modified builder, a modified specification and a modified PCAP. All four were rejected before builder execution; approved source files remained unchanged. Only the KIT placeholder and the tool PATH were supplied for those runs. The student recipe checks approved source hashes before executing the builder, creates a fresh temporary output, verifies its hash and compares its bytes.

@@ -9,8 +9,12 @@
     },
     {
       "file": "merged-properties.png",
-      "sha256": "c9163df08451555bd30f6b429104f721c0982e34eb981be92bda42174d7525cf",
-      "action": "Actual Capture File Properties for executed/working/merged.pcapng"
+      "sha256": "8619c36fcf50884615d7c528400de49293fd439b8b42e66b348f10574fb9b39e",
+      "action": "Actual Capture File Properties for executed/working/merged.pcapng",
+      "originalScreenshotHashes": {
+        "sha256": "c9163df08451555bd30f6b429104f721c0982e34eb981be92bda42174d7525cf"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "file": "original-A-udp.png",
@@ -29,8 +33,12 @@
     },
     {
       "file": "original-B-properties.png",
-      "sha256": "44313fa192edd1872cd6233fd1b706e33f9ebdec0195a9d33248c2b1d382b1c4",
-      "action": "Actual Capture File Properties for executed/originals/sim-sensor-B.pcap"
+      "sha256": "32b6584907285b15807661a52735f03226bc755c0a02a9705ad158776affa738",
+      "action": "Actual Capture File Properties for executed/originals/sim-sensor-B.pcap",
+      "originalScreenshotHashes": {
+        "sha256": "44313fa192edd1872cd6233fd1b706e33f9ebdec0195a9d33248c2b1d382b1c4"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "file": "chunk-A-udp.png",
@@ -39,8 +47,12 @@
     },
     {
       "file": "chunk-A-properties.png",
-      "sha256": "548692ac25d7efc295442f80ec69014d17dabfa22be36c1d73775fe7c320bbf6",
-      "action": "Actual Capture File Properties for executed/working/chunks/syn-A_00002_20250506120004.pcap"
+      "sha256": "2c0f7183eaf935757ca6f008c9b59dda36338ab0b2948e702fc9faf5d17e2687",
+      "action": "Actual Capture File Properties for executed/working/chunks/syn-A_00002_20250506120004.pcap",
+      "originalScreenshotHashes": {
+        "sha256": "548692ac25d7efc295442f80ec69014d17dabfa22be36c1d73775fe7c320bbf6"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     }
   ],
   "sourceInputs": [

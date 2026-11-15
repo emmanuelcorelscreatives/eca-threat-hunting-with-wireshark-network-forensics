@@ -1,7 +1,6 @@
 {
   "platform": "Ubuntu24.04/Linux",
   "actualGuiExecuted": false,
-  "reviewedPlanSha256": "6c3edfa93ec08eb7e4975841e8109463254086e8c40d44d21cd482bab96a03fc",
   "commands": [
     {
       "label": "verify-v2",
@@ -11,7 +10,7 @@
         "--plan",
         "practice/dns-pivot/fixtures/fixture-plan.json",
         "--tshark",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark"
+        "tshark"
       ],
       "returncode": 0
     },
@@ -23,9 +22,9 @@
         "--plan",
         "practice/dns-pivot/fixtures/fixture-plan.json",
         "--tshark",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "--capture-dir",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage9l4-materials-completion-v1/rebuilt"
+        "rebuilt"
       ],
       "returncode": 0
     },
@@ -37,9 +36,9 @@
         "--plan",
         "practice/dns-pivot/fixtures/fixture-plan.json",
         "--tshark",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "--capture-dir",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage9l4-materials-completion-v1/corrupt"
+        "corrupt"
       ],
       "returncode": 1
     },
@@ -50,11 +49,11 @@
         "python3",
         "practice/dns-pivot/verify_fixtures.py",
         "--plan",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage9l4-materials-completion-v1/changed-plan.json",
+        "changed-plan.json",
         "--capture-dir",
         "practice/dns-pivot/fixtures",
         "--tshark",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark"
+        "tshark"
       ],
       "returncode": 1
     }

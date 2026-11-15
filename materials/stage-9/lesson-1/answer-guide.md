@@ -2,7 +2,7 @@
 
 This key concerns the original synthetic `practice.pcap`, SHA-256 `040d42163acaf27081d99a6928d8362f5e7d4ca4a949d3e77522e5742c4e19c6`. It is separate from the additional author-collected `academy-loopback-dns.pcap` and from a learner's own capture. Keep their frame numbers, hashes and conclusions separate.
 
-The original CLI logs remain unchanged. The newer `decoded-fields.stdout.csv` and its execution receipt provide independent field dissection with checksum verification enabled. `dns-details.stdout.txt` and its receipt provide a separate actual verbose DNS read. Expanded native DNS views have exact independent approvals in `native-independent-approvals.json`. Newly checked fields must not be attributed to the older all-frames export. These are practice results, not a historical incident finding.
+The original CLI logs remain unchanged. The newer `decoded-fields.stdout.csv` and its execution receipt provide independent field dissection with checksum verification enabled. `dns-details.stdout.txt` and its receipt provide a separate actual verbose DNS read. Expanded native DNS views have exact independent approvals in `native-validation.md`. Newly checked fields must not be attributed to the older all-frames export. These are practice results, not a historical incident finding.
 
 ## File and observed transactions
 

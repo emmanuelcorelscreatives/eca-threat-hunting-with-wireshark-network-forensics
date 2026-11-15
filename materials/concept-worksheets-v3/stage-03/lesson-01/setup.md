@@ -1,6 +1,6 @@
 # Setup: Metadata-First Offline Inspection
 
-**Status:** Draft supporting artifact requiring separate review.
+Use an authorized offline capture for the metadata inspection below, or record the input as unavailable.
 
 ## Resources and prerequisites
 
@@ -21,7 +21,7 @@
 
 5. Replace the placeholder and inspect the authorized file:
 
-   `capinfos -t -s -u -E -I "<authorized-capture-path>"`
+   `capinfos -t -s -u -a -e -E -I "<authorized-capture-path>"`
 
 6. Keep capital `-I`; lowercase `-i` requests average data rate instead.
 7. Compare both tools as views of the same capture, not as independent captures. Record differences for investigation rather than declaring either tool wrong.

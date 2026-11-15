@@ -1,5 +1,5 @@
 {
-  "rawReadOnlyChecker": "{\"rawBaselineFrames\": 6, \"rawRepeatedFrames\": 2, \"exactCsvRows\": true, \"allPopulatedOdsCellsText\": true, \"noFormulas\": true, \"scope\": \"Local offline synthetic exercise verification; not learner execution, image or publication approval\"}\n",
+  "rawReadOnlyChecker": "{\n  \"rawBaselineFrames\": 6,\n  \"rawRepeatedFrames\": 2,\n  \"exactCsvRows\": true,\n  \"allPopulatedOdsCellsText\": true,\n  \"noFormulas\": true,\n  \"scope\": \"Local offline synthetic exercise verification; not learner execution, image or publication approval\"\n}",
   "fourIndependentCorruptScratchInputsRejected": [
     {
       "case": "changed-csv",
@@ -28,9 +28,9 @@
     "records": [
       {
         "argv": [
-          "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+          "tshark",
           "-r",
-          "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/export-fields-timeline-completion-v1/fresh-run/working-copy.pcap",
+          "working-copy.pcap",
           "-Y",
           "dns",
           "-T",
@@ -64,9 +64,9 @@
       },
       {
         "argv": [
-          "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+          "tshark",
           "-r",
-          "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/export-fields-timeline-completion-v1/kit/repeated-a.pcap",
+          "repeated-a.pcap",
           "-Y",
           "dns",
           "-T",
@@ -100,9 +100,9 @@
       },
       {
         "argv": [
-          "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+          "tshark",
           "-r",
-          "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/export-fields-timeline-completion-v1/kit/repeated-a.pcap",
+          "repeated-a.pcap",
           "-Y",
           "dns",
           "-T",
@@ -136,9 +136,9 @@
       },
       {
         "argv": [
-          "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+          "tshark",
           "-r",
-          "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/export-fields-timeline-completion-v1/kit/repeated-a.pcap",
+          "repeated-a.pcap",
           "-Y",
           "dns",
           "-T",

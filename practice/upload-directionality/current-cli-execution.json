@@ -2,7 +2,7 @@
   {
     "name": "http",
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "practice.pcap",
       "-Y",
@@ -36,7 +36,7 @@
   {
     "name": "ftp",
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "practice.pcap",
       "-Y",
@@ -70,7 +70,7 @@
   {
     "name": "encrypted",
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "encrypted-session.pcap",
       "-d",
@@ -108,7 +108,7 @@
   {
     "name": "encrypted-conversations",
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "encrypted-session.pcap",
       "-q",
@@ -121,7 +121,7 @@
   {
     "name": "encrypted-malformed",
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "encrypted-session.pcap",
       "-Y",
@@ -137,7 +137,7 @@
   {
     "name": "encrypted-info",
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+      "capinfos",
       "encrypted-session.pcap"
     ],
     "returncode": 0,
@@ -147,12 +147,12 @@
     "name": "actual-wrapper-default-spec-rebuild",
     "argv": [
       "python3",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/upload-directionality-complete-v1/kit/generate_fixture.py",
+      "generate_fixture.py",
       "--output",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/upload-directionality-complete-v1/rebuild/practice.pcap"
+      "practice.pcap"
     ],
     "returncode": 0,
     "identical": true,
-    "stdout": "{\"synthetic\": true, \"bytes\": 3970, \"sha256\": \"3474ec552efe6ff158fdc0718ac63f393f8aa762c819889f83ae86debe2f72db\"}\n"
+    "stdout": "{\n  \"synthetic\": true,\n  \"bytes\": 3970,\n  \"sha256\": \"3474ec552efe6ff158fdc0718ac63f393f8aa762c819889f83ae86debe2f72db\"\n}"
   }
 ]

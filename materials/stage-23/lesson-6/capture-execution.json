@@ -3,7 +3,7 @@
   "rows": [
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "--version"
       ],
       "returncode": 0,
@@ -12,7 +12,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "practice.pcap"
       ],
       "returncode": 0,
@@ -21,7 +21,7 @@
     },
     {
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -48,14 +48,14 @@
     {
       "argv": [
         "python3",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/ownership-monitor-review-kit-v1/cmuxy293k00mvjkfoljfkgk94/offline-builder.py",
+        "offline-builder.py",
         "--spec",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/ownership-monitor-review-kit-v1/cmuxy293k00mvjkfoljfkgk94/executed-fixture-spec.json",
+        "executed-fixture-spec.json",
         "--output",
         "/tmp/tmpyftd_vzs/rebuild.pcap"
       ],
       "returncode": 0,
-      "stdout": "{\"synthetic\": true, \"bytes\": 642, \"sha256\": \"298320dbda6f7579031313c3b767a88bf2afedd6830b9c2c27fc87118b516b0e\"}\n",
+      "stdout": "{\n  \"synthetic\": true,\n  \"bytes\": 642,\n  \"sha256\": \"298320dbda6f7579031313c3b767a88bf2afedd6830b9c2c27fc87118b516b0e\"\n}",
       "identical": true
     }
   ],
@@ -64,9 +64,9 @@
   "currentBuilderCheck": {
     "argv": [
       "python3",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/ownership-monitor-review-kit-v2/cmuxy293k00mvjkfoljfkgk94/offline-builder.py",
+      "offline-builder.py",
       "--spec",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/ownership-monitor-review-kit-v2/cmuxy293k00mvjkfoljfkgk94/executed-fixture-spec.json",
+      "executed-fixture-spec.json",
       "--output",
       "/tmp/tmp8pq3long/rebuild.pcap"
     ],
@@ -75,6 +75,6 @@
     "sha256": "298320dbda6f7579031313c3b767a88bf2afedd6830b9c2c27fc87118b516b0e",
     "existingOutputRejected": true,
     "existingOutputUnchanged": true,
-    "rejectStderr": "Traceback (most recent call last):\n  File \"/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/ownership-monitor-review-kit-v2/cmuxy293k00mvjkfoljfkgk94/offline-builder.py\", line 149, in <module>\n    main()\n  File \"/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/ownership-monitor-review-kit-v2/cmuxy293k00mvjkfoljfkgk94/offline-builder.py\", line 143, in main\n    with args.output.open('xb') as output_file:\n         ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: '/tmp/tmp8pq3long/rebuild.pcap'\n"
+    "rejectStderr": "Traceback (most recent call last):\n  File \"offline-builder.py\", line 149, in <module>\n    main()\n  File \"offline-builder.py\", line 143, in main\n    with args.output.open('xb') as output_file:\n         ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: '/tmp/tmp8pq3long/rebuild.pcap'\n"
   }
 }

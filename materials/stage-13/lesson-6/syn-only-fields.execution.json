@@ -1,7 +1,7 @@
 {
   "at": "2026-11-12T05:48:06.254655+00:00",
   "argv": [
-    "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+    "tshark",
     "-r",
     "practice.pcap",
     "-Y",
@@ -31,7 +31,7 @@
     "-e",
     "tcp.analysis.retransmission"
   ],
-  "workingDirectory": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/eight-current-student-kits-v9/cmuxy27yw00cvjkfo74w25rv9",
+  "workingDirectory": "[internal identifier omitted]",
   "exitCode": 0,
   "captureSha256": "38b5cf0280442fd67fe80de6f4621df2ff7a75659ae4b7579d922e9e95cd8409",
   "originalFrames": [

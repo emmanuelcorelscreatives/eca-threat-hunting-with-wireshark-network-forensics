@@ -5,7 +5,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/splitmerge-executable-kit-v1/executed/originals/sim-sensor-A.pcap",
+        "sim-sensor-A.pcap",
         "-T",
         "jsonraw"
       ],
@@ -42,7 +42,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/splitmerge-executable-kit-v1/executed/originals/sim-sensor-B.pcap",
+        "sim-sensor-B.pcap",
         "-T",
         "jsonraw"
       ],
@@ -79,7 +79,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/splitmerge-executable-kit-v1/executed/working/merged.pcapng",
+        "merged.pcapng",
         "-T",
         "jsonraw"
       ],

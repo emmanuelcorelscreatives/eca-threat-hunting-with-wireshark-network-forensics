@@ -1,6 +1,6 @@
 {
   "validInvocation": {
-    "stdout": "{\"verified\": {\"dns.pcap\": 12, \"tls.pcap\": 132}}\n",
+    "stdout": "{\n  \"verified\": {\n    \"dns.pcap\": 12,\n    \"tls.pcap\": 132\n  }\n}",
     "exitCode": 0
   },
   "corruptScratchTests": [

@@ -50,7 +50,7 @@
     },
     {
       "file": "03-properties-filtered.png",
-      "sha256": "bc7869e6963c7a52c9b8a6465b6c6c34a438ce785d4b950adf8916d35dff3f90",
+      "sha256": "959ce9a8cb68b06c8d2bc325a32abc2a9d5c644d9123b088ca898e7063c2fa96",
       "actions": [
         [
           "key",
@@ -68,13 +68,17 @@
         },
         {
           "id": "2097172",
-          "name": "Wireshark \u00b7 Capture File Properties \u00b7 lab-reference.pcapng"
+          "name": "Wireshark · Capture File Properties · lab-reference.pcapng"
         }
-      ]
+      ],
+      "originalScreenshotHashes": {
+        "sha256": "bc7869e6963c7a52c9b8a6465b6c6c34a438ce785d4b950adf8916d35dff3f90"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "file": "05-time-format-menu.png",
-      "sha256": "25b8e41a3b5035c85e0229e0f0e7f3bf6d6c571a8fbddef82523c8befb7b9c31",
+      "sha256": "c3a7e5fbd4aeb4e356a12c4f381dfb773383230199002609ded47bc963707d33",
       "actions": [
         [
           "key",
@@ -96,7 +100,7 @@
         },
         {
           "id": "2097172",
-          "name": "Wireshark \u00b7 Capture File Properties \u00b7 lab-reference.pcapng"
+          "name": "Wireshark · Capture File Properties · lab-reference.pcapng"
         },
         {
           "id": "2097181",
@@ -106,7 +110,11 @@
           "id": "2097186",
           "name": "Wireshark"
         }
-      ]
+      ],
+      "originalScreenshotHashes": {
+        "sha256": "25b8e41a3b5035c85e0229e0f0e7f3bf6d6c571a8fbddef82523c8befb7b9c31"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "file": "08-name-resolution-state.png",
@@ -129,7 +137,7 @@
         },
         {
           "id": "2097196",
-          "name": "Wireshark \u00b7 Preferences"
+          "name": "Wireshark · Preferences"
         }
       ]
     },
@@ -166,13 +174,13 @@
         },
         {
           "id": "2097204",
-          "name": "Wireshark \u00b7 Configuration Profiles"
+          "name": "Wireshark · Configuration Profiles"
         }
       ]
     },
     {
       "file": "11-profile-active.png",
-      "sha256": "265353fbf3e0a80dc3895a2a23b3d8074d6df5949fe22ed6ad9085f064794dfd",
+      "sha256": "630894ecfef1e298ebe1e74bf931f82d4610a07cd39b84af6913bc72314c3b1b",
       "actions": [
         [
           "mousemove",
@@ -204,9 +212,13 @@
         },
         {
           "id": "2097209",
-          "name": "Wireshark \u00b7 Configuration Profiles"
+          "name": "Wireshark · Configuration Profiles"
         }
-      ]
+      ],
+      "originalScreenshotHashes": {
+        "sha256": "265353fbf3e0a80dc3895a2a23b3d8074d6df5949fe22ed6ad9085f064794dfd"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "file": "13-ipv4-endpoints.png",
@@ -229,7 +241,7 @@
         },
         {
           "id": "2097219",
-          "name": "Wireshark \u00b7 Endpoints \u00b7 lab-reference.pcapng"
+          "name": "Wireshark · Endpoints · lab-reference.pcapng"
         }
       ]
     },
@@ -239,7 +251,7 @@
       "actions": [
         [
           "paste",
-          "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage2l6-materials-20261112T0731Z/kit/lab-reference.pcapng"
+          "lab-reference.pcapng"
         ],
         [
           "key",
@@ -278,7 +290,7 @@
         },
         {
           "id": "2097246",
-          "name": "Wireshark \u00b7 Preferences"
+          "name": "Wireshark · Preferences"
         }
       ]
     },

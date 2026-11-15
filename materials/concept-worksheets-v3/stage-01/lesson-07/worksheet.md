@@ -1,6 +1,6 @@
 # Your Starting Skills Check
 
-> Draft supporting worksheet; separate review is required. Use only authorized course files in an isolated training environment.
+Use only authorized course files in an isolated training environment.
 
 ## 1. Route and context
 

@@ -2,7 +2,7 @@
 
 Use an isolated Ubuntu training environment with Bash, Python 3 and the Wireshark suite (Wireshark, TShark, capinfos and editcap). This kit was executed offline on Ubuntu 24.04 with the native Wireshark 4.4.0 development build recorded in the version logs. Check your installed versions; documentation does not prove them. No Windows execution is claimed.
 
-Extract the whole ZIP into a NEW directory, change into its kit directory, and keep the supplied `original-{a,b,c}.pcapng` read-only. Do not run the builder against those originals. The executable `academy-offline-builder.py` and all three JSON specifications are now included. The earlier proposal used `materials/stage-08/lesson-03/` and separate downloadable prerequisites; this complete kit replaces that provisional packaging. Actual repository publication is recorded by the resource's commit metadata.
+Extract the whole ZIP into a NEW directory, change into its kit directory, and keep the supplied `original-{a,b,c}.pcapng` read-only. Do not run the builder against those originals. The executable `academy-offline-builder.py` and all three JSON specifications are now included. The earlier proposal used `materials/stage-08/lesson-03/` and separate downloadable prerequisites; this complete kit replaces that provisional packaging.
 
 ```bash
 LC_ALL=C tshark -v

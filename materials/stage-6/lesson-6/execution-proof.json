@@ -18,7 +18,7 @@
     {
       "name": "decoded-fields",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "lesson-6-cases.pcapng",
         "-o",
@@ -68,7 +68,7 @@
     {
       "name": "ipv4-fragments",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "lesson-6-cases.pcapng",
         "-Y",
@@ -84,7 +84,7 @@
     {
       "name": "ipv6-fragments",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "lesson-6-cases.pcapng",
         "-Y",
@@ -100,7 +100,7 @@
     {
       "name": "shortened",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "lesson-6-cases.pcapng",
         "-Y",
@@ -116,7 +116,7 @@
     {
       "name": "malformed",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "lesson-6-cases.pcapng",
         "-Y",
@@ -132,7 +132,7 @@
     {
       "name": "preferences",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-G",
         "currentprefs"
       ],
@@ -142,7 +142,7 @@
     {
       "name": "tshark-version",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "--version"
       ],
       "returncode": 0,

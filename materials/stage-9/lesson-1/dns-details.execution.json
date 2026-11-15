@@ -1,10 +1,10 @@
 {
   "at": "2026-11-12T04:07:26.712802+00:00",
   "argv": [
-    "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+    "tshark",
     "-n",
     "-r",
-    "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/eight-current-student-kits-v1/cmuxy27ex0081jkfop20a8btl/practice.pcap",
+    "practice.pcap",
     "-Y",
     "dns",
     "-V"

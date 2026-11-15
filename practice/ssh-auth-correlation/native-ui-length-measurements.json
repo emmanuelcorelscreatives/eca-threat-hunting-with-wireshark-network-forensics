@@ -2,8 +2,8 @@
   "at": "2026-11-12T02:57:43.047902+00:00",
   "argv": [
     "/usr/bin/python3",
-    "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/controlled-ssh-correlation-v1/public-fixture-v2/verify_file_measurements.py",
-    "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/controlled-ssh-correlation-v1/public-fixture-v2/ssh-auth-practice.pcap"
+    "verify_file_measurements.py",
+    "ssh-auth-practice.pcap"
   ],
   "exitCode": 0,
   "actualStdout": {

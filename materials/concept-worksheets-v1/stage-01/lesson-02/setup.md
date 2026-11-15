@@ -1,6 +1,6 @@
 # Setup — Supplemental Concept Exercise
 
-**Supplemental draft requiring separate review.**
+**Exercise type:** Supplemental concept practice.
 
 > Basic networking and some familiarity with Wireshark, a network traffic viewer suffice; these planned cases contain no findings from supplied traffic captures.
 

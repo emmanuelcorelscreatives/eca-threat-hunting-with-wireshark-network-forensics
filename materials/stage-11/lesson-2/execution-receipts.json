@@ -36,7 +36,7 @@
     {
       "name": "syn",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "failed_partial_synthetic.pcap",
         "-Y",
@@ -63,7 +63,7 @@
     {
       "name": "reset",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "failed_partial_synthetic.pcap",
         "-Y",
@@ -88,7 +88,7 @@
     {
       "name": "icmp",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "failed_partial_synthetic.pcap",
         "-Y",
@@ -115,7 +115,7 @@
     {
       "name": "icmp-verbose",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "failed_partial_synthetic.pcap",
         "-Y",
@@ -129,7 +129,7 @@
     {
       "name": "all-frames",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "failed_partial_synthetic.pcap",
         "-T",
@@ -168,7 +168,7 @@
     {
       "name": "malformed",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "failed_partial_synthetic.pcap",
         "-Y",
@@ -185,7 +185,7 @@
     {
       "name": "capture-info",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "failed_partial_synthetic.pcap"
       ],
       "returncode": 0,
@@ -195,7 +195,7 @@
     {
       "name": "tshark-version",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "--version"
       ],
       "returncode": 0,
@@ -205,7 +205,7 @@
     {
       "name": "wireshark-version",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/wireshark",
+        "wireshark",
         "--version"
       ],
       "returncode": 0,

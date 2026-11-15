@@ -4,7 +4,13 @@ from pathlib import Path
 import argparse,subprocess,os,json,hashlib,sys
 p=argparse.ArgumentParser();p.add_argument('--output',required=True,type=Path);a=p.parse_args();r=Path(__file__).resolve().parent
 a.output.mkdir(parents=True,exist_ok=False)
-def tool(n):return str(Path(os.environ['WIRESHARK_BIN_DIR'])/n) if os.environ.get('WIRESHARK_BIN_DIR') and (Path(os.environ['WIRESHARK_BIN_DIR'])/n).is_file() else n
+def tool(name):
+ directory=os.environ.get('WIRESHARK_BIN_DIR')
+ if directory:
+  for filename in (name,name+'.exe'):
+   executable=Path(directory)/filename
+   if executable.is_file():return str(executable)
+ return name
 commands=[]
 def run(args):
  c=[str(x) for x in args];z=subprocess.run(c,capture_output=True,text=True,check=True);commands.append({'argv':c,'returncode':z.returncode,'stdout':z.stdout,'stderr':z.stderr})

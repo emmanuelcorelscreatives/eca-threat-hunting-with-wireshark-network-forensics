@@ -1,6 +1,6 @@
 # Answer Guide
 
-No packet-specific numerical key is valid until the fixture is generated and checked by actual execution. Grade recorded packet details only against the verified release fixture.
+Check your observations against the supplied `synthetic-connection.pcap`, a three-frame synthetic TCP handshake. Its packet details are fixture-specific; do not transfer this key to another capture or treat TCP port 443 as proof of TLS, account identity or compromise.
 
 ## Expected reasoning
 

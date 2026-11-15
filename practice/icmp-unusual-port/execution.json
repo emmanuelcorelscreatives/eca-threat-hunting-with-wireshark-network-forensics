@@ -73,7 +73,7 @@
     {
       "name": "decoded-fields",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "practice.pcap",
@@ -155,7 +155,7 @@
     {
       "name": "filter-0",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "practice.pcap",
@@ -173,7 +173,7 @@
     {
       "name": "filter-1",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "practice.pcap",
@@ -191,7 +191,7 @@
     {
       "name": "filter-2",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "practice.pcap",
@@ -209,7 +209,7 @@
     {
       "name": "filter-3",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "practice.pcap",
@@ -227,7 +227,7 @@
     {
       "name": "filter-4",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "practice.pcap",
@@ -245,7 +245,7 @@
     {
       "name": "filter-5",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "practice.pcap",
@@ -263,7 +263,7 @@
     {
       "name": "filter-6",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "practice.pcap",
@@ -281,7 +281,7 @@
     {
       "name": "filter-7",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "practice.pcap",
@@ -299,7 +299,7 @@
     {
       "name": "filter-8",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "practice.pcap",
@@ -317,7 +317,7 @@
     {
       "name": "filter-9",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "practice.pcap",
@@ -335,7 +335,7 @@
     {
       "name": "conversations",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "practice.pcap",
@@ -352,7 +352,7 @@
     {
       "name": "follow-stream",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "practice.pcap",
@@ -367,7 +367,7 @@
     {
       "name": "error-details",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "practice.pcap",
@@ -380,6 +380,5 @@
       "stdoutSha256": "9b14e654c42f63e035d2d56fba5b4dba12ffe18cb523ad207f4150f28bddfe94"
     }
   ],
-  "platform": "Ubuntu24.04 Linux; native Wireshark4.4.0 source build",
-  "sourceLectureChanged": false
+  "platform": "Ubuntu24.04 Linux; native Wireshark4.4.0 source build"
 }

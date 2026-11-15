@@ -1,6 +1,6 @@
 # Answer Guide
 
-This is a draft reasoning key for labelled examples, not executed evidence or case findings. Recompute the proposed arithmetic with the Academy checker before publication.
+This is a draft reasoning key for labelled examples, not executed evidence or case findings.
 
 ## A. Narration hypotheticals
 

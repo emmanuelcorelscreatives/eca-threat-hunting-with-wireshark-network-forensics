@@ -1,6 +1,6 @@
 # Setup and blank register schema
 
-Downloadable draft contents supplied here: `worksheet.md`, `answer-guide.md` and `setup.md`; no repository publication is implied. Use the blank worksheet in LibreOffice Writer 24.2 on Ubuntu 24.04 with its English light interface. If authorized case evidence becomes available, examine a working copy in Wireshark 4.4.9 on the same workstation and cite the original. No C2 case capture or host excerpt is bundled.
+Use the blank worksheet in LibreOffice Writer 24.2 on Ubuntu 24.04 with its English light interface. If authorized case evidence becomes available, examine a working copy in Wireshark 4.4.9 on the same workstation and cite the original. No C2 case capture or host excerpt is bundled.
 
 Optional DNS-only citation practice is available in the verified public repository `https://github.com/emmanuelcorelscreatives/eca-threat-hunting-with-wireshark-network-forensics`: `practice/dns-baseline/README.md` and its six-packet synthetic DNS fixture. It establishes neither compromise nor a later connection.
 

@@ -2,7 +2,7 @@
 
 This runnable Academy-authored synthetic exercise supplements Stage 17 Lesson 5. The saved lecture remains a controls demonstration with no case PCAP and no packet findings. All addresses, times, jobs and packet contents here are authored training data. Do not treat them as an incident or evidence of authorization.
 
-Keep the whole folder together. Read `collection-notes.md` and `DATA_DICTIONARY.md`, open `practice.pcap` offline, and complete `worksheet.md` before consulting `answer-guide.md`. The baseline is `baseline-synthetic.pcap`. Both are ordinary Ethernet PCAPs. The previous draft name `fanout-synthetic.pcap` maps explicitly to the delivered `practice.pcap`; do not look for a second primary file. All deliverable names are relative to this folder; publication is separately held until approval.
+Keep the whole folder together. Read `collection-notes.md` and `DATA_DICTIONARY.md`, open `practice.pcap` offline, and complete `worksheet.md` before consulting `answer-guide.md`. The baseline is `baseline-synthetic.pcap`. Both are ordinary Ethernet PCAPs. The previous draft name `fanout-synthetic.pcap` maps explicitly to the delivered `practice.pcap`; do not look for a second primary file.
 
 The lecture uses Wireshark 4.4 on Windows 11. These supplemental fixture validation receipts were actually recorded on Ubuntu 24.04.5 LTS Linux with native Wireshark/TShark 4.4.0 in English. No Windows execution is claimed. On Windows open the same PCAPs in Wireshark 4.4 English light theme; menu locations may differ. Start no live capture. Preserve originals and work on copies. A learner's own authorized internal capture remains separate homework; none of these author receipts claims student execution.
 

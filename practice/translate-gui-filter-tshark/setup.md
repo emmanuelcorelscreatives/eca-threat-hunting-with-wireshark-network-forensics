@@ -1,8 +1,8 @@
 # Offline selection practice
 
-**Status:** Complete locally executed synthetic supplemental lab, pending independent review and public publication. `practice.pcap` is included, not a live or historical case capture. The original lecture's `authorized-working-copy.pcapng` is an illustrative filename; this independent fixture uses its actual PCAP format and `practice.pcap` name. Never rename PCAP bytes to PCAPNG.
+`practice.pcap` is included, not a live or historical case capture. The original lecture's `authorized-working-copy.pcapng` is an illustrative filename; this independent fixture uses its actual PCAP format and `practice.pcap` name. Never rename PCAP bytes to PCAPNG.
 
-Intended public repository directory: `practice/translate-gui-filter-tshark/` in the Academy Wireshark repository. Publication and download attachment are separate release checks; this package does not claim they have already happened. The supplied files are sufficient locally. Wireshark and TShark are the learner prerequisites. Python 3 is needed only for optional local verification or regeneration.
+The supplied files are sufficient locally. Wireshark and TShark are the learner prerequisites. Python 3 is needed only for optional local verification or regeneration.
 
 The included `offline-builder.py` and `fixture-plan.json` produced the supplied 498-byte capture and an identical second build. Optional rebuild: first create a new empty directory, then run `python3 offline-builder.py --spec fixture-plan.json --output NEW_EMPTY_DIRECTORY/regenerated.pcap`. The builder can overwrite its output; never point it at any existing capture. The included `verify-kit.py` uses a temporary directory and does not overwrite the supplied capture. Run `python3 verify-kit.py` with TShark on PATH (or `python3 verify-kit.py --tshark /actual/path/to/tshark`).
 

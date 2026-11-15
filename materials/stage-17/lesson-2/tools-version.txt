@@ -25,6 +25,6 @@ Home-page: https://www.coresecurity.com
 Author: SecureAuth Corporation
 Author-email: 
 License: Apache modified
-Location: /var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage17l2-smb-tools-v1/lib/python3.12/site-packages
+Location: site-packages
 Requires: charset_normalizer, flask, ldap3, ldapdomaindump, pyasn1, pyasn1_modules, pycryptodomex, pyOpenSSL, six
-Required-by: 
+Required-by:

@@ -1,8 +1,7 @@
 {
   "actualExecutions": [
     {
-      "projectId": "cmuxy286o00epjkfoqhjvkws6",
-      "sourceCapturePath": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/icmp-materials-worker-v1/kit/practice.pcap",
+      "sourceCapturePath": "practice.pcap",
       "sourceCaptureSha256": "7bfea53ad900a1fb583cadf5ad5a05d2e3909f5110f17f2ec4b61172fe43cc15",
       "actualPlatform": "Ubuntu24.04 native Linux Wireshark4.4.0; own isolated Xvfb/profile",
       "liveCaptureStarted": false,
@@ -45,8 +44,7 @@
       ]
     },
     {
-      "projectId": "cmuxy286o00epjkfoqhjvkws6",
-      "sourceCapturePath": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/icmp-materials-worker-v1/kit/practice.pcap",
+      "sourceCapturePath": "practice.pcap",
       "sourceCaptureSha256": "7bfea53ad900a1fb583cadf5ad5a05d2e3909f5110f17f2ec4b61172fe43cc15",
       "actualPlatform": "Ubuntu24.04 native Linux Wireshark4.4.0; own isolated Xvfb/profile",
       "liveCaptureStarted": false,
@@ -74,8 +72,7 @@
       ]
     },
     {
-      "projectId": "cmuxy286o00epjkfoqhjvkws6",
-      "sourceCapturePath": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/icmp-materials-worker-v1/kit/practice.pcap",
+      "sourceCapturePath": "practice.pcap",
       "sourceCaptureSha256": "7bfea53ad900a1fb583cadf5ad5a05d2e3909f5110f17f2ec4b61172fe43cc15",
       "actualPlatform": "Ubuntu24.04 native Linux Wireshark4.4.0; own isolated Xvfb/profile",
       "liveCaptureStarted": false,
@@ -93,8 +90,7 @@
       ]
     },
     {
-      "projectId": "cmuxy286o00epjkfoqhjvkws6",
-      "sourceCapturePath": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/icmp-materials-worker-v1/kit/practice.pcap",
+      "sourceCapturePath": "practice.pcap",
       "sourceCaptureSha256": "7bfea53ad900a1fb583cadf5ad5a05d2e3909f5110f17f2ec4b61172fe43cc15",
       "actualPlatform": "Ubuntu24.04 native Linux Wireshark4.4.0; own isolated Xvfb/profile",
       "liveCaptureStarted": false,

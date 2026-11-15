@@ -4,7 +4,7 @@
 
 ## Scope and prerequisites
 
-This unpublished kit is **synthetic Academy coursework**. `practice.pcap` is not the unavailable narrated incident, production traffic or evidence of malicious activity. Inspect only authorized captures. The unchanged lesson asks you to choose durable, peer-independent behaviour your telemetry can show, without treating recurring communication as a verdict.
+This kit is **synthetic Academy coursework**. `practice.pcap` is not the unavailable narrated incident, production traffic or evidence of malicious activity. Inspect only authorized captures. The lesson asks you to choose durable, peer-independent behaviour your telemetry can show, without treating recurring communication as a verdict.
 
 Use an authorized working copy. The course target is **Wireshark 4.4 on Ubuntu 24.04 LTS, English, light theme**. Saved CLI execution uses pinned native Linux 4.4.0 tools. `native-host-platform-v6.json` records the actual Ubuntu 24.04.5 LTS host, kernel and Wireshark 4.4.0 binary used for the isolated GUI walkthrough; individual PNG approvals remain limited to visible actions. Run local analysis tools as an ordinary user; saved TShark root warnings describe historical execution, not recommended privileges. Python 3's standard library is sufficient for the optional offline builder and checker; neither sends packets.
 
@@ -22,9 +22,7 @@ Expected SHA-256: `a73bab65f48cc475e2d638181aa8596ba662af89eb2e86c165b3df95d1905
 
 Do not overwrite originals. Rebuilding is optional; use the fail-fast hash checks and fresh-output recipe in [checker-usage.md](checker-usage.md). The **current** `offline-builder.py` requires `--spec` and `--output`, uses exclusive creation and refuses existing outputs. `builder-safety-and-rebuild-execution.json` records an actual fresh matching rebuild and refusals for both identical and different existing outputs, with those files unchanged. Earlier statements that this builder overwrites describe an older version and are superseded by that evidence.
 
-Student recipes are not literal execution transcripts. `historical-actual-execution-proof.json` preserves the original argv, older builder identity, older prose hashes and then-pending status. Do not edit it into a current manifest. `source-copy-provenance.json` records an earlier copy snapshot. The supplied `current-kit-inventory.json` binds the final saved guide and evidence files, excluding its own recursive hash. Refresh it only after subsequent changes.
-
-Old draft `build_fixture.py` commands, the unpublished `materials/stage-23/lesson-01/` location and `durable-behaviour-supplemental.pcap` alias were not executed as documented or supplied as verified downloads. They are not required duplicate artifacts. Use the actual packaged filenames.
+Student recipes are not literal execution transcripts. `historical-actual-execution-proof.json` records earlier tool execution, not a new run of the current recipe. Use the supplied filenames and the current fresh-output instructions in `checker-usage.md`.
 
 ## What the saved checks establish
 
@@ -44,7 +42,7 @@ Observed SYN-only frames are **3, 10, 19, 26**; reverse SYN/ACK frames are **4, 
 6. Choose **Statistics → I/O Graphs**. Record enabled rows, full filters, interval, time reference and units. The approved `native-graph-full-filter-column.png` shows enabled **All Packets** with a blank filter and **TCP Errors** with `tcp.analysis.flags`, **1 sec**, relative **Time (s)**, **Packets/1 sec**, and Time of day unchecked. All-packet peaks are **9, 7, 9, 7** near **0, 60, 120, 240 seconds**. Do not claim a SYN-filtered graph or hidden setting. `one-second-frame-bin-arithmetic.json` independently groups raw timestamps into frames 1–9, 10–16, 17–25 and 26–32; it is arithmetic, not another GUI observation.
 7. Choose a graph window, return to the packet list and inspect the underlying tuples and exchanges. Clear temporary filters and inspect surrounding DNS, handshake and teardown packets. A peak includes multiple packets and sometimes DNS; quiet intervals can reflect collection limits. Apply `dns` temporarily to inspect pairs 1–2 and 17–18, then clear it.
 
-`native-independent-approvals.json` limits approval to those exact shown states. New independently passed views establish expanded Packet Details for all four handshakes and their closures, all four DNS frames, and graph-window-to-packet checks at 60 and 120 seconds. Follow `native-validation.md` to reproduce these exact checks and record your own observations. No 240-second graph-click success is claimed.
+`native-validation.md` limits approval to those exact shown states. New independently passed views establish expanded Packet Details for all four handshakes and their closures, all four DNS frames, and graph-window-to-packet checks at 60 and 120 seconds. Follow `native-validation.md` to reproduce these exact checks and record your own observations. No 240-second graph-click success is claimed.
 
 ## Interpret and extend carefully
 

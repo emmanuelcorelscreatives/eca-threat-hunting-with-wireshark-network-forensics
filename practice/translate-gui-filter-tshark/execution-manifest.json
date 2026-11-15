@@ -1,5 +1,4 @@
 {
-  "projectId": "cmuxy27ap0071jkfoixd3uns9",
   "files": [
     {
       "name": "DATA_DICTIONARY.md",
@@ -38,8 +37,12 @@
     },
     {
       "name": "file-open-dialog-v2.png",
-      "sha256": "84d3a5ad2eb4694e3a1bad61a751fd5b3367f338f5f4b60e9ebd25ccbdae2558",
-      "bytes": 104466
+      "sha256": "a1518bb95106ea0dde1271d699bea733dcc1463fe7e2bc14fc36692dc0e27a3e",
+      "bytes": 104466,
+      "originalScreenshotHashes": {
+        "sha256": "84d3a5ad2eb4694e3a1bad61a751fd5b3367f338f5f4b60e9ebd25ccbdae2558"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "name": "file-properties.stderr.txt",
@@ -135,6 +138,5 @@
   "nativeGuiInspected": true,
   "actualCliProof": "cli-execution-proof.json",
   "actualGuiProof": "gui-execution-proof.json",
-  "publicationVerified": false,
   "originalLectureChanged": false
 }

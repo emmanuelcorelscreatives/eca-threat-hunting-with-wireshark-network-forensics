@@ -6,7 +6,7 @@ Lecture: **Threat Hunting with Wireshark**, presented by **EMMANUEL CORELS**. Ti
 
 First practice with the supplied **synthetic Academy coursework**, `practice.pcap`. Then make **three separate timing assessments in your own capture that you are authorized to analyze**. The lecture’s original incident capture and measured collection record were not supplied. Do not transfer synthetic frames, peers, or conclusions into an authorized case. If you do not have an authorized file, write **authorized-file exercise pending; findings unresolved**. If it lacks enough comparable events for one of the three assessments, record that limitation rather than inventing a pattern. Copy the blank assessment table for each pass.
 
-No rebuild or live capture is needed. `builder-safety-and-rebuild-execution.json` records a fresh, byte-matching rebuild and the current builder’s refusal to overwrite existing outputs; the earlier `historical-actual-execution-proof.json` is an immutable historical record, **not a current file inventory**. Neither record establishes collection coverage or publication.
+No rebuild or live capture is needed. `builder-safety-and-rebuild-execution.json` records a fresh, byte-matching rebuild and the current builder’s refusal to overwrite existing outputs; the earlier `historical-actual-execution-proof.json` is an immutable historical record, **not a current file inventory**.
 
 ## 1. Identify the exact source and its observation window — complete for each pass
 
@@ -20,7 +20,7 @@ For the synthetic pass, `capture-info.stdout.txt` and `independent-pcap-report.j
 
 ## 2. Inspect the offline file in Wireshark, then record the actual view you used
 
-These are steps for the lecture’s **Ubuntu 24.04, Wireshark 4.4, English-menu** workflow, not a claim that every proposed setting was executed. `native-independent-approvals.json` identifies independently reviewed native images for specific states of this exact synthetic capture only.
+These are steps for the lecture’s **Ubuntu 24.04, Wireshark 4.4, English-menu** workflow, not a claim that every proposed setting was executed. `native-validation.md` identifies native images for specific states of this exact synthetic capture only.
 
 1. Use **File → Open** to open the offline file without a read filter. In the supplied views, `native-00-file-open.png` shows the empty read-filter field and `native-01-unfiltered.png` shows `practice.pcap` with an empty display filter and **33** packets. Keep the original **No.** frame identifiers.
 2. Use **View → Time Display Format → UTC Date and Time of Day**. Check the selected radio item and the packet-list **Time** column before copying times. `native-utc-menu.png` shows that UTC item selected; its separate **Automatic (from capture file)** radio item concerns timestamp **precision**, not the choice of UTC. `native-utc-applied.png` confirms UTC values in the visible part of the packet list. **Selected time format and precision for this pass:** ______.
@@ -64,5 +64,5 @@ Synthetic checking cues, **not authorized-case findings**: the `192.0.2.10:41000
 
 **Candidate worth further investigation, if any:** ______  **Selected events and measured spacing, without a diagnosis:** ______  **Ordinary scheduling or collection explanation actually tested:** ______  **What remains untested:** ______  **Confidence limit:** ______  **Smallest collection-health record for an apparent pause, or task schedule / endpoint process-network record for uncertain traffic purpose:** ______  **What result would change your assessment:** ______.
 
-Keep the capture hash, original frame references, filter and time-reference settings, worksheet, and evidence sources together. A quiet list cannot distinguish incomplete recording from network loss; repeated packets on an open connection cannot reveal hidden application requests. An explained **inconclusive** result is valid. The next lesson, **Compare Direction, Size and Session Reuse**, adds different clues but does not replace comparable-event, coverage, and scheduling checks. The role-limited native image approvals do not constitute approval of the full Ubuntu workflow, public placement, or a main video or render.
+Keep the capture hash, original frame references, filter and time-reference settings, worksheet, and evidence sources together. A quiet list cannot distinguish incomplete recording from network loss; repeated packets on an open connection cannot reveal hidden application requests. An explained **inconclusive** result is valid. The next lesson, **Compare Direction, Size and Session Reuse**, adds different clues but does not replace comparable-event, coverage, and scheduling checks.
 **Required source record:** retain the original capture filename and SHA-256, the actual opened working-copy filename and SHA-256, and the result of comparing them. Record these separately for synthetic practice and each authorized-file assessment.

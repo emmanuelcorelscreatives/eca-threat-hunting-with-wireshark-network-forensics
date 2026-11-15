@@ -8,4 +8,4 @@ The package root replaces the earlier proposed `practice/weak-indicator-expand` 
 
 Collection context: fictional Academy training alert; designed client-facing isolated link; UTC PCAP timestamps; no actual alert, production sensor, process ownership, agent baseline, NAT mapping or continuous coverage evidence. The recorded first and last packets bound sparse examples, not proof that the sensor observed everything between them.
 
-The local kit has actual executed rebuild, TShark, raw checksum, corruption-rejection and native GUI evidence. Repository URLs and commits are supplied separately after publication; local evidence is not publication approval.
+The local kit has actual executed rebuild, TShark, raw checksum, corruption-rejection and native GUI evidence.

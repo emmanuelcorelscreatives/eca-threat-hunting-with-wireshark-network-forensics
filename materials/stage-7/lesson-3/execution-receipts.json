@@ -32,18 +32,18 @@
       "name": "existing-output-refusal-offline-builder.py",
       "exitCode": 1,
       "unchanged": true,
-      "stderr": "Traceback (most recent call last):\n  File \"/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/pivot-stage7l3-worker-kit-v1/offline-builder.py\", line 149, in <module>\n    main()\n  File \"/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/pivot-stage7l3-worker-kit-v1/offline-builder.py\", line 143, in main\n    with args.output.open('xb') as stream:\n         ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: 'practice.pcap'\n"
+      "stderr": "Traceback (most recent call last):\n  File \"offline-builder.py\", line 149, in <module>\n    main()\n  File \"offline-builder.py\", line 143, in main\n    with args.output.open('xb') as stream:\n         ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: 'practice.pcap'\n"
     },
     {
       "name": "existing-output-refusal-ipv6-builder.py",
       "exitCode": 1,
       "unchanged": true,
-      "stderr": "Traceback (most recent call last):\n  File \"/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/pivot-stage7l3-worker-kit-v1/ipv6-builder.py\", line 18, in <module>\n    with a.output.open('xb') as f:f.write(b)\n         ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: 'ipv6-practice.pcap'\n"
+      "stderr": "Traceback (most recent call last):\n  File \"ipv6-builder.py\", line 18, in <module>\n    with a.output.open('xb') as f:f.write(b)\n         ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: 'ipv6-practice.pcap'\n"
     },
     {
       "name": "tool-version",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "--version"
       ],
       "exitCode": 0,
@@ -53,7 +53,7 @@
     {
       "name": "capinfos",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "-c",
         "-a",
         "-e",
@@ -67,7 +67,7 @@
     {
       "name": "endpoints-conversations",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-q",
@@ -87,7 +87,7 @@
     {
       "name": "filtered-statistics",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-q",
@@ -103,7 +103,7 @@
     {
       "name": "frame-measurements",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-o",
         "tcp.check_checksum:TRUE",
         "-o",
@@ -146,7 +146,7 @@
     {
       "name": "host-packet-check",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",
@@ -175,7 +175,7 @@
     {
       "name": "ipv6-statistics",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "ipv6-practice.pcap",
         "-q",
@@ -193,7 +193,7 @@
     {
       "name": "ipv6-packet-check",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-o",
         "udp.check_checksum:TRUE",
         "-r",
@@ -222,7 +222,7 @@
     {
       "name": "malformed",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-Y",

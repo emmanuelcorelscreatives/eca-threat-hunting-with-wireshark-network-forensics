@@ -29,7 +29,7 @@
       "dcerpc.opnum": "",
       "svcctl.svcctl_OpenServiceW.ServiceName": "",
       "svcctl.werror": "",
-      "_ws.col.info": "41686 \u2192 17454 [SYN] Seq=0 Win=65495 Len=0 MSS=65495 SACK_PERM TSval=3437408807 TSecr=0 WS=128"
+      "_ws.col.info": "41686 → 17454 [SYN] Seq=0 Win=65495 Len=0 MSS=65495 SACK_PERM TSval=3437408807 TSecr=0 WS=128"
     },
     {
       "frame.number": "2",
@@ -49,7 +49,7 @@
       "dcerpc.opnum": "",
       "svcctl.svcctl_OpenServiceW.ServiceName": "",
       "svcctl.werror": "",
-      "_ws.col.info": "17454 \u2192 41686 [SYN, ACK] Seq=0 Ack=1 Win=65483 Len=0 MSS=65495 SACK_PERM TSval=3437408807 TSecr=3437408807 WS=128"
+      "_ws.col.info": "17454 → 41686 [SYN, ACK] Seq=0 Ack=1 Win=65483 Len=0 MSS=65495 SACK_PERM TSval=3437408807 TSecr=3437408807 WS=128"
     },
     {
       "frame.number": "3",
@@ -69,7 +69,7 @@
       "dcerpc.opnum": "",
       "svcctl.svcctl_OpenServiceW.ServiceName": "",
       "svcctl.werror": "",
-      "_ws.col.info": "41686 \u2192 17454 [ACK] Seq=1 Ack=1 Win=65536 Len=0 TSval=3437408807 TSecr=3437408807"
+      "_ws.col.info": "41686 → 17454 [ACK] Seq=1 Ack=1 Win=65536 Len=0 TSval=3437408807 TSecr=3437408807"
     },
     {
       "frame.number": "4",
@@ -109,7 +109,7 @@
       "dcerpc.opnum": "",
       "svcctl.svcctl_OpenServiceW.ServiceName": "",
       "svcctl.werror": "",
-      "_ws.col.info": "17454 \u2192 41686 [ACK] Seq=1 Ack=107 Win=65408 Len=0 TSval=3437408815 TSecr=3437408815"
+      "_ws.col.info": "17454 → 41686 [ACK] Seq=1 Ack=107 Win=65408 Len=0 TSval=3437408815 TSecr=3437408815"
     },
     {
       "frame.number": "6",
@@ -149,7 +149,7 @@
       "dcerpc.opnum": "",
       "svcctl.svcctl_OpenServiceW.ServiceName": "",
       "svcctl.werror": "",
-      "_ws.col.info": "41686 \u2192 17454 [ACK] Seq=107 Ack=165 Win=65408 Len=0 TSval=3437408818 TSecr=3437408818"
+      "_ws.col.info": "41686 → 17454 [ACK] Seq=107 Ack=165 Win=65408 Len=0 TSval=3437408818 TSecr=3437408818"
     },
     {
       "frame.number": "8",
@@ -929,16 +929,16 @@
       "dcerpc.opnum": "",
       "svcctl.svcctl_OpenServiceW.ServiceName": "",
       "svcctl.werror": "",
-      "_ws.col.info": "41686 \u2192 17454 [ACK] Seq=2691 Ack=2473 Win=65536 Len=0 TSval=3437408950 TSecr=3437408909"
+      "_ws.col.info": "41686 → 17454 [ACK] Seq=2691 Ack=2473 Win=65536 Len=0 TSval=3437408950 TSecr=3437408909"
     }
   ],
   "commands": [
     {
       "name": "all-frames",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage17l4-complete-kit-v1/kit/rpc-service-synthetic.pcapng",
+        "rpc-service-synthetic.pcapng",
         "-d",
         "tcp.port==17454,nbss"
       ],
@@ -947,9 +947,9 @@
     {
       "name": "rpc-verbose",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage17l4-complete-kit-v1/kit/rpc-service-synthetic.pcapng",
+        "rpc-service-synthetic.pcapng",
         "-d",
         "tcp.port==17454,nbss",
         "-Y",
@@ -961,9 +961,9 @@
     {
       "name": "malformed",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage17l4-complete-kit-v1/kit/rpc-service-synthetic.pcapng",
+        "rpc-service-synthetic.pcapng",
         "-d",
         "tcp.port==17454,nbss",
         "-Y",
@@ -974,9 +974,9 @@
     {
       "name": "tcp-conversations",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage17l4-complete-kit-v1/kit/rpc-service-synthetic.pcapng",
+        "rpc-service-synthetic.pcapng",
         "-d",
         "tcp.port==17454,nbss",
         "-q",
@@ -988,9 +988,9 @@
     {
       "name": "protocol-hierarchy",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage17l4-complete-kit-v1/kit/rpc-service-synthetic.pcapng",
+        "rpc-service-synthetic.pcapng",
         "-d",
         "tcp.port==17454,nbss",
         "-q",
@@ -1002,9 +1002,9 @@
     {
       "name": "checksum",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage17l4-complete-kit-v1/kit/rpc-service-synthetic.pcapng",
+        "rpc-service-synthetic.pcapng",
         "-d",
         "tcp.port==17454,nbss",
         "-o",

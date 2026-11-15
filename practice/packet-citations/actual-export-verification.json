@@ -49,7 +49,7 @@
       ],
       "decode": {
         "argv": [
-          "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+          "tshark",
           "-o",
           "ip.check_checksum:TRUE",
           "-o",
@@ -57,7 +57,7 @@
           "-o",
           "udp.check_checksum:TRUE",
           "-r",
-          "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/packet-citations-fullkit-v1/kit/original-a.pcap",
+          "original-a.pcap",
           "-T",
           "fields",
           "-E",
@@ -249,7 +249,7 @@
       ],
       "decode": {
         "argv": [
-          "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+          "tshark",
           "-o",
           "ip.check_checksum:TRUE",
           "-o",
@@ -257,7 +257,7 @@
           "-o",
           "udp.check_checksum:TRUE",
           "-r",
-          "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/packet-citations-fullkit-v1/kit/original-b.pcap",
+          "original-b.pcap",
           "-T",
           "fields",
           "-E",
@@ -383,7 +383,7 @@
       ],
       "decode": {
         "argv": [
-          "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+          "tshark",
           "-o",
           "ip.check_checksum:TRUE",
           "-o",
@@ -391,7 +391,7 @@
           "-o",
           "udp.check_checksum:TRUE",
           "-r",
-          "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/packet-citations-fullkit-v1/kit/reference-displayed-a.pcap",
+          "reference-displayed-a.pcap",
           "-T",
           "fields",
           "-E",
@@ -539,7 +539,7 @@
       ],
       "decode": {
         "argv": [
-          "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+          "tshark",
           "-o",
           "ip.check_checksum:TRUE",
           "-o",
@@ -547,7 +547,7 @@
           "-o",
           "udp.check_checksum:TRUE",
           "-r",
-          "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/packet-citations-fullkit-v1/kit/merged-time.pcapng",
+          "merged-time.pcapng",
           "-T",
           "fields",
           "-E",
@@ -876,6 +876,6 @@
       "status": "unique byte/time match within supplied sources"
     }
   ],
-  "exportVerified": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/packet-citations-fullkit-v1/kit/maintainer-displayed-a.pcapng",
+  "exportVerified": "maintainer-displayed-a.pcapng",
   "noCollectionProvenanceOrClockValidation": true
 }

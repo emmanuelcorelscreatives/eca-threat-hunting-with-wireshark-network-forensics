@@ -6,7 +6,6 @@ The authored host rows are one client Event ID 1 and three client Event ID 3 exa
 
 Accept: **observed record** for “I-01 lists a service”; **unsupported** for “the later connection used that ticket” and “credentials were stolen”; **missing telemetry** for the onward leg. A possible relay is an **inference** to investigate, not a conclusion. Even matching packet times, claimed NTLM names, validation and destination logons would not prove one forwarded exchange or one human operator. LDAP-over-TLS encryption alone cannot show whether channel binding was checked; ask for target settings and appropriate server records.
 
-
 ## Complete keyed timeline
 
 All times below are UTC on 2025-01-16. Keep tracks separate; ordered timestamps are not proof of causality.

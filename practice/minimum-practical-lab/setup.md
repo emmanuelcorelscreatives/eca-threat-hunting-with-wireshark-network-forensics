@@ -4,7 +4,7 @@
 
 ## Downloadable resources
 
-Use `worksheet.md`, `answer-guide.md`, `DATA_DICTIONARY.md`, `practice.pcap` or its packet-equivalent `supplemental-dns-baseline.pcapng`. The offline source is `offline-builder.py` with its consumed input `executed-fixture-spec.json`; `practice-spec.json` preserves the initial authored design. Unzip the complete lesson kit before following relative paths. The intended public location for this kit is `practice/minimum-practical-lab/` in the Academy repository. Publication is a separate release step, not evidence of tool execution.
+Use `worksheet.md`, `answer-guide.md`, `DATA_DICTIONARY.md`, `practice.pcap` or its packet-equivalent `supplemental-dns-baseline.pcapng`. The offline source is `offline-builder.py` with its consumed input `executed-fixture-spec.json`; `practice-spec.json` preserves the initial authored design. Unzip the complete lesson kit before following relative paths.
 
 For installation, obtain the operating-system- and architecture-matched **current stable** distribution from https://www.wireshark.org/download.html. This upstream installer is not an Academy-owned download. The narration uses a Windows 11 x64 laptop and refers to a dated October 7, 2026 listing of 4.6.9; do not use that number as a current-version check.
 

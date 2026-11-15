@@ -16,7 +16,7 @@
     [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/servernames-materials-v1/kit/tls-metadata-supplement.pcapng",
+      "tls-metadata-supplement.pcapng",
       "-o",
       "tcp.check_checksum:TRUE",
       "-T",

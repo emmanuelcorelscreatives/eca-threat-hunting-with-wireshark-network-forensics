@@ -6,7 +6,7 @@
       "-e",
       "-c",
       "-I",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage20l2-chain-materials-g1-v1/kit/delivery.pcap"
+      "delivery.pcap"
     ],
     "returncode": 0,
     "stderr": ""
@@ -15,7 +15,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage20l2-chain-materials-g1-v1/kit/delivery.pcap",
+      "delivery.pcap",
       "-T",
       "fields",
       "-E",
@@ -48,7 +48,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage20l2-chain-materials-g1-v1/kit/delivery.pcap",
+      "delivery.pcap",
       "-q",
       "-z",
       "conv,tcp"
@@ -63,7 +63,7 @@
       "-e",
       "-c",
       "-I",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage20l2-chain-materials-g1-v1/kit/outbound.pcap"
+      "outbound.pcap"
     ],
     "returncode": 0,
     "stderr": ""
@@ -72,7 +72,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage20l2-chain-materials-g1-v1/kit/outbound.pcap",
+      "outbound.pcap",
       "-T",
       "fields",
       "-E",
@@ -105,7 +105,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage20l2-chain-materials-g1-v1/kit/outbound.pcap",
+      "outbound.pcap",
       "-q",
       "-z",
       "conv,tcp"
@@ -120,7 +120,7 @@
       "-e",
       "-c",
       "-I",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage20l2-chain-materials-g1-v1/kit/internal.pcap"
+      "internal.pcap"
     ],
     "returncode": 0,
     "stderr": ""
@@ -129,7 +129,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage20l2-chain-materials-g1-v1/kit/internal.pcap",
+      "internal.pcap",
       "-T",
       "fields",
       "-E",
@@ -162,7 +162,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage20l2-chain-materials-g1-v1/kit/internal.pcap",
+      "internal.pcap",
       "-q",
       "-z",
       "conv,tcp"

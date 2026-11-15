@@ -17,7 +17,7 @@
         "-a",
         "-e",
         "-u",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/quiet-callback-materials-v1/kit/dns.pcap"
+        "dns.pcap"
       ],
       "exitCode": 0,
       "stdoutSha256": "9a17c2d4ce06724bb38be80ba518e1f25f4ecae8a1cd60299667bcedc3758af7"
@@ -27,7 +27,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/quiet-callback-materials-v1/kit/dns.pcap",
+        "dns.pcap",
         "-Y",
         "_ws.malformed",
         "-T",
@@ -43,7 +43,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/quiet-callback-materials-v1/kit/dns.pcap",
+        "dns.pcap",
         "-T",
         "fields",
         "-E",
@@ -84,7 +84,7 @@
         "-a",
         "-e",
         "-u",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/quiet-callback-materials-v1/kit/tls.pcap"
+        "tls.pcap"
       ],
       "exitCode": 0,
       "stdoutSha256": "59aa8e02eead08d08bcaaa63438bcd3a33ec8cf05817abf4ade8a2c8800b0395"
@@ -94,7 +94,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/quiet-callback-materials-v1/kit/tls.pcap",
+        "tls.pcap",
         "-Y",
         "_ws.malformed",
         "-T",
@@ -110,7 +110,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/quiet-callback-materials-v1/kit/tls.pcap",
+        "tls.pcap",
         "-T",
         "fields",
         "-E",
@@ -158,7 +158,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/quiet-callback-materials-v1/kit/tls.pcap",
+        "tls.pcap",
         "-Y",
         "tcp.flags.syn==1 && tcp.flags.ack==0",
         "-T",
@@ -182,7 +182,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/quiet-callback-materials-v1/kit/tls.pcap",
+        "tls.pcap",
         "-Y",
         "tls.record.content_type==23",
         "-T",
@@ -202,7 +202,7 @@
         "-o",
         "ip.check_checksum:TRUE",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/quiet-callback-materials-v1/kit/tls.pcap",
+        "tls.pcap",
         "-Y",
         "tcp.checksum.status==0 || ip.checksum.status==0",
         "-T",
@@ -218,7 +218,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/quiet-callback-materials-v1/kit/tls.pcap",
+        "tls.pcap",
         "-q",
         "-z",
         "conv,tcp"

@@ -109,7 +109,7 @@
       "argv": [
         "python3",
         "build_capture.py",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/windows-normal-materials-v1/rebuilt.pcapng"
+        "rebuilt.pcapng"
       ],
       "exitCode": 0,
       "stdout": "command-5.stdout.txt",
@@ -121,7 +121,7 @@
       "argv": [
         "python3",
         "build_capture.py",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/windows-normal-materials-v1/rebuilt.pcapng"
+        "rebuilt.pcapng"
       ],
       "exitCode": 1,
       "stdout": "command-6.stdout.txt",

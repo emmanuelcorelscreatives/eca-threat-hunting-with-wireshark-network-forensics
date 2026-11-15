@@ -1,5 +1,4 @@
 {
-  "projectId": "cmuxy26ln001djkfolb6aiwhq",
   "scope": "Supplemental actual Linux lab; source lecture4.6.9Windows11 unchanged. No learner capture, case finding, live capture, Windows validation or main image approval. Config was constructed from explicit documented profile fields then actually loaded and examined in native GUI; no claim each setting was authored by mouse. 4.2.2 actual native GUI exports/imports ZIP.",
   "records": [
     {
@@ -24,8 +23,12 @@
     },
     {
       "file": "native-06-color-rules-actual.png",
-      "sha256": "cc308ad3a6841bce3286c65157178266e668b765fb8aaf10d196ecbd6357ea2e",
-      "role": "Actual Linux4.6.9 enabled ordered TCP443 tcp.port==443 lightblue before OtherTCP tcp palegray, black text."
+      "sha256": "44ec14413099dc4a9b5a5c06dcdc3ba958eb1302de38f1523da3475ecd6c27dc",
+      "role": "Actual Linux4.6.9 enabled ordered TCP443 tcp.port==443 lightblue before OtherTCP tcp palegray, black text.",
+      "originalScreenshotHashes": {
+        "sha256": "cc308ad3a6841bce3286c65157178266e668b765fb8aaf10d196ecbd6357ea2e"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "file": "native-07-bookmarks.png",

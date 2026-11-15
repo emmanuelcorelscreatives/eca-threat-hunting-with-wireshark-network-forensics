@@ -8,7 +8,7 @@
     {
       "name": "version",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "--version"
       ],
       "returncode": 0,
@@ -17,12 +17,12 @@
     {
       "name": "capinfos",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "-c",
         "-a",
         "-e",
         "-u",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/cleartext-training-materials-v1/kit/cleartext-training-synthetic.pcap"
+        "cleartext-training-synthetic.pcap"
       ],
       "returncode": 0,
       "stdoutSha256": "7c86ed76f178327f7ba11f899ce8e5f1bb31f45833a1e63d36ecc0cb5d146c65"
@@ -30,9 +30,9 @@
     {
       "name": "all-frames",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/cleartext-training-materials-v1/kit/cleartext-training-synthetic.pcap",
+        "cleartext-training-synthetic.pcap",
         "-T",
         "fields",
         "-E",
@@ -64,9 +64,9 @@
     {
       "name": "ftp-requests",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/cleartext-training-materials-v1/kit/cleartext-training-synthetic.pcap",
+        "cleartext-training-synthetic.pcap",
         "-Y",
         "ftp.request.command == \"USER\" || ftp.request.command == \"PASS\"",
         "-T",
@@ -88,9 +88,9 @@
     {
       "name": "ftp-outcomes",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/cleartext-training-materials-v1/kit/cleartext-training-synthetic.pcap",
+        "cleartext-training-synthetic.pcap",
         "-Y",
         "ftp.response.code == 230 || ftp.response.code == 530",
         "-T",
@@ -108,9 +108,9 @@
     {
       "name": "http-auth",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/cleartext-training-materials-v1/kit/cleartext-training-synthetic.pcap",
+        "cleartext-training-synthetic.pcap",
         "-Y",
         "http.authorization",
         "-T",
@@ -130,9 +130,9 @@
     {
       "name": "ftp-protection",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/cleartext-training-materials-v1/kit/cleartext-training-synthetic.pcap",
+        "cleartext-training-synthetic.pcap",
         "-Y",
         "ftp.request.command == \"AUTH\" || tls",
         "-T",
@@ -146,9 +146,9 @@
     {
       "name": "malformed",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/cleartext-training-materials-v1/kit/cleartext-training-synthetic.pcap",
+        "cleartext-training-synthetic.pcap",
         "-Y",
         "_ws.malformed",
         "-T",
@@ -162,9 +162,9 @@
     {
       "name": "checksums",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/cleartext-training-materials-v1/kit/cleartext-training-synthetic.pcap",
+        "cleartext-training-synthetic.pcap",
         "-o",
         "tcp.check_checksum:TRUE",
         "-o",

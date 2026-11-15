@@ -1,6 +1,6 @@
 # Setup and Synthetic Fixture
 
-**Status:** Draft supporting artifact; separate review is required.
+Complete the concept comparison below; an optional continuation links the separate supplied packet capstone.
 
 ## Required downloads
 
@@ -29,3 +29,9 @@ Open the files in that order with a UTF-8 Markdown viewer or editor. No capstone
 - **Next check:** A named owner and record that could reduce a named uncertainty.
 
 Use only S1–S3. Enter **not supplied** for files, frames, addresses, timestamps, filters, or packet details. Do not fabricate them. No command or result is claimed.
+
+## Optional continuation: compare your Project 8 investigation
+
+After completing your provisional [Project 8 investigation workbook](../../../../practice/unfamiliar-incident/investigation-workbook.md), compare its cited observations and uncertainty with [the supplied instructor verification](../../../../practice/unfamiliar-incident/instructor-verification.md). This is a separate supplemental packet case, not the S1–S3 concept fixture or recovered historical lecture evidence. Keep your first answer unchanged so you can annotate differences rather than retrofit a successful result.
+
+The earlier [capstone intake](../../../../practice/capstone-intake/setup.md) uses different assets and dates from Project 8. Start a new source register for Project 8; do not merge its addresses, collection windows or case facts with the intake scenario. Use the actual Project 8 files and frame references, never the DNS baseline as substitute capstone evidence.

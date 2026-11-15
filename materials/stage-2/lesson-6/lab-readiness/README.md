@@ -6,6 +6,4 @@ The worked reference is `lab-reference.pcapng`: an unchanged shared Academy synt
 
 The optional live assignment is separate and requires your own approved isolated lab plan. Offline success does not prove live traffic visibility. This kit contains no historical incident, learner-completed capture, host/process identity or maliciousness finding. Preserve uncertainty when checks disagree.
 
-`current-kit-inventory.json` lists current delivered member SHA-256 values; the older `assembly-manifest.json` is a historical receipt of the prior draft. Earlier absolute paths in preserved stdout are execution provenance, not paths the student must have. Run current commands from this extracted directory.
-
-The delivered `current-kit-inventory.json` is an inventory envelope: its `files` array covers every other delivered kit member and excludes the envelope itself to avoid a self-referential hash. The independent review binds the envelope separately by SHA-256, and publication/ZIP audits cover it as a delivered file.
+Earlier absolute paths in preserved stdout are execution provenance, not paths the student must have. Run current commands from this extracted directory.

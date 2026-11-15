@@ -1,6 +1,6 @@
 # Starting Skills Check — Answer Guide
 
-> Draft reasoning key; separate review is required. It supplies no capture findings or fixed frame references.
+It supplies no capture findings or fixed frame references.
 
 ## Expected reasoning
 

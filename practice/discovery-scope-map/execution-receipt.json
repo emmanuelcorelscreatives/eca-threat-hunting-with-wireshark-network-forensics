@@ -15,7 +15,7 @@
         "--spec",
         "spec.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/discovery-scope-execution-v1/rebuilt.pcap"
+        "rebuilt.pcap"
       ],
       "exitCode": 0,
       "stdout": "rebuild.stdout.txt",
@@ -29,7 +29,7 @@
         "--spec",
         "spec.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/discovery-scope-execution-v1/rebuilt.pcap"
+        "rebuilt.pcap"
       ],
       "exitCode": 1,
       "stdout": "preserve-existing-output.stdout.txt",
@@ -40,7 +40,7 @@
       "argv": [
         "cmp",
         "source-original.pcap",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/discovery-scope-execution-v1/rebuilt.pcap"
+        "rebuilt.pcap"
       ],
       "exitCode": 0,
       "stdout": "cmp.stdout.txt",
@@ -58,7 +58,7 @@
         "--expected",
         "expected-scope-map.csv",
         "--tshark",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark"
+        "tshark"
       ],
       "exitCode": 0,
       "stdout": "verify.stdout.txt",
@@ -67,7 +67,7 @@
     {
       "name": "capture-info",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "-c",
         "-a",
         "-e",
@@ -80,7 +80,7 @@
     {
       "name": "syn",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-n",
@@ -106,7 +106,7 @@
     {
       "name": "all-frames",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-n",
@@ -152,7 +152,7 @@
     {
       "name": "icmp-and-payload",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-n",
@@ -167,7 +167,7 @@
     {
       "name": "malformed",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-n",
@@ -185,7 +185,7 @@
     {
       "name": "checksum",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice.pcap",
         "-n",
@@ -217,7 +217,7 @@
     {
       "name": "version",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "--version"
       ],
       "exitCode": 0,

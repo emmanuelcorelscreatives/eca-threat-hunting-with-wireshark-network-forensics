@@ -1,4 +1,4 @@
-File name:           /var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/servernames-materials-v1/kit/tls-metadata-supplement.pcapng
+File name:           tls-metadata-supplement.pcapng
 Number of packets:   36
 File size:           17 kB
 Capture duration:    0.421631262 seconds

@@ -1,6 +1,6 @@
 # Data dictionary, provenance, and evidence limits
 
-This directory contains synthetic Academy coursework and a separate actual controlled loopback experiment, not the narrated incident. The immutable `case-context.csv`, `executed-fixture-spec.json`, `offline-builder.py`, `practice.pcap`, and named execution logs are distinct kinds of evidence. This dictionary describes them; it does not change their contents. Versioned repository publication has not occurred.
+This directory contains synthetic Academy coursework and a separate actual controlled loopback experiment, not the narrated incident. The immutable `case-context.csv`, `executed-fixture-spec.json`, `offline-builder.py`, `practice.pcap`, and named execution logs are distinct kinds of evidence. This dictionary describes them; it does not change their contents.
 
 | Resource | Meaning and limits |
 | --- | --- |
@@ -18,7 +18,6 @@ All actual event IPs are documentation IPv4 addresses. Frames **1** and **34** a
 
 The CSV's `first_event_design_utc` and `last_event_design_utc` bases still literally say “unverified fixture design” because the CSV is preserved unchanged. Their **timestamp values** now agree with decoded UTC frames **1** and **34** in `all-frames.stdout.txt` and the bounds in `capture-info.stdout.txt`; that does not verify coverage between them. Likewise, the fictional `2025-02-05 22:00–22:15 UTC` collector gap is context only: an absence of packets cannot validate an interruption. The shift and asset time zone are proposed context, not an actual owner's schedule; `analyst_time_zone_example` is not the student's workstation setting. Authorization, internal-file staging, a link between internal HTTP and peer data, encrypted-file identity, and sensitive-data loss remain unresolved. A richer source-lesson exercise needing any of those observations requires additional authorized, checked evidence; the short plaintext TCP exchanges cannot substitute for it.
 
-
 ## Additional actual collection
 
-actual-tls-staging.pcap is a real loopback-only TLS collection, paired with actual-host-file-events.json. Host log times are Unix nanoseconds; packet field times are Unix seconds. Slice boundaries use half-open byte offsets. File sizes and receive sizes come from host instrumentation; encrypted TLS record lengths include protocol overhead. The original fixture restrictions above refer to practice.pcap only. Client/server directions in the actual loopback collection require port pairs because both addresses are127.0.0.1. native-validation.md and native capture receipts bind actual PNG bytes and source PCAP hashes. current-kit-inventory.json is the current delivered member inventory; old assembly/execution manifests are historical.
+actual-tls-staging.pcap is a real loopback-only TLS collection, paired with actual-host-file-events.json. Host log times are Unix nanoseconds; packet field times are Unix seconds. Slice boundaries use half-open byte offsets. File sizes and receive sizes come from host instrumentation; encrypted TLS record lengths include protocol overhead. The original fixture restrictions above refer to practice.pcap only.

@@ -1,6 +1,6 @@
 # Data dictionary and fixture construction
 
-`fixture-spec.json` is a version-1 synthetic input to the supplied offline builder. Its output is the **staging master** `practice.pcap`, not a case capture or a replacement for the two lesson originals. The builder creates classic PCAP Ethernet/IPv4/UDP records with deterministic UTC timestamps. No network is sent. The two originals are selected, without packet editing, from that master; thereafter treat their published files as immutable exercise inputs.
+`fixture-spec.json` is a version-1 synthetic input to the supplied offline builder. Its output is the **offline builder output** `practice.pcap`, not a case capture or a replacement for the two lesson originals. The builder creates classic PCAP Ethernet/IPv4/UDP records with deterministic UTC timestamps. No network is sent. The two originals are selected, without packet editing, from that master; thereafter treat their published files as immutable exercise inputs.
 
 | Original | Simulated label | Selected master frames | Designed original frames and markers |
 |---|---|---|---|

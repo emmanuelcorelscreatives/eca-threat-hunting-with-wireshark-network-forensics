@@ -34,6 +34,5 @@
   ],
   "platform": "Ubuntu24.04 Linux nativeWireshark4.4.0 isolated Xvfb",
   "liveCapture": false,
-  "columnPreferenceArgument": "\"No.\",\"%m\",\"Name All\",\"%Cus:dns.resp.name:0:R\",\"Name First\",\"%Cus:dns.resp.name:1:R\",\"Name Second\",\"%Cus:dns.resp.name:2:R\",\"A First\",\"%Cus:dns.a:1:R\",\"A Second\",\"%Cus:dns.a:2:R\"",
-  "approval": "pending independent review"
+  "columnPreferenceArgument": "\"No.\",\"%m\",\"Name All\",\"%Cus:dns.resp.name:0:R\",\"Name First\",\"%Cus:dns.resp.name:1:R\",\"Name Second\",\"%Cus:dns.resp.name:2:R\",\"A First\",\"%Cus:dns.a:1:R\",\"A Second\",\"%Cus:dns.a:2:R\""
 }

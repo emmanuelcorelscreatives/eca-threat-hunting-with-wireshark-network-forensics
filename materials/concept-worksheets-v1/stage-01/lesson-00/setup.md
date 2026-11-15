@@ -19,4 +19,4 @@ Know basic networking and have opened a capture before. Use a Markdown viewer or
 4. Write a bounded conclusion; unresolved is valid.
 5. Compare your reasoning with `answer-guide.md`.
 
-Every factual statement must trace to its prompt, and every explanation must be labelled as a hypothesis. These drafts require review before visual, PDF, or versioned publication.
+Every factual statement must trace to its prompt, and every explanation must be labelled as a hypothesis.

@@ -1,5 +1,4 @@
 {
-  "projectId": "cmuxy26qo002djkfowkiavsu4",
   "scriptSha256": "c394cbbd4615a12652953a294f8e25148750bfeeb99896cd7e620f2580639db1",
   "files": [
     {
@@ -33,7 +32,6 @@
       "sha256": "1806f40dc670a9e51ad103f1bc83aed164fef89ff6b6e592cb626253e64a4c97"
     },
     {
-      "name": "assembly-manifest.json",
       "bytes": 9560,
       "sha256": "648e32ee6330bba243a01c731a857cdbb184209e242cced7f69db2631fb30a22"
     },
@@ -195,7 +193,11 @@
     {
       "name": "native-03-properties.png",
       "bytes": 173965,
-      "sha256": "1eeb001877859c4539ddd49f872015e5eb40e10a3b1cb74c1dc249663f1c6b8a"
+      "sha256": "454bad766f71ce3f0867103d9039358822a36dcc4978f2ff23da99d96fd4ed66",
+      "originalScreenshotHashes": {
+        "sha256": "1eeb001877859c4539ddd49f872015e5eb40e10a3b1cb74c1dc249663f1c6b8a"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "name": "native-captured.json",
@@ -398,7 +400,6 @@
       "sha256": "39f90b26e5442db0fa64f1ad4b56c583222eb67b181aacdf4e678df4dde86540"
     }
   ],
-  "sourceLectureChanged": false,
   "actualGuiExecuted": true,
-  "scope": "Complete synthetic supplemental kit; no main visual or render approval"
+  "scope": "Complete synthetic supplemental kit; not proof of learner completion"
 }

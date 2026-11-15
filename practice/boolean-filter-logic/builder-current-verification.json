@@ -2,11 +2,11 @@
   "at": "2026-11-12T00:50:58.085082+00:00",
   "argv": [
     "python3",
-    "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/source-validated-final-kits-v2/cmuxy26yq0047jkfojipiv5ts/offline-builder.py",
+    "offline-builder.py",
     "--spec",
-    "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/source-validated-final-kits-v2/cmuxy26yq0047jkfojipiv5ts/executed-fixture-spec.json",
+    "executed-fixture-spec.json",
     "--output",
-    "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/source-validated-final-kits-v2/cmuxy26yq0047jkfojipiv5ts/verification-only-rebuilt.pcap"
+    "verification-only-rebuilt.pcap"
   ],
   "firstExitCode": 0,
   "byteIdenticalRebuild": true,

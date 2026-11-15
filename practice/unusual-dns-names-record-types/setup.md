@@ -16,6 +16,6 @@ For an independent offline rebuild, select an unused output filename (existing f
 python3 offline-builder-v2.py --spec fixture-spec-v2.json --output student-rebuilt.pcap
 ```
 
-The builder needs only Python's standard library. It does not invoke TShark or send packets. Open a separate copy using Wireshark File → Open. Enter `dns`; inspect decoded questions and matching answers. See the worksheet for the full task and the answer guide after attempting it. Supplied native GUI views are explicitly Linux supplementary evidence and do not claim Windows controls were executed. All `*-v2` execution logs relate to v2; unqualified legacy logs and assembly-manifest.json relate to the original13-frame A-only capture.
+The builder needs only Python's standard library. It does not invoke TShark or send packets. Open a separate copy using Wireshark File → Open. Enter `dns`; inspect decoded questions and matching answers. See the worksheet for the full task and the answer guide after attempting it. Supplied native GUI views are explicitly Linux supplementary evidence and do not claim Windows controls were executed.
 
-Use your own authorized offline capture for the lecture's separate homework. Replace the checker capture/domain/window values with your documented scope; keep absent evidence blank. These synthetic endpoints do not identify any workstation, user or process. No public download availability is asserted until publication audit succeeds.
+Use your own authorized offline capture for the lecture's separate homework. Replace the checker capture/domain/window values with your documented scope; keep absent evidence blank. These synthetic endpoints do not identify any workstation, user or process.

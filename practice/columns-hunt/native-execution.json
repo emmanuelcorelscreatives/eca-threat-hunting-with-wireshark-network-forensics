@@ -39,6 +39,5 @@
   ],
   "platform": "Ubuntu24.04 Linux nativeWireshark4.4.0 isolated Xvfb",
   "liveCapture": false,
-  "columnPreferenceArgument": "\"No.\",\"%m\",\"TCP Stream\",\"%Cus:tcp.stream:0:R\",\"UDP Stream\",\"%Cus:udp.stream:0:R\",\"DNS Question\",\"%Cus:dns.qry.name:0:R\",\"DNS Response\",\"%Cus:dns.resp.name:0:R\",\"HTTP Host\",\"%Cus:http.host:0:R\",\"Method\",\"%Cus:http.request.method:0:R\",\"TLS Server Name\",\"%Cus:tls.handshake.extensions_server_name:0:R\"",
-  "approval": "pending independent review"
+  "columnPreferenceArgument": "\"No.\",\"%m\",\"TCP Stream\",\"%Cus:tcp.stream:0:R\",\"UDP Stream\",\"%Cus:udp.stream:0:R\",\"DNS Question\",\"%Cus:dns.qry.name:0:R\",\"DNS Response\",\"%Cus:dns.resp.name:0:R\",\"HTTP Host\",\"%Cus:http.host:0:R\",\"Method\",\"%Cus:http.request.method:0:R\",\"TLS Server Name\",\"%Cus:tls.handshake.extensions_server_name:0:R\""
 }

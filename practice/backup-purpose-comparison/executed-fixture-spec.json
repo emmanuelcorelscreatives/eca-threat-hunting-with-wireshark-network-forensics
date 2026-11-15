@@ -5,9 +5,6 @@
   "purpose": "Small independent offline TCP example for comparing three authorization hypotheses; not a large-transfer or data-loss demonstration",
   "scope": "Supplemental synthetic single conversation; not the saved lecture's unavailable case or comprehensive host coverage",
   "observationPoint": "Authored simulated link; not a measured collector",
-  "sourceLessonProjects": [
-    "cmuxy28my00ipjkfobxoxdrhq"
-  ],
   "events": [
     {
       "timestamp": "2025-01-16T12:00:00.000000Z",

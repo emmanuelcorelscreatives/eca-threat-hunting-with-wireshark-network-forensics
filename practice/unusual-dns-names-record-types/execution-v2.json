@@ -42,7 +42,7 @@
     {
       "name": "decoded-v2",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice-v2.pcap",
         "-o",
@@ -97,7 +97,7 @@
     {
       "name": "questions-v2",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice-v2.pcap",
         "-Y",
@@ -116,7 +116,7 @@
     {
       "name": "txt-questions-v2",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice-v2.pcap",
         "-Y",
@@ -135,7 +135,7 @@
     {
       "name": "txt-answers-v2",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice-v2.pcap",
         "-Y",
@@ -154,7 +154,7 @@
     {
       "name": "malformed-v2",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "practice-v2.pcap",
         "-Y",

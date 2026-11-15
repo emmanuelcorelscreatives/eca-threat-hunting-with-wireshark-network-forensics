@@ -4,7 +4,7 @@
     {
       "label": "tshark-version",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "--version"
       ],
       "exitCode": 0,
@@ -14,7 +14,7 @@
     {
       "label": "capinfos-version",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "--version"
       ],
       "exitCode": 0,
@@ -38,7 +38,7 @@
     {
       "label": "a-convert",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "observation-a-supplemental.pcap",
         "-F",
@@ -53,7 +53,7 @@
     {
       "label": "a-capinfos",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "-c",
         "-a",
         "-e",
@@ -67,7 +67,7 @@
     {
       "label": "a-conversations",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "observation-a-supplemental.pcapng",
         "-q",
@@ -81,7 +81,7 @@
     {
       "label": "a-malformed",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "observation-a-supplemental.pcapng",
         "-Y",
@@ -98,7 +98,7 @@
     {
       "label": "a-decoded",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "observation-a-supplemental.pcapng",
         "-o",
@@ -145,7 +145,7 @@
     {
       "label": "a-alpha-filter",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "observation-a-supplemental.pcapng",
         "-Y",
@@ -168,7 +168,7 @@
     {
       "label": "a-admin-filter",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "observation-a-supplemental.pcapng",
         "-Y",
@@ -205,7 +205,7 @@
     {
       "label": "b-convert",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "observation-b-supplemental.pcap",
         "-F",
@@ -220,7 +220,7 @@
     {
       "label": "b-capinfos",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "-c",
         "-a",
         "-e",
@@ -234,7 +234,7 @@
     {
       "label": "b-conversations",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "observation-b-supplemental.pcapng",
         "-q",
@@ -248,7 +248,7 @@
     {
       "label": "b-malformed",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "observation-b-supplemental.pcapng",
         "-Y",
@@ -265,7 +265,7 @@
     {
       "label": "b-decoded",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "observation-b-supplemental.pcapng",
         "-o",
@@ -312,7 +312,7 @@
     {
       "label": "b-gamma-filter",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "observation-b-supplemental.pcapng",
         "-Y",
@@ -379,6 +379,5 @@
     "validUtcIntervals": true,
     "syntheticScenarioNotMachineLogs": true
   },
-  "GUIObserved": false,
-  "sourceLectureChanged": false
+  "GUIObserved": false
 }

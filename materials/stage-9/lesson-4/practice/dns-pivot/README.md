@@ -2,7 +2,13 @@
 
 This complete Academy lab uses explicitly synthetic, deterministic packets authored offline. It supplies three distinct viewpoints to practice the saved lesson's method. These are not historical incident evidence or the learner's own capture. No traffic is transmitted. No accounts, production traffic or keys are needed.
 
-Extract the whole ZIP and keep the folder structure. From the extracted root, open `practice/dns-pivot/fixtures/client-facing.pcap` in Wireshark through File → Open. The other files are `upstream-only.pcap`, `no-dns.pcap`, and the older `limited-practice.pcap`. The 20-frame limited exercise is supplemental; the 24-frame client-facing file is the full alias/IPv6 exercise. Never mix their frame citations.
+Download and extract the complete repository, preserving its structure. Commands and paths below are relative to `materials/stage-9/lesson-4`, not the repository root or this README's directory. From repository root, first run:
+
+```sh
+cd materials/stage-9/lesson-4
+```
+
+From that directory, open `practice/dns-pivot/fixtures/client-facing.pcap` in Wireshark through File → Open. Its sibling fixtures are `practice/dns-pivot/fixtures/upstream-only.pcap` and `practice/dns-pivot/fixtures/no-dns.pcap`; the older limited file is `practice/dns-pivot/limited-practice.pcap`. The 20-frame limited exercise is supplemental; the 24-frame client-facing file is the full alias/IPv6 exercise. Never mix their frame citations.
 
 Use Wireshark as the primary tool. Set View → Time Display Format → UTC Date and Time of Day, or record your actual local display zone and convert to UTC. Record the file, observation point, first and last packet time. Apply `dns.flags.response == 1`, then `dns.qry.name == "portal.academy.test"`. Match the client's request and reply by transaction ID, endpoints, direction, question and time; inspect linked frames where available. Expand Domain Name System → Answers, and trace CNAME owner to address owner, recording every A/AAAA and per-record TTL.
 

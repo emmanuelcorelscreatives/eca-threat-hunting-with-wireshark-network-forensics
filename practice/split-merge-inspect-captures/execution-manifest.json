@@ -1,5 +1,4 @@
 {
-  "projectId": "cmuxy27cq007jjkfo1m4y74pa",
   "files": [
     {
       "name": "DATA_DICTIONARY.md",
@@ -18,8 +17,12 @@
     },
     {
       "name": "chunk-A-properties.png",
-      "sha256": "548692ac25d7efc295442f80ec69014d17dabfa22be36c1d73775fe7c320bbf6",
-      "bytes": 128330
+      "sha256": "2c0f7183eaf935757ca6f008c9b59dda36338ab0b2948e702fc9faf5d17e2687",
+      "bytes": 128330,
+      "originalScreenshotHashes": {
+        "sha256": "548692ac25d7efc295442f80ec69014d17dabfa22be36c1d73775fe7c320bbf6"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "name": "chunk-A-udp.png",
@@ -128,8 +131,12 @@
     },
     {
       "name": "merged-B03-properties.png",
-      "sha256": "7a0387cedf85d2a245eb8f101bc074b5acbddc53150715eff55702a691372c50",
-      "bytes": 164587
+      "sha256": "2969734c82ab77a700a18df4c846a0e05aba1015acb0298c035508bb3ec97fe3",
+      "bytes": 164587,
+      "originalScreenshotHashes": {
+        "sha256": "7a0387cedf85d2a245eb8f101bc074b5acbddc53150715eff55702a691372c50"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "name": "merged-B03-udp.png",
@@ -138,8 +145,12 @@
     },
     {
       "name": "merged-properties.png",
-      "sha256": "c9163df08451555bd30f6b429104f721c0982e34eb981be92bda42174d7525cf",
-      "bytes": 148400
+      "sha256": "8619c36fcf50884615d7c528400de49293fd439b8b42e66b348f10574fb9b39e",
+      "bytes": 148400,
+      "originalScreenshotHashes": {
+        "sha256": "c9163df08451555bd30f6b429104f721c0982e34eb981be92bda42174d7525cf"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "name": "merged-udp.png",
@@ -173,8 +184,12 @@
     },
     {
       "name": "original-B-properties.png",
-      "sha256": "44313fa192edd1872cd6233fd1b706e33f9ebdec0195a9d33248c2b1d382b1c4",
-      "bytes": 132440
+      "sha256": "32b6584907285b15807661a52735f03226bc755c0a02a9705ad158776affa738",
+      "bytes": 132440,
+      "originalScreenshotHashes": {
+        "sha256": "44313fa192edd1872cd6233fd1b706e33f9ebdec0195a9d33248c2b1d382b1c4"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "name": "original-B-udp.png",
@@ -183,8 +198,12 @@
     },
     {
       "name": "original-B03-properties.png",
-      "sha256": "ddd1bd37f652045336af3c602745a999b01fbde977206c5813af31f21945fb0e",
-      "bytes": 148607
+      "sha256": "40bf11c054c23e058e700ae2ce8b0edcbe91e56291b5e4b273a5f224b9cc719a",
+      "bytes": 148607,
+      "originalScreenshotHashes": {
+        "sha256": "ddd1bd37f652045336af3c602745a999b01fbde977206c5813af31f21945fb0e"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "name": "original-B03-udp.png",

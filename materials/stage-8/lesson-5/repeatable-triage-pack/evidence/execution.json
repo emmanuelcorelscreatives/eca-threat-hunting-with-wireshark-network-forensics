@@ -1,7 +1,7 @@
 [
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-v"
     ],
     "cwd": "kit root",
@@ -11,7 +11,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+      "capinfos",
       "-v"
     ],
     "cwd": "kit root",
@@ -51,7 +51,7 @@
     ],
     "cwd": "kit root",
     "returncode": 0,
-    "stdout": "{\"synthetic\": true, \"bytes\": 605, \"sha256\": \"977c14ba2ebf30e2ccca5b5db80793dfa04252a254088c4e673e8e056234f685\"}\n",
+    "stdout": "{\n  \"synthetic\": true,\n  \"bytes\": 605,\n  \"sha256\": \"977c14ba2ebf30e2ccca5b5db80793dfa04252a254088c4e673e8e056234f685\"\n}",
     "stderr": ""
   },
   {
@@ -65,18 +65,18 @@
     ],
     "cwd": "kit root",
     "returncode": 0,
-    "stdout": "{\"synthetic\": true, \"bytes\": 605, \"sha256\": \"977c14ba2ebf30e2ccca5b5db80793dfa04252a254088c4e673e8e056234f685\"}\n",
+    "stdout": "{\n  \"synthetic\": true,\n  \"bytes\": 605,\n  \"sha256\": \"977c14ba2ebf30e2ccca5b5db80793dfa04252a254088c4e673e8e056234f685\"\n}",
     "stderr": ""
   },
   {
     "existingOriginalRefusal": "point-a",
     "returncode": 1,
-    "stderr": "Traceback (most recent call last):\n  File \"/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage8l5-triage-pack-v1/kit/offline_builder.py\", line 149, in <module>\n    main()\n  File \"/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage8l5-triage-pack-v1/kit/offline_builder.py\", line 143, in main\n    with args.output.open('xb') as output:\n         ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: 'inputs/originals/point-a.pcap'\n",
+    "stderr": "Traceback (most recent call last):\n  File \"offline_builder.py\", line 149, in <module>\n    main()\n  File \"offline_builder.py\", line 143, in main\n    with args.output.open('xb') as output:\n         ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: 'inputs/originals/point-a.pcap'\n",
     "bytesUnchanged": true
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+      "capinfos",
       "-H",
       "inputs/originals/point-a.pcap"
     ],
@@ -87,7 +87,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+      "capinfos",
       "inputs/originals/point-a.pcap"
     ],
     "cwd": "kit root",
@@ -97,7 +97,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+      "capinfos",
       "-H",
       "results/work/point-a.pcap"
     ],
@@ -108,7 +108,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-q",
       "-r",
       "results/work/point-a.pcap",
@@ -122,7 +122,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-q",
       "-r",
       "results/work/point-a.pcap",
@@ -136,7 +136,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-q",
       "-r",
       "results/work/point-a.pcap",
@@ -150,7 +150,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "results/work/point-a.pcap",
       "-Y",
@@ -167,7 +167,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "results/work/point-a.pcap",
       "-Y",
@@ -182,7 +182,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+      "capinfos",
       "results/point-a/filtered.pcapng"
     ],
     "cwd": "kit root",
@@ -192,7 +192,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "results/point-a/filtered.pcapng",
       "-T",
@@ -207,7 +207,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "results/work/point-a.pcap",
       "-Y",
@@ -240,7 +240,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "results/work/point-a.pcap",
       "-o",
@@ -297,7 +297,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "results/work/point-a.pcap",
       "-Y",
@@ -323,7 +323,7 @@
     ],
     "cwd": "kit root",
     "returncode": 0,
-    "stdout": "{\"synthetic\": true, \"bytes\": 285, \"sha256\": \"d8cf1ea1b0d92b5bd9de6472859503784a68c515207fe7b02748ae018612e3b7\"}\n",
+    "stdout": "{\n  \"synthetic\": true,\n  \"bytes\": 285,\n  \"sha256\": \"d8cf1ea1b0d92b5bd9de6472859503784a68c515207fe7b02748ae018612e3b7\"\n}",
     "stderr": ""
   },
   {
@@ -337,18 +337,18 @@
     ],
     "cwd": "kit root",
     "returncode": 0,
-    "stdout": "{\"synthetic\": true, \"bytes\": 285, \"sha256\": \"d8cf1ea1b0d92b5bd9de6472859503784a68c515207fe7b02748ae018612e3b7\"}\n",
+    "stdout": "{\n  \"synthetic\": true,\n  \"bytes\": 285,\n  \"sha256\": \"d8cf1ea1b0d92b5bd9de6472859503784a68c515207fe7b02748ae018612e3b7\"\n}",
     "stderr": ""
   },
   {
     "existingOriginalRefusal": "point-b",
     "returncode": 1,
-    "stderr": "Traceback (most recent call last):\n  File \"/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage8l5-triage-pack-v1/kit/offline_builder.py\", line 149, in <module>\n    main()\n  File \"/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage8l5-triage-pack-v1/kit/offline_builder.py\", line 143, in main\n    with args.output.open('xb') as output:\n         ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: 'inputs/originals/point-b.pcap'\n",
+    "stderr": "Traceback (most recent call last):\n  File \"offline_builder.py\", line 149, in <module>\n    main()\n  File \"offline_builder.py\", line 143, in main\n    with args.output.open('xb') as output:\n         ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: 'inputs/originals/point-b.pcap'\n",
     "bytesUnchanged": true
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+      "capinfos",
       "-H",
       "inputs/originals/point-b.pcap"
     ],
@@ -359,7 +359,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+      "capinfos",
       "inputs/originals/point-b.pcap"
     ],
     "cwd": "kit root",
@@ -369,7 +369,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+      "capinfos",
       "-H",
       "results/work/point-b.pcap"
     ],
@@ -380,7 +380,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-q",
       "-r",
       "results/work/point-b.pcap",
@@ -394,7 +394,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-q",
       "-r",
       "results/work/point-b.pcap",
@@ -408,7 +408,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-q",
       "-r",
       "results/work/point-b.pcap",
@@ -422,7 +422,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "results/work/point-b.pcap",
       "-Y",
@@ -439,7 +439,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "results/work/point-b.pcap",
       "-Y",
@@ -454,7 +454,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+      "capinfos",
       "results/point-b/filtered.pcapng"
     ],
     "cwd": "kit root",
@@ -464,7 +464,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "results/point-b/filtered.pcapng",
       "-T",
@@ -479,7 +479,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "results/work/point-b.pcap",
       "-Y",
@@ -512,7 +512,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "results/work/point-b.pcap",
       "-o",
@@ -569,7 +569,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "results/work/point-b.pcap",
       "-Y",
@@ -595,7 +595,7 @@
     ],
     "cwd": "kit root",
     "returncode": 0,
-    "stdout": "{\"synthetic\": true, \"bytes\": 395, \"sha256\": \"d2b0ee43135b454d48a5381ee2b6cce91bc3e6ece6b76d1a0bfc65d820bd60d6\"}\n",
+    "stdout": "{\n  \"synthetic\": true,\n  \"bytes\": 395,\n  \"sha256\": \"d2b0ee43135b454d48a5381ee2b6cce91bc3e6ece6b76d1a0bfc65d820bd60d6\"\n}",
     "stderr": ""
   },
   {
@@ -609,18 +609,18 @@
     ],
     "cwd": "kit root",
     "returncode": 0,
-    "stdout": "{\"synthetic\": true, \"bytes\": 395, \"sha256\": \"d2b0ee43135b454d48a5381ee2b6cce91bc3e6ece6b76d1a0bfc65d820bd60d6\"}\n",
+    "stdout": "{\n  \"synthetic\": true,\n  \"bytes\": 395,\n  \"sha256\": \"d2b0ee43135b454d48a5381ee2b6cce91bc3e6ece6b76d1a0bfc65d820bd60d6\"\n}",
     "stderr": ""
   },
   {
     "existingOriginalRefusal": "point-c",
     "returncode": 1,
-    "stderr": "Traceback (most recent call last):\n  File \"/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage8l5-triage-pack-v1/kit/offline_builder.py\", line 149, in <module>\n    main()\n  File \"/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage8l5-triage-pack-v1/kit/offline_builder.py\", line 143, in main\n    with args.output.open('xb') as output:\n         ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: 'inputs/originals/point-c.pcap'\n",
+    "stderr": "Traceback (most recent call last):\n  File \"offline_builder.py\", line 149, in <module>\n    main()\n  File \"offline_builder.py\", line 143, in main\n    with args.output.open('xb') as output:\n         ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: 'inputs/originals/point-c.pcap'\n",
     "bytesUnchanged": true
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+      "capinfos",
       "-H",
       "inputs/originals/point-c.pcap"
     ],
@@ -631,7 +631,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+      "capinfos",
       "inputs/originals/point-c.pcap"
     ],
     "cwd": "kit root",
@@ -641,7 +641,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+      "capinfos",
       "-H",
       "results/work/point-c.pcap"
     ],
@@ -652,7 +652,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-q",
       "-r",
       "results/work/point-c.pcap",
@@ -666,7 +666,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-q",
       "-r",
       "results/work/point-c.pcap",
@@ -680,7 +680,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-q",
       "-r",
       "results/work/point-c.pcap",
@@ -694,7 +694,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "results/work/point-c.pcap",
       "-Y",
@@ -711,7 +711,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "results/work/point-c.pcap",
       "-Y",
@@ -726,7 +726,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+      "capinfos",
       "results/point-c/filtered.pcapng"
     ],
     "cwd": "kit root",
@@ -736,7 +736,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "results/point-c/filtered.pcapng",
       "-T",
@@ -751,7 +751,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "results/work/point-c.pcap",
       "-Y",
@@ -784,7 +784,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "results/work/point-c.pcap",
       "-o",
@@ -841,7 +841,7 @@
   },
   {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-r",
       "results/work/point-c.pcap",
       "-Y",

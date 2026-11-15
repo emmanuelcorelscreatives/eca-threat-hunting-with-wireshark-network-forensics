@@ -1,5 +1,4 @@
 {
-  "projectId": "cmuxy28r200jpjkfobl20nh1w",
   "nativePlatform": "Ubuntu24.04 Linux isolated Xvfb Wireshark4.4.0",
   "windowsVerified": false,
   "sourcePreserved": true,
@@ -12,7 +11,11 @@
     {
       "name": "native-before-properties.png",
       "action": "before actual Capture File Properties",
-      "sha256": "bc95cc59971b40b7b447e84e527f193f17233150366d57e19d8ccebe9389bc28"
+      "sha256": "78e3fdbe02cd14fdbea828749dd69f327115cdf9f45ce10f0717234c30a7521b",
+      "originalScreenshotHashes": {
+        "sha256": "bc95cc59971b40b7b447e84e527f193f17233150366d57e19d8ccebe9389bc28"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "name": "native-before-filter.png",
@@ -42,7 +45,11 @@
     {
       "name": "native-after-properties.png",
       "action": "after actual Capture File Properties",
-      "sha256": "2290b4b95a849c7ba318f05ed995d2548c1f5f26578ee483ae4c682412c63ac5"
+      "sha256": "e78646c34bac6b7b68d83f061f64cdb0ae15fa6c4ea59f74dd18f0d162f8bf5a",
+      "originalScreenshotHashes": {
+        "sha256": "2290b4b95a849c7ba318f05ed995d2548c1f5f26578ee483ae4c682412c63ac5"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     }
   ]
 }

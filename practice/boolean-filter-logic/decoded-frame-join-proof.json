@@ -1,8 +1,7 @@
 {
   "at": "2026-11-12T01:12:24.149644+00:00",
-  "projectId": "cmuxy26yq0047jkfojipiv5ts",
   "argv": [
-    "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+    "tshark",
     "-n",
     "-r",
     "practice.pcap",
@@ -211,7 +210,7 @@
   "scope": "Exact controlled one-frame-per-event fixture, ordered by its deterministic builder. This new decoded export checks the authored designOrdinal, timestamps, endpoints, ports and TCP flags against actual source frames. The authored Boolean CSV has no observed_frame column. Scenario labels remain authored metadata and this mapping is not a learner GUI observation or a general identity join for arbitrary captures.",
   "fullTcpFlagsVerification": {
     "argv": [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-n",
       "-r",
       "practice.pcap",

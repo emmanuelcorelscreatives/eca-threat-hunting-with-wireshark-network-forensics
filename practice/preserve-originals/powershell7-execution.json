@@ -29,25 +29,25 @@
   "nullHashCaseCreated": false,
   "hashes": [
     {
-      "path": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/AcademyOriginals-afef0bc5345a470ba2cb5d52552867d4/synthetic-handling-only.pcapng",
+      "path": "synthetic-handling-only.pcapng",
       "sha256": "B816670D16AE0FD6E997A15642A7EE3977A73F040186C07E9BE1C177E427CC14"
     },
     {
-      "path": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/AcademyOriginals-afef0bc5345a470ba2cb5d52552867d4/case/original/capture.pcapng",
+      "path": "capture.pcapng",
       "sha256": "B816670D16AE0FD6E997A15642A7EE3977A73F040186C07E9BE1C177E427CC14"
     },
     {
-      "path": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/AcademyOriginals-afef0bc5345a470ba2cb5d52552867d4/case/working/capture.pcapng",
+      "path": "capture.pcapng",
       "sha256": "B816670D16AE0FD6E997A15642A7EE3977A73F040186C07E9BE1C177E427CC14"
     }
   ],
   "stdout": [
-    "Received path: /var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/AcademyOriginals-afef0bc5345a470ba2cb5d52552867d4/synthetic-handling-only.pcapng",
+    "Received path: synthetic-handling-only.pcapng",
     "Received SHA-256: B816670D16AE0FD6E997A15642A7EE3977A73F040186C07E9BE1C177E427CC14",
-    "Original path: /var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/AcademyOriginals-afef0bc5345a470ba2cb5d52552867d4/case/original/capture.pcapng",
+    "Original path: capture.pcapng",
     "Original SHA-256: B816670D16AE0FD6E997A15642A7EE3977A73F040186C07E9BE1C177E427CC14",
     "Original vs received: MATCH",
-    "Working path: /var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/AcademyOriginals-afef0bc5345a470ba2cb5d52552867d4/case/working/capture.pcapng",
+    "Working path: capture.pcapng",
     "Working SHA-256: B816670D16AE0FD6E997A15642A7EE3977A73F040186C07E9BE1C177E427CC14",
     "Working vs original: MATCH"
   ],

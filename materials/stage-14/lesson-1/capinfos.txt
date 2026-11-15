@@ -1,4 +1,4 @@
-File name:           /var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/tls-visible-owned-materials-v1/kit/fixtures/tls13-visible-handshake-supplemental.pcapng
+File name:           tls13-visible-handshake-supplemental.pcapng
 File type:           Wireshark/... - pcapng
 File encapsulation:  Ethernet
 File timestamp precision:  nanoseconds (9)

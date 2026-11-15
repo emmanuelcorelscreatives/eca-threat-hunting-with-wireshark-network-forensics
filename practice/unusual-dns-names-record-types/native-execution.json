@@ -1,7 +1,6 @@
 {
   "at": "2026-11-12T07:05:33.903966+00:00",
-  "projectId": "cmuxy27gb008djkfon11adqvj",
-  "sourceCapturePath": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/unusualdns-materials-worker-v1/kit/practice-v2.pcap",
+  "sourceCapturePath": "practice-v2.pcap",
   "sourceCaptureSha256": "3f25a88f1bea0a66c80ecdb31384ba68e00f46475eb42809cc4a3c5f782877c6",
   "sourcePreserved": true,
   "liveCaptureStarted": false,

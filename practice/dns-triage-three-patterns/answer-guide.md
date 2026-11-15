@@ -1,12 +1,14 @@
-# Checkable answer guide — expected design only
+# Checkable answer guide — scenario reasoning and measured fixture
 
-These are checks against Academy-authored hypothetical cards, **not executed capture findings**. No frame mapping, capture total, decoded result or later connection has been verified.
+The first section reasons about Academy-authored hypothetical cards, not a real incident. Those cards alone do not verify packet events, service ownership or later connections. The separate executed synthetic-fixture results below supply frame mappings and counts for `practice.pcap`, not the unavailable historical case.
 
 - **D:** The modeled PTR answer names a service instance; modeled SRV and TXT questions concern that instance. The invented inventory note suggests a print-discovery role but does not establish approval. Suitable follow-up: confirm the service and asset role with its owner. “Confirmed legitimate” is not supported.
 - **F:** The modeled repeated responses say NXDOMAIN (`rcode 3`), unlike U's modeled `NO_VISIBLE_RESPONSE`. The invented support note suggests a retired name, not a demonstrated process fault. Seek a time-matched application/endpoint record and owner confirmation.
 - **U:** The modeled distinct names warrant explanation. Two modeled A answers give an address; the third row specifies no visible response. No later connection or client process is supplied. Seek bounded resolver mapping and endpoint context; neither exfiltration nor compromise follows from the labels.
 
-**Decision:** If decoded capture evidence and independent context later support D and F while U remains unexplained, U is a reasonable **first follow-up**, not a verdict. With these cards alone—or without the saved case capture—the ranking of the **actual** three candidates is inconclusive. A response, absent response, or answer address must not be promoted into proof of authorization, a software fault, or a subsequent connection. The prior plan's six-packet fixture total is source-stated, not verified here.
+**Decision:** If decoded capture evidence and independent context later support D and F while U remains unexplained, U is a reasonable **first follow-up**, not a verdict. With these cards alone—or without the saved case capture—the ranking of the **actual** three candidates is inconclusive. A response, absent response, or answer address must not be promoted into proof of authorization, a software fault, or a subsequent connection.
+
+**Ethernet model:** each synthetic client has a distinct locally administered MAC: `192.0.2.10` → `02:00:00:00:00:10`, `.20` → `02:00:00:00:00:20`, and `.30` → `02:00:00:00:00:30`; resolver `.53` uses `02:00:00:00:00:53`. Replies reverse the Ethernet endpoints along with the IP/UDP endpoints. This corrects an earlier fixed-direction Ethernet header without changing the 17 DNS events, timestamps or frame references. It remains an authored link model, not evidence of a real capture point.
 
 ## Executed supplemental fixture controls
 

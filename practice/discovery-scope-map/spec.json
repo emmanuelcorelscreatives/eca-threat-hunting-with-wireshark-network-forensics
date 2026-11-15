@@ -5,9 +5,6 @@
   "purpose": "Complete offline synthetic 14-frame discovery scope exercise including gateway ICMP type3/code1 quotation.",
   "scope": "Synthetic supplemental packet design; not production evidence, authorization evidence, device ownership or a measured collection path.",
   "observationPoint": "Hypothetical client-uplink mirror; collection coverage is scenario metadata only.",
-  "sourceLessonProjects": [
-    "cmuxy27qp00avjkfoyaxmew9o"
-  ],
   "events": [
     {
       "timestamp": "2025-04-10T14:00:00.100000Z",

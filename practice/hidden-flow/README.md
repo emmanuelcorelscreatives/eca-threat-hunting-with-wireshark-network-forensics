@@ -2,7 +2,7 @@
 
 This complete Academy supplemental lab accompanies Stage 14 Lesson 6. The lecture remains a method with no supplied case. This is a newly authored synthetic exercise, not that missing case, a production collection, or a learner's completed homework.
 
-Start with [setup.md](setup.md), complete [worksheet.md](worksheet.md), then compare [answer-key.md](answer-key.md). Keep every file in this directory together. The actual PCAPNG is [hidden-flows.pcapng](hidden-flows.pcapng). The planned public course directory, to be verified by the gated publication audit after independent local content approval, is `practice/hidden-flow/` in the Academy repository `emmanuelcorelscreatives/eca-threat-hunting-with-wireshark-network-forensics`.
+Start with [setup.md](setup.md), complete [worksheet.md](worksheet.md), then compare [answer-key.md](answer-key.md). Keep every file in this directory together. The actual PCAPNG is [hidden-flows.pcapng](hidden-flows.pcapng).
 
 The four TLS1.3 exchanges were created by actual Python/OpenSSL MemoryBIO endpoints, without a server hostname, then given synthetic Ethernet/IPv4/TCP headers, addresses and timestamps offline. They are valid encrypted TLS exchanges in an authored packet fixture, not a live network capture. No TLS private keys or decryption secrets are supplied. `packet-records.json` contains the exact packet bytes; `rebuild_capture.py` replays them offline. Its pinned input hash rejects modified records and exclusive output creation refuses overwriting an existing file.
 

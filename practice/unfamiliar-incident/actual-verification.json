@@ -84,7 +84,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/unfamiliar-incident-fullkit-v1/kit/practice.pcap",
+        "practice.pcap",
         "-T",
         "fields",
         "-E",
@@ -119,7 +119,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/unfamiliar-incident-fullkit-v1/kit/practice.pcap",
+        "practice.pcap",
         "-q",
         "-z",
         "io,phs",
@@ -137,7 +137,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/unfamiliar-incident-fullkit-v1/kit/practice.pcap",
+        "practice.pcap",
         "-o",
         "ip.check_checksum:TRUE",
         "-o",

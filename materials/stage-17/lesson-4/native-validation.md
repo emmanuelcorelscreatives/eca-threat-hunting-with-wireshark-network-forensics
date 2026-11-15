@@ -6,7 +6,7 @@ These exact PNGs were captured from actual native Wireshark4.4.0 in isolated Ubu
 
 Both ORIGINAL native-conversations-initial.png and native-conversations-toggle.png show TCP selected, Limit checked and9 filtered packets out of46 total. The attempted outside-checkbox click did not change state. They are checked-state observations only.
 
-The NEW native-tcp-right-columns-off.png visibly shows Limit unchecked,46 packets, directional packet counts24/22, Rel Start0.000000 and Duration0.1429. This exact corrected PNG is bound to the correctedUncheckedTimingSourceReceipt and independently passed review-v3/native_timing.json; it differs from the earlier failed off-named image retained in prior snapshots.
+The NEW native-tcp-right-columns-off.png visibly shows Limit unchecked,46 packets, directional packet counts24/22, Rel Start0.000000 and Duration0.1429.
 
 native-tcp-right-columns-on.png visibly shows Limit checked,46 total packets,19.57% filtered, directional packet counts5/4 and the same Rel Start0.000000/Duration0.1429. Its left-side packet count is clipped. The explicit9 filtered-packet value comes from the original checked-state companion screenshots and CLI, not a hidden cell in this timing image. Display-filter text and capture filename are not visible inside these dialog views; their association with dcerpc and the unchanged source relies on the source ledger.
 

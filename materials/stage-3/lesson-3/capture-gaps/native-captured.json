@@ -1,7 +1,6 @@
 {
   "at": "2026-11-12T06:57:22.345663+00:00",
-  "projectId": "cmuxy26qo002djkfowkiavsu4",
-  "sourceCapturePath": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage3l3-material-completion-v1/kit/practice.pcap",
+  "sourceCapturePath": "practice.pcap",
   "sourceCaptureSha256": "8788a107756ba024709be5b2b4942ca7ed50793f06c3057cccf7782ae00775fd",
   "sourcePreserved": true,
   "liveCaptureStarted": false,
@@ -31,7 +30,7 @@
     },
     {
       "file": "03-properties.png",
-      "sha256": "1eeb001877859c4539ddd49f872015e5eb40e10a3b1cb74c1dc249663f1c6b8a",
+      "sha256": "454bad766f71ce3f0867103d9039358822a36dcc4978f2ff23da99d96fd4ed66",
       "role": "Actual Capture File Properties; absent drop telemetry is not zero",
       "visibleWindows": [
         {
@@ -40,9 +39,13 @@
         },
         {
           "id": "2097182",
-          "name": "Wireshark \u00b7 Capture File Properties \u00b7 practice.pcap"
+          "name": "Wireshark · Capture File Properties · practice.pcap"
         }
-      ]
+      ],
+      "originalScreenshotHashes": {
+        "sha256": "1eeb001877859c4539ddd49f872015e5eb40e10a3b1cb74c1dc249663f1c6b8a"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     }
   ],
   "scope": "Raw evidence only; independent review required."

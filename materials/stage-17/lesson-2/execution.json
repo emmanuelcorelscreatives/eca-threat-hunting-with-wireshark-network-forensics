@@ -3,7 +3,7 @@
     {
       "argv": [
         "capinfos",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage17l2-complete-kit-v1/practice.pcap"
+        "practice.pcap"
       ],
       "returncode": 0
     },
@@ -11,7 +11,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage17l2-complete-kit-v1/practice.pcap",
+        "practice.pcap",
         "-d",
         "tcp.port==17452,nbss",
         "-Y",
@@ -73,7 +73,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage17l2-complete-kit-v1/practice.pcap",
+        "practice.pcap",
         "-d",
         "tcp.port==17452,nbss",
         "-Y",
@@ -85,7 +85,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage17l2-complete-kit-v1/practice.pcap",
+        "practice.pcap",
         "-d",
         "tcp.port==17452,nbss",
         "-Y",

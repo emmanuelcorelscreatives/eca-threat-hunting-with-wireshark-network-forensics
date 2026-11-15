@@ -1,7 +1,6 @@
 {
   "at": "2026-11-12T07:00:55.840490+00:00",
-  "projectId": "cmuxy272y0057jkfo4fpb0qfm",
-  "sourceCapturePath": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-group-1-stage6l2-v1/kit/synthetic-tcp-evidence.pcapng",
+  "sourceCapturePath": "synthetic-tcp-evidence.pcapng",
   "sourceCaptureSha256": "664b7c77056be09ee73cf979fef4287dcc5b4015f0a58d3d81b2bc0a7189a7cb",
   "sourcePreserved": true,
   "liveCaptureStarted": false,
@@ -29,7 +28,7 @@
         },
         {
           "id": "2097176",
-          "name": "Wireshark \u00b7 Capture File Properties \u00b7 synthetic-tcp-evidence.pcapng"
+          "name": "Wireshark · Capture File Properties · synthetic-tcp-evidence.pcapng"
         }
       ]
     },
@@ -110,7 +109,7 @@
         },
         {
           "id": "2097199",
-          "name": "Wireshark \u00b7 Expert Information \u00b7 synthetic-tcp-evidence.pcapng"
+          "name": "Wireshark · Expert Information · synthetic-tcp-evidence.pcapng"
         }
       ]
     },
@@ -125,7 +124,7 @@
         },
         {
           "id": "2097199",
-          "name": "Wireshark \u00b7 Expert Information \u00b7 synthetic-tcp-evidence.pcapng"
+          "name": "Wireshark · Expert Information · synthetic-tcp-evidence.pcapng"
         }
       ]
     }

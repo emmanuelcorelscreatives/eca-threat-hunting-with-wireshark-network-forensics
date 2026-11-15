@@ -1,5 +1,4 @@
 {
-  "projectId": "cmuxy28xt00ldjkforxxkk56f",
   "nativePlatform": "Ubuntu24.04 Linux isolated Xvfb",
   "captureSha256": "0069c93ffd94c4f32b26c54a56bd835ae71635cc3996c3df0ff7753c926489fc",
   "records": [
@@ -16,7 +15,11 @@
     {
       "name": "native-03-export-pcapng-options.png",
       "action": "Actual Export Specified Packets dialog: displayed/all,2 of6,pcapng filename",
-      "sha256": "31b99ccf3b5fa849159946cadb4d530bfd423c70c229cc11df65552608c1efdc"
+      "sha256": "53582836c313efa72bea7d743be21b8d7bc9f2323efc33ee38588085fda65350",
+      "originalScreenshotHashes": {
+        "sha256": "31b99ccf3b5fa849159946cadb4d530bfd423c70c229cc11df65552608c1efdc"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "name": "native-04-utc-filtered.png",

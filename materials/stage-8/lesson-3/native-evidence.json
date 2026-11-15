@@ -1,5 +1,4 @@
 {
-  "projectId": "cmuxy27c1007djkfonbuwm6sd",
   "images": [
     {
       "id": "native4/c-packet-bottom.png",
@@ -7,17 +6,21 @@
       "sha256": "af2e31188c8b945a7faf0b5d314af4b0361f7307be8b6bfd27d17742e7cf02e3",
       "verdict": "pass",
       "issues": [],
-      "evidence": "Selected frame 6 visibly shows 192.0.2.10:54001 \u2192 198.51.100.20:40000, frame length 59 and TCP Len=5, matching source C. Expanded lower TCP details show ACK and PSH set, other displayed flags unset, and TCP payload/segment data of 5 bytes. Packet bytes contain raw sequence 00000bb9 (3001), acknowledgment 00002af9 (11001), and flags 0x18, consistent with the CLI fields. Raw sequence and acknowledgment tree fields are offscreen; no hidden tree fields are inferred. Default profile is visible.",
+      "evidence": "Selected frame 6 visibly shows 192.0.2.10:54001 → 198.51.100.20:40000, frame length 59 and TCP Len=5, matching source C. Expanded lower TCP details show ACK and PSH set, other displayed flags unset, and TCP payload/segment data of 5 bytes. Packet bytes contain raw sequence 00000bb9 (3001), acknowledgment 00002af9 (11001), and flags 0x18, consistent with the CLI fields. Raw sequence and acknowledgment tree fields are offscreen; no hidden tree fields are inferred. Default profile is visible.",
       "deliveredFile": "native-native4-c-packet-bottom.png"
     },
     {
       "id": "native3/00-profile.png",
       "role": "Actual Configuration Profiles selected Default, isolated fresh configuration",
-      "sha256": "51a092897204d6786ce3882413da1062be9c65e252fef2f5a506b866fc2d9cb4",
+      "sha256": "187f918ad704df83d438f62767e59e778ff74cad8644f406897c06cca323e662",
       "verdict": "pass",
       "issues": [],
       "evidence": "Configuration Profiles dialog visibly selects Default; the status bar also reads Profile: Default. This establishes the selected profile, without establishing hidden configuration history.",
-      "deliveredFile": "native-native3-00-profile.png"
+      "deliveredFile": "native-native3-00-profile.png",
+      "originalScreenshotHashes": {
+        "sha256": "51a092897204d6786ce3882413da1062be9c65e252fef2f5a506b866fc2d9cb4"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "id": "native3/a-00-main.png",
@@ -25,7 +28,7 @@
       "sha256": "73dcf6048016ac02c5a7e009f860cdc5f1e601bf3ad22ab64dfc904c3f24ca1c",
       "verdict": "pass",
       "issues": [],
-      "evidence": "Status bar identifies working-a.pcapng, Packets: 15, and Profile: Default. The display filter is empty and all frames 1\u201315 are visible. Addresses, ports, lengths, relative times and TCP flags match source A's supplied fields; selected frame 1 shows the 77-byte DNS query packet tree.",
+      "evidence": "Status bar identifies working-a.pcapng, Packets: 15, and Profile: Default. The display filter is empty and all frames 1–15 are visible. Addresses, ports, lengths, relative times and TCP flags match source A's supplied fields; selected frame 1 shows the 77-byte DNS query packet tree.",
       "deliveredFile": "native-native3-a-00-main.png"
     },
     {
@@ -124,7 +127,7 @@
       "sha256": "e66aae80baecd5265d0840e5918fc89582f28cc60ea7e9b6db0e00cf934d6be1",
       "verdict": "pass",
       "issues": [],
-      "evidence": "UDP tab selected with two rows and Limit to display filter unchecked. DNS pair 192.0.2.10:53200\u2013192.0.2.53:53 shows 2 packets/170 bytes, directional 1/77 and 1/93; other pair 192.0.2.77:55001\u2013198.51.100.77:43000 shows 2/99, directional 1/52 and 1/47. Relative starts 0.000000 and 0.500000 and durations 0.0200 match source A CLI.",
+      "evidence": "UDP tab selected with two rows and Limit to display filter unchecked. DNS pair 192.0.2.10:53200–192.0.2.53:53 shows 2 packets/170 bytes, directional 1/77 and 1/93; other pair 192.0.2.77:55001–198.51.100.77:43000 shows 2/99, directional 1/52 and 1/47. Relative starts 0.000000 and 0.500000 and durations 0.0200 match source A CLI.",
       "deliveredFile": "native-native3-a-03-udp-full.png"
     },
     {
@@ -142,7 +145,7 @@
       "sha256": "d591d63279cbf898263c8a06d16a0764c5c6f3c21218d85f48fdd9be5c423ed6",
       "verdict": "pass",
       "issues": [],
-      "evidence": "UDP tab selected with Limit to display filter checked and exactly one DNS row: 192.0.2.10:53200\u2013192.0.2.53:53. Visible totals are 2 packets/170 bytes, A-to-B 1/77 and B-to-A 1/93, matching source A scoped CLI.",
+      "evidence": "UDP tab selected with Limit to display filter checked and exactly one DNS row: 192.0.2.10:53200–192.0.2.53:53. Visible totals are 2 packets/170 bytes, A-to-B 1/77 and B-to-A 1/93, matching source A scoped CLI.",
       "deliveredFile": "native-native3-a-05-udp-scope.png"
     },
     {
@@ -187,7 +190,7 @@
       "sha256": "d681db093915f9a104487cfa61da1e4304c720b65d62eb444a901fdf43b7d1d8",
       "verdict": "pass",
       "issues": [],
-      "evidence": "UDP tab is selected and Limit to display filter is visibly checked. The single row is 192.0.2.10:53201 \u2194 192.0.2.53:53, with 2 packets and 170 bytes: A\u2192B 1 packet/77 bytes and B\u2192A 1 packet/93 bytes. These visible counters and ports match source C's scoped UDP output.",
+      "evidence": "UDP tab is selected and Limit to display filter is visibly checked. The single row is 192.0.2.10:53201 ↔ 192.0.2.53:53, with 2 packets and 170 bytes: A→B 1 packet/77 bytes and B→A 1 packet/93 bytes. These visible counters and ports match source C's scoped UDP output.",
       "deliveredFile": "native-native3-c-05-udp-scope.png"
     },
     {
@@ -196,7 +199,7 @@
       "sha256": "a8503913c41031888dd539e42003cb2e0ccfa68414f2058738f2d6edc824f2b5",
       "verdict": "pass",
       "issues": [],
-      "evidence": "working-c.pcapng and Profile: Default are visible. The frame.number==6 filter retains selected original frame 6. Its visible tree reports epoch 1737029100.060000000 and 59 captured bytes; the packet row shows 192.0.2.10:54001 \u2192 198.51.100.20:40000, PSH/ACK, relative Seq=1/Ack=1 and Len=5, matching source C. Lower raw TCP tree fields are outside this view and are not inferred.",
+      "evidence": "working-c.pcapng and Profile: Default are visible. The frame.number==6 filter retains selected original frame 6. Its visible tree reports epoch 1737029100.060000000 and 59 captured bytes; the packet row shows 192.0.2.10:54001 → 198.51.100.20:40000, PSH/ACK, relative Seq=1/Ack=1 and Len=5, matching source C. Lower raw TCP tree fields are outside this view and are not inferred.",
       "deliveredFile": "native-native3-c-06-packet.png"
     },
     {
@@ -205,7 +208,7 @@
       "sha256": "6b2c156f28e0e1917a63bec18931c4c95e4dec42fb2c8c7e022dc813e2cfbe8b",
       "verdict": "pass",
       "issues": [],
-      "evidence": "Selected original frame 6 shows 58 bytes, ports 54000\u219240000 and TCP payload length 4. The visible expanded flags show ACK and Push set, with SYN, FIN and Reset unset, matching 0x0018. TCP payload and segment data both show 4 bytes; the byte pane contains sequence 000003e9 (1001), acknowledgment 00002329 (9001), and payload 4c41420a. These match source A's frame 6; labeled raw sequence/acknowledgment tree fields are offscreen.",
+      "evidence": "Selected original frame 6 shows 58 bytes, ports 54000→40000 and TCP payload length 4. The visible expanded flags show ACK and Push set, with SYN, FIN and Reset unset, matching 0x0018. TCP payload and segment data both show 4 bytes; the byte pane contains sequence 000003e9 (1001), acknowledgment 00002329 (9001), and payload 4c41420a. These match source A's frame 6; labeled raw sequence/acknowledgment tree fields are offscreen.",
       "deliveredFile": "native-native4-a-packet-bottom.png"
     },
     {
@@ -214,7 +217,7 @@
       "sha256": "5c9956c223457ea52ec26942adca229b75d2c7b8d2c0d023b04e6107423672e3",
       "verdict": "pass",
       "issues": [],
-      "evidence": "Selected original frame 6 shows 58 bytes, ports 54000\u219240000 and TCP payload length 4. The expanded visible flags show ACK and Push set and SYN, FIN and Reset unset. The tree reports 4-byte TCP payload/segment data; visible bytes encode sequence 1001, acknowledgment 9001 and payload 4c41420a, matching source B's frame 6. The displayed relative time is 0.260000, also consistent with source B; no offscreen absolute timestamp or raw-field label is inferred.",
+      "evidence": "Selected original frame 6 shows 58 bytes, ports 54000→40000 and TCP payload length 4. The expanded visible flags show ACK and Push set and SYN, FIN and Reset unset. The tree reports 4-byte TCP payload/segment data; visible bytes encode sequence 1001, acknowledgment 9001 and payload 4c41420a, matching source B's frame 6. The displayed relative time is 0.260000, also consistent with source B; no offscreen absolute timestamp or raw-field label is inferred.",
       "deliveredFile": "native-native4-b-packet-bottom.png"
     },
     {
@@ -223,7 +226,7 @@
       "sha256": "ce2a2c04be8b3143db0da715b2c79ecc2f5520c8f00c1253e3b85419bc597482",
       "verdict": "pass",
       "issues": [],
-      "evidence": "Visible working-c.pcapng source and Default profile; green display filter is ip.addr==192.0.2.10. Status shows 15 packets and 13 displayed (86.7%). Displayed frames 1\u201313 match source C, including TCP source port 54001 and payload-frame lengths 59 and 58.",
+      "evidence": "Visible working-c.pcapng source and Default profile; green display filter is ip.addr==192.0.2.10. Status shows 15 packets and 13 displayed (86.7%). Displayed frames 1–13 match source C, including TCP source port 54001 and payload-frame lengths 59 and 58.",
       "deliveredFile": "native-native5-c-scoped-main.png"
     },
     {
@@ -232,14 +235,12 @@
       "sha256": "f56ad5c4ee2f62631c1f53f2ad60cbe4a3aa2d72cae92628a01b9dde99108441",
       "verdict": "pass",
       "issues": [],
-      "evidence": "IPv4 \u00b7 3 tab is selected and Limit to display filter is visibly checked, with green ip.addr==192.0.2.10 filter above. The three rows match source C scoped CLI: 192.0.2.10 has 13 packets/773 bytes, Tx 7/406 and Rx 6/367; 192.0.2.53 has 2/170, Tx 1/93 and Rx 1/77; 198.51.100.20 has 11/603, Tx 5/274 and Rx 6/329. working-c.pcapng and Default profile remain visible.",
+      "evidence": "IPv4 · 3 tab is selected and Limit to display filter is visibly checked, with green ip.addr==192.0.2.10 filter above. The three rows match source C scoped CLI: 192.0.2.10 has 13 packets/773 bytes, Tx 7/406 and Rx 6/367; 192.0.2.53 has 2/170, Tx 1/93 and Rx 1/77; 198.51.100.20 has 11/603, Tx 5/274 and Rx 6/329. working-c.pcapng and Default profile remain visible.",
       "deliveredFile": "native-native5-c-scoped-endpoints.png"
     }
   ],
-  "independentModel": "codex/gpt-6.1-sol",
-  "scope": "Exact cached role-limited native evidence only, no main-video approval",
+  "scope": "Exact cached role-limited native evidence only,; not proof of learner completion",
   "history": {
-    "firstReview": "native-review/completed.json",
     "firstHeld": "native3/c-04-endpoints-scope.png required visible filter expression; raw retained outside final kit",
     "correction": "native-review-correction/completed.json",
     "correctionDetails": "Resized native Endpoints dialog exposes actual green filter expression above checked scoped table; same sourceC bytes",

@@ -1,6 +1,6 @@
 # Native inspection evidence and repeatable timing workflow
 
-Use only an offline capture you are authorized to inspect. The approvals here are **exact, role-limited Linux Wireshark 4.4 native views** of synthetic `practice.pcap`, SHA-256 `741a40d9c1d1d3e3361b2bc4a670b9a5cd7d2e3b1e9d60d215d356b6e9417eb4`. Their identities, hashes, independent review receipts, and limits are recorded in `native-independent-approvals.json`. They do not certify an Ubuntu 24.04 installation, a learner's file, full capture coverage, a published download, the lecture's unavailable historical incident, or approval of a main visual. No lecture text has been changed.
+Use only an offline capture you are authorized to inspect. The screenshots here are **exact, role-limited Linux Wireshark 4.4 native views** of synthetic `practice.pcap`, SHA-256 `741a40d9c1d1d3e3361b2bc4a670b9a5cd7d2e3b1e9d60d215d356b6e9417eb4`. No lecture text has been changed.
 
 ## What the actual approved images show
 
@@ -50,10 +50,10 @@ Complete the fields below **separately for synthetic practice and for each of th
 
 ## Additional executed native checks
 
-The twelve `native-final-*` images have independent, exact-byte, role-limited passes in `native-independent-approvals.json`. The original two graph-hint snapshots lagged by one replot; they are retained in maintenance history and are not delivered as bin-8/21 proof. The corrected native graph hints explicitly show **packet 7 (8s = 2)** and **packet 19 (21s = 1)** for the selected unfiltered All Packets row at **1 sec**, with separate original-frame views of **6/7** and **19**. A separate image shows the same graph at **10 sec**. These are GUI observations; the raw bin file remains separate arithmetic. No quiet bin establishes coverage or an application pause.
+The twelve `native-final-*` images have independent, exact-byte, role-limited passes in `native-validation.md`. The original two graph-hint snapshots lagged by one replot; they are retained in maintenance history and are not delivered as bin-8/21 proof. The corrected native graph hints explicitly show **packet 7 (8s = 2)** and **packet 19 (21s = 1)** for the selected unfiltered All Packets row at **1 sec**, with separate original-frame views of **6/7** and **19**. A separate image shows the same graph at **10 sec**. These are GUI observations; the raw bin file remains separate arithmetic. No quiet bin establishes coverage or an application pause.
 
 Three accepted-start views show original frames **6/16/20** with deltas **0/10/10**, **8/14/22** with **0/6/14**, and **10/18/26** with **0/10/30 seconds**. A separate checked-menu image establishes **Seconds Since Previous Displayed Packet**. Retry 19 is excluded from the accepted gap series. These deltas do not establish scheduling intent or purpose.
 
 The persistent-stream view uses `tcp.stream == 0` and shows **15** displayed frames. Its `http.request` subset shows only original frame **4**. One visible application request supplies zero successive request intervals; probe-shaped transport packets are not additional application check-ins. The final cleared-filter view restores **33** frames and retains previous-displayed time; it is not a UTC view.
 
-The original incident, collector-health and host/process records remain unavailable. Each learner must perform three separate assessments on their own authorized file; supplied author views do not complete that assignment. Current-kit content approval, repository publication, main visual approval and rendering remain separate. No Windows workflow is claimed.
+The original incident, collector-health and host/process records remain unavailable. Each learner must perform three separate assessments on their own authorized file; supplied author views do not complete that assignment. No Windows workflow is claimed.

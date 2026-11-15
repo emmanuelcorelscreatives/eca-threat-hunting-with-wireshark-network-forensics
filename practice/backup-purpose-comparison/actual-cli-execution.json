@@ -3,7 +3,7 @@
     [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/backup-purpose-student-kit-v1/practice.pcap",
+      "practice.pcap",
       "-T",
       "fields",
       "-E",
@@ -34,7 +34,7 @@
     [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/backup-purpose-student-kit-v1/practice.pcap",
+      "practice.pcap",
       "-q",
       "-z",
       "follow,tcp,ascii,0"

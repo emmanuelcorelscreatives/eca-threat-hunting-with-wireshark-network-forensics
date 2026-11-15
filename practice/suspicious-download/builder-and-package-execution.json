@@ -1,5 +1,4 @@
 {
-  "projectId": "cmuxy27lt009pjkfot4ok0ivs",
   "actualPlatform": "Ubuntu24.04/Linux",
   "sourcePcapSha256": "0228c66c920f2e95b5d40395a28c18266ef42be21ab6bf970f56bd2824e60d25",
   "pcapngSha256": "50ca8dbf6fed032fe6cbdde995bc54c8a1a65d26323fcfaba941174a8a202b5e",
@@ -50,11 +49,11 @@
       "name": "rebuild",
       "argv": [
         "python3",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/downloadcase-v2/kit/offline-builder.py",
+        "offline-builder.py",
         "--spec",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/downloadcase-v2/kit/fixture-spec.json",
+        "fixture-spec.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/downloadcase-v2/execution/fresh.pcap"
+        "fresh.pcap"
       ],
       "returncode": 0
     },
@@ -66,7 +65,7 @@
     {
       "name": "pcapng-conversion",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/editcap",
+        "editcap",
         "-F",
         "pcapng",
         "practice.pcap",
@@ -77,7 +76,7 @@
     {
       "name": "pcapng-info",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "-c",
         "-a",
         "-e",
@@ -89,7 +88,7 @@
     {
       "name": "http-fields",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "http-case.pcapng",
         "-Y",
@@ -130,7 +129,7 @@
     {
       "name": "http-details",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "http-case.pcapng",
         "-Y",
@@ -142,11 +141,11 @@
     {
       "name": "http-export",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "http-case.pcapng",
         "--export-objects",
-        "http,/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/downloadcase-v2/kit/analyst-exports"
+        "http,analyst-exports"
       ],
       "returncode": 0
     },
@@ -154,12 +153,12 @@
       "name": "workbook-pdf-validation",
       "argv": [
         "libreoffice",
-        "-env:UserInstallation=file:///var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/downloadcase-v2/execution/lo-profile",
+        "-env:UserInstallation=file://lo-profile",
         "--headless",
         "--convert-to",
         "pdf",
         "--outdir",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/downloadcase-v2/execution",
+        "execution",
         "investigation-workbook.ods"
       ],
       "returncode": 0

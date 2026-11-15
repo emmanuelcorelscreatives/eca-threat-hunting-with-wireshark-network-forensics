@@ -28,7 +28,7 @@
     {
       "name": "complete-info",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "captures/session-complete.pcap"
       ],
       "returncode": 0,
@@ -38,7 +38,7 @@
     {
       "name": "complete-fields",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "captures/session-complete.pcap",
         "-T",
@@ -75,7 +75,7 @@
     {
       "name": "complete-clipped",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "captures/session-complete.pcap",
         "-Y",
@@ -96,7 +96,7 @@
     {
       "name": "complete-directions",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "captures/session-complete.pcap",
         "-Y",
@@ -115,7 +115,7 @@
     {
       "name": "complete-malformed",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "captures/session-complete.pcap",
         "-Y",
@@ -132,7 +132,7 @@
     {
       "name": "truncated-info",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "captures/session-truncated.pcap"
       ],
       "returncode": 0,
@@ -142,7 +142,7 @@
     {
       "name": "truncated-fields",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "captures/session-truncated.pcap",
         "-T",
@@ -179,7 +179,7 @@
     {
       "name": "truncated-clipped",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "captures/session-truncated.pcap",
         "-Y",
@@ -200,7 +200,7 @@
     {
       "name": "truncated-directions",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "captures/session-truncated.pcap",
         "-Y",
@@ -219,7 +219,7 @@
     {
       "name": "truncated-malformed",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "captures/session-truncated.pcap",
         "-Y",
@@ -236,7 +236,7 @@
     {
       "name": "one-sided-info",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "captures/session-one-sided.pcap"
       ],
       "returncode": 0,
@@ -246,7 +246,7 @@
     {
       "name": "one-sided-fields",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "captures/session-one-sided.pcap",
         "-T",
@@ -283,7 +283,7 @@
     {
       "name": "one-sided-clipped",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "captures/session-one-sided.pcap",
         "-Y",
@@ -304,7 +304,7 @@
     {
       "name": "one-sided-directions",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "captures/session-one-sided.pcap",
         "-Y",
@@ -323,7 +323,7 @@
     {
       "name": "one-sided-malformed",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "captures/session-one-sided.pcap",
         "-Y",
@@ -340,7 +340,7 @@
     {
       "name": "tshark-version",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "--version"
       ],
       "returncode": 0,
@@ -350,7 +350,7 @@
     {
       "name": "capinfos-version",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "--version"
       ],
       "returncode": 0,
@@ -385,7 +385,7 @@
         "python3",
         "build_fixtures.py",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage3l3-material-completion-v1/scratch-rebuild"
+        "scratch-rebuild"
       ],
       "returncode": 0,
       "stdoutFile": "rebuild-all.stdout.txt",
@@ -409,6 +409,5 @@
   "allThreeDeterministicRebuild": true,
   "existingOutputsPreserved": true,
   "practiceEqualsTruncated": true,
-  "noNetworkPacketsSent": true,
-  "historicalManifest": "assembly-manifest.json describes prior incomplete stage; current inventory supersedes readiness only"
+  "noNetworkPacketsSent": true
 }

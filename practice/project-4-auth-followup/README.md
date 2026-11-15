@@ -10,6 +10,4 @@ The recorded validation platform was Ubuntu 24.04 and native Wireshark/TShark 4.
 
 All addresses are documentation addresses in 192.0.2.0/24. All Windows-shaped identity rows are fictional designed CSV excerpts, not native EVTX, production evidence or proof that Windows authentication occurred. No packet contains svc-lab credentials. Anonymous LDAP success is a directory bind result, not a successful svc-lab account logon.
 
-Public placement: `practice/project-4-auth-followup/` in the Academy course repository after publication. Local review may precede publication; this guide does not assert a publication commit.
-
 The primary capture remains23frames. `protocol-examples.pcap` is a separate14-frame supplement for decoded Kerberos and NTLMSSP tasks; no screenshot of practice.pcap represents it. `worked-timeline.csv` and `worked-asset-shortlist.csv` are synthetic-only completed examples in the template schemas. `discovery-map-template.csv` is the blank saved-case shared prerequisite; keep it empty until evidence exists. `maintenance.md` is a separately authored fictional input with provenance described in provenance.md.

@@ -1,7 +1,5 @@
 # Authorized-Capture Setup
 
-> Draft shared prerequisite; separate review is required.
-
 ## Inputs
 
 - An isolated training host with Wireshark. `tshark` is optional for instructor fixture verification.

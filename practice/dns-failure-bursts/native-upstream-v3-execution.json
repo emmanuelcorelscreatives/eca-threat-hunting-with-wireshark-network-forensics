@@ -1,7 +1,6 @@
 {
   "at": "2026-11-12T07:07:21.342745+00:00",
-  "projectId": "cmuxy27fn0087jkfoy5s6wyyz",
-  "sourceCapturePath": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage9l2-fullkit-v1/kit/fixtures/upstream.pcap",
+  "sourceCapturePath": "upstream.pcap",
   "sourceCaptureSha256": "63cfd87c674a9f25931c19746bd13fa847f233c4d813b9951fabb3a834b65fca",
   "sourcePreserved": true,
   "liveCaptureStarted": false,
@@ -37,7 +36,7 @@
         },
         {
           "id": "2097182",
-          "name": "Wireshark \u00b7 DNS \u00b7 upstream.pcap"
+          "name": "Wireshark · DNS · upstream.pcap"
         }
       ]
     },
@@ -52,11 +51,11 @@
         },
         {
           "id": "2097182",
-          "name": "Wireshark \u00b7 DNS \u00b7 upstream.pcap"
+          "name": "Wireshark · DNS · upstream.pcap"
         },
         {
           "id": "2097197",
-          "name": "Wireshark \u00b7 I/O Graphs \u00b7 upstream.pcap"
+          "name": "Wireshark · I/O Graphs · upstream.pcap"
         }
       ]
     },
@@ -71,11 +70,11 @@
         },
         {
           "id": "2097182",
-          "name": "Wireshark \u00b7 DNS \u00b7 upstream.pcap"
+          "name": "Wireshark · DNS · upstream.pcap"
         },
         {
           "id": "2097197",
-          "name": "Wireshark \u00b7 I/O Graphs \u00b7 upstream.pcap"
+          "name": "Wireshark · I/O Graphs · upstream.pcap"
         },
         {
           "id": "2097218",
@@ -94,11 +93,11 @@
         },
         {
           "id": "2097182",
-          "name": "Wireshark \u00b7 DNS \u00b7 upstream.pcap"
+          "name": "Wireshark · DNS · upstream.pcap"
         },
         {
           "id": "2097197",
-          "name": "Wireshark \u00b7 I/O Graphs \u00b7 upstream.pcap"
+          "name": "Wireshark · I/O Graphs · upstream.pcap"
         }
       ]
     }

@@ -1,4 +1,4 @@
-26bba345bacf2df2245c46032dbb0e020816af8b790e204463ef65d76e323ca4  practice.pcap
+5bcbd7d89e3632263dcdd077ff77b65e5858adb98cfe34c9afb1a112d0281df4  practice.pcap
 File name:           practice.pcap
 File type:           Wireshark/tcpdump/... - pcap
 File encapsulation:  Ethernet
@@ -8,14 +8,14 @@ Number of packets:   17
 File size:           1980 bytes
 Data size:           1684 bytes
 Capture duration:    25.800000 seconds
-Earliest packet time: 2025-11-12 00:00:00.000000
-Latest packet time:   2025-11-12 00:00:25.800000
+First packet time:   2025-11-12 00:00:00.000000
+Last packet time:    2025-11-12 00:00:25.800000
 Data byte rate:      65 bytes/s
 Data bit rate:       522 bits/s
 Average packet size: 99.06 bytes
 Average packet rate: 0 packets/s
-SHA256:              26bba345bacf2df2245c46032dbb0e020816af8b790e204463ef65d76e323ca4
-SHA1:                a2dfe4f84bb7a6c594471857e7d93ba005fa835d
+SHA256:              5bcbd7d89e3632263dcdd077ff77b65e5858adb98cfe34c9afb1a112d0281df4
+SHA1:                ade10ea860c427f8af0717e0b68deda78ec6043f
 Strict time order:   True
 Number of interfaces in file: 1
 Interface #0 info:

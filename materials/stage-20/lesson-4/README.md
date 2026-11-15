@@ -1,6 +1,6 @@
 # Project 7: From Suspicious Download to Outbound Transfer
 
-This complete, separate Academy case is an offline synthetic worked practice. It supplies actual inspectable packet files and numbered context records for the lesson's conditional investigation. It is not the absent historical case described in the saved video. The narration remains unchanged. No network contact, harmful payload, credentials, or production data is needed.
+This complete, separate Academy case is an offline synthetic worked practice. It supplies actual inspectable packet files and numbered context records for the lesson's conditional investigation. It is not the absent historical case described in the saved video. No network contact, harmful payload, credentials, or production data is needed.
 
 Start with [setup.md](setup.md), complete [worksheet.md](worksheet.md), and then compare [answer-guide.md](answer-guide.md). Both packet files use classic `.pcap`, replacing the older proposed `.pcapng` filenames. All names below are included beside this guide.
 
@@ -19,6 +19,6 @@ These small packet files are deliberately readable. The recurring status service
 
 `check_capture.py` reads and verifies exact supplied hashes, classic-PCAP framing, every IPv4/TCP checksum and packet count independently of the builder. Run `python3 check_capture.py supplemental-edge.pcap edge` and `python3 check_capture.py supplemental-internal.pcap internal`. Reports and four corrupt-input rejection receipts are included as `independent-raw-report.json` and `independent-rejection-proof.json`. Exact hashes are checked first, so a hash rejection does not by itself prove the deeper parser ran on the corrupted file.
 
-See `native-validation.md`, `native-host-platform.json`, `native-independent-approvals.json` and six `native-edge-*.png` images for bounded actual Linux GUI observations and their exact independent approvals.
+See `native-validation.md`, `native-host-platform.json`, `native-validation.md` and six `native-edge-*.png` images for bounded actual Linux GUI observations and their exact independent approvals.
 
 `http-framing-raw-verification.json` parses actual packet bytes, separates HTTP headers at CRLFCRLF and checks declared lengths against actual body bytes. Upload frame49 has89 header bytes plus472 body bytes =561 TCP bytes; Content-Length472 is complete.

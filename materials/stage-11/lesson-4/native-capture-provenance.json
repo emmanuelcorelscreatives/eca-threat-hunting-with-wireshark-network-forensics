@@ -1,6 +1,5 @@
 {
-  "projectId": "cmuxy27p800ajjkfocdpozyk7",
-  "sourceCapturePath": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/materials-stage11l4-name-resolution-v1/kit/practice.pcap",
+  "sourceCapturePath": "practice.pcap",
   "sourceCaptureSha256": "5055dd9d6d258d22ae22f30631dce775cfe1c602d2329a94057280ae88e15202",
   "sourcePreserved": true,
   "liveCaptureStarted": false,

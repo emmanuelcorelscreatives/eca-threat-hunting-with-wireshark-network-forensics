@@ -13,7 +13,6 @@
 
 With the data steward's authorization, use a working copy of a relevant capture or existing event record. Record provenance, window, observation point, permissions and collection limitations. Inspect only the approved scope, cite actual observations, and create a separate handoff. If no authorized file is available, record that dependency and keep findings unknown. Supply no sensitive records in a public repository. This assignment has not been performed by the course author on your behalf.
 
-
 ## Required handoff detail
 
 Assess whether the responsible owner can inspect source health, coordinate authorized tests, read alerts and approve changes. Record each capability, access limitation and evidence reference in owners.capability_assessment; unknown access remains open even after a role is accepted. Give the reviewer a brief explaining the matched behavior, similar approved activity, evidence that could change the conclusion and an escalation contact; fill monitoring.reviewer_brief without treating a match as compromise.
@@ -21,4 +20,3 @@ Assess whether the responsible owner can inspect source health, coordinate autho
 Explain reviews.timing_rationale using the actual risk and the team's monitoring capacity. Discuss each gap's coverage gain, retention risk, authorized access and effort with responsible teams; in gap_priority_acceptance record who accepted the ordered priorities, when and the acceptance reference. Numeric ranking alone is insufficient.
 
 reviews.decision and reviews.proposal_owner_decision represent the same final documented owner decision and must agree when either indicates completion. Even a proposed handoff needs a named review owner, proposal owner and route before recording a completed review. A proposal may remain proposed after a completed review because operational gates remain unmet. The validator checks basic routing and decision consistency; humans must assess capability evidence, reviewer content, cadence rationale and priority acceptance truth.
-

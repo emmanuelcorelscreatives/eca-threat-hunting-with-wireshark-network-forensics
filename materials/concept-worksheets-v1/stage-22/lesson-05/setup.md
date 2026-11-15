@@ -1,6 +1,6 @@
 # Setup
 
-**Status:** Draft supporting artifacts for separate review; not visual approval.
+**Exercise type:** Supplemental concept practice.
 
 ## Required downloadable resources
 - `worksheet.md` — blank template and self-contained synthetic exercise.

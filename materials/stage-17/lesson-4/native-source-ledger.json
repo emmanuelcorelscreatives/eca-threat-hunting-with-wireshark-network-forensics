@@ -1,6 +1,5 @@
 {
-  "projectId": "cmuxy28ee00gjjkfoltm554ys",
-  "sourceCapturePath": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage17l4-complete-kit-v1/kit/rpc-service-synthetic.pcapng",
+  "sourceCapturePath": "rpc-service-synthetic.pcapng",
   "sourceCaptureSha256": "7f74d46fba41190698e3f238faeb234fd7f30802440447bbc23dfbba8de0c014",
   "sourcePreserved": true,
   "liveCaptureStarted": false,
@@ -32,7 +31,7 @@
     {
       "file": "packet-28.png",
       "sha256": "f5214b0091bf9c6fcc8ae55238173a9ebd3c0fa38a7e24dbb9c3338bd5dcc1e4",
-      "role": "Actual Packet Details for original frame 28. Approve only fields visible; hidden fields remain CLI evidence. Actual native GUI, inert synthetic responder, not Windows host execution.",
+      "role": "Actual Packet Details for original frame 28. Use only fields visible; hidden fields remain CLI evidence. Actual native GUI, inert synthetic responder, not Windows host execution.",
       "visibleWindows": [
         {
           "id": "2097158",
@@ -40,7 +39,7 @@
         },
         {
           "id": "2097177",
-          "name": "Wireshark \u00b7 Packet 28 \u00b7 rpc-service-synthetic.pcapng"
+          "name": "Wireshark · Packet 28 · rpc-service-synthetic.pcapng"
         }
       ],
       "deliveredFile": "native-packet-28.png"
@@ -48,7 +47,7 @@
     {
       "file": "packet-35.png",
       "sha256": "68242ab9f7c8a81231f7e4bfcc479105502b53dd1f382f2d50600a5e1e746360",
-      "role": "Actual Packet Details for original frame 35. Approve only fields visible; hidden fields remain CLI evidence. Actual native GUI, inert synthetic responder, not Windows host execution.",
+      "role": "Actual Packet Details for original frame 35. Use only fields visible; hidden fields remain CLI evidence. Actual native GUI, inert synthetic responder, not Windows host execution.",
       "visibleWindows": [
         {
           "id": "2097158",
@@ -56,7 +55,7 @@
         },
         {
           "id": "2097185",
-          "name": "Wireshark \u00b7 Packet 35 \u00b7 rpc-service-synthetic.pcapng"
+          "name": "Wireshark · Packet 35 · rpc-service-synthetic.pcapng"
         }
       ],
       "deliveredFile": "native-packet-35.png"
@@ -64,7 +63,7 @@
     {
       "file": "packet-36.png",
       "sha256": "9a9b6a4a6528dd94712802bfb89c38253c9f488fe9c5244b636f04626c402940",
-      "role": "Actual Packet Details for original frame 36. Approve only fields visible; hidden fields remain CLI evidence. Actual native GUI, inert synthetic responder, not Windows host execution.",
+      "role": "Actual Packet Details for original frame 36. Use only fields visible; hidden fields remain CLI evidence. Actual native GUI, inert synthetic responder, not Windows host execution.",
       "visibleWindows": [
         {
           "id": "2097158",
@@ -72,7 +71,7 @@
         },
         {
           "id": "2097192",
-          "name": "Wireshark \u00b7 Packet 36 \u00b7 rpc-service-synthetic.pcapng"
+          "name": "Wireshark · Packet 36 · rpc-service-synthetic.pcapng"
         }
       ],
       "deliveredFile": "native-packet-36.png"
@@ -80,7 +79,7 @@
     {
       "file": "packet-39.png",
       "sha256": "37d1ae2d60a7aeb230fc6097b831015dc25666e6b841456cc70d12a7ca1558e1",
-      "role": "Actual Packet Details for original frame 39. Approve only fields visible; hidden fields remain CLI evidence. Actual native GUI, inert synthetic responder, not Windows host execution.",
+      "role": "Actual Packet Details for original frame 39. Use only fields visible; hidden fields remain CLI evidence. Actual native GUI, inert synthetic responder, not Windows host execution.",
       "visibleWindows": [
         {
           "id": "2097158",
@@ -88,7 +87,7 @@
         },
         {
           "id": "2097201",
-          "name": "Wireshark \u00b7 Packet 39 \u00b7 rpc-service-synthetic.pcapng"
+          "name": "Wireshark · Packet 39 · rpc-service-synthetic.pcapng"
         }
       ],
       "deliveredFile": "native-packet-39.png"
@@ -96,7 +95,7 @@
     {
       "file": "packet-43.png",
       "sha256": "b3cb155db91518900cb41fbefa12a60a31bfbeb4c767ce0df9b93bbd1d397457",
-      "role": "Actual Packet Details for original frame 43. Approve only fields visible; hidden fields remain CLI evidence. Actual native GUI, inert synthetic responder, not Windows host execution.",
+      "role": "Actual Packet Details for original frame 43. Use only fields visible; hidden fields remain CLI evidence. Actual native GUI, inert synthetic responder, not Windows host execution.",
       "visibleWindows": [
         {
           "id": "2097158",
@@ -104,7 +103,7 @@
         },
         {
           "id": "2097208",
-          "name": "Wireshark \u00b7 Packet 43 \u00b7 rpc-service-synthetic.pcapng"
+          "name": "Wireshark · Packet 43 · rpc-service-synthetic.pcapng"
         }
       ],
       "deliveredFile": "native-packet-43.png"
@@ -112,7 +111,7 @@
     {
       "file": "packet-44.png",
       "sha256": "74daafbd9f25413187281fe92fe103d15250f1a8822786670d14e4976006bc5a",
-      "role": "Actual Packet Details for original frame 44. Approve only fields visible; hidden fields remain CLI evidence. Actual native GUI, inert synthetic responder, not Windows host execution.",
+      "role": "Actual Packet Details for original frame 44. Use only fields visible; hidden fields remain CLI evidence. Actual native GUI, inert synthetic responder, not Windows host execution.",
       "visibleWindows": [
         {
           "id": "2097158",
@@ -120,7 +119,7 @@
         },
         {
           "id": "2097217",
-          "name": "Wireshark \u00b7 Packet 44 \u00b7 rpc-service-synthetic.pcapng"
+          "name": "Wireshark · Packet 44 · rpc-service-synthetic.pcapng"
         }
       ],
       "deliveredFile": "native-packet-44.png"
@@ -136,7 +135,7 @@
         },
         {
           "id": "2097229",
-          "name": "Wireshark \u00b7 Conversations \u00b7 rpc-service-synthetic.pcapng"
+          "name": "Wireshark · Conversations · rpc-service-synthetic.pcapng"
         }
       ],
       "deliveredFile": "native-conversations-initial.png",
@@ -153,7 +152,7 @@
         },
         {
           "id": "2097229",
-          "name": "Wireshark \u00b7 Conversations \u00b7 rpc-service-synthetic.pcapng"
+          "name": "Wireshark · Conversations · rpc-service-synthetic.pcapng"
         }
       ],
       "deliveredFile": "native-conversations-toggle.png",
@@ -182,11 +181,11 @@
         },
         {
           "id": "2097182",
-          "name": "Wireshark \u00b7 Conversations \u00b7 rpc-service-synthetic.pcapng"
+          "name": "Wireshark · Conversations · rpc-service-synthetic.pcapng"
         }
       ],
       "deliveredFile": "native-tcp-right-columns-off.png",
-      "observedState": "New corrected PNG: actual Limit unchecked,46packets, Rel Start0.000000 Duration0.1429. Exact independent current-pixel PASS review-v3/native_timing.json."
+      "observedState": "New corrected PNG: actual Limit unchecked,46packets, Rel Start0.000000 Duration0.1429."
     },
     {
       "file": "tcp-right-columns-on.png",
@@ -199,15 +198,11 @@
         },
         {
           "id": "2097182",
-          "name": "Wireshark \u00b7 Conversations \u00b7 rpc-service-synthetic.pcapng"
+          "name": "Wireshark · Conversations · rpc-service-synthetic.pcapng"
         }
       ],
       "deliveredFile": "native-tcp-right-columns-on.png",
       "observedState": "Actual Limit checked; left packet count clipped;46total,19.57%filtered,5/4directionalcounts, Rel Start0.000000 Duration0.1429."
     }
-  ],
-  "additionalTimingSourceReceipt": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage17l4-native-conversation-timing-v1/cmuxy28ee00gjjkfoltm554ys/captured.json",
-  "additionalTimingReceiptSha256": "c6321cf517db62d3d20a1a095503b68bf2e2cdc58a3d5cbd9baa6a388d9e0e13",
-  "correctedUncheckedTimingSourceReceipt": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/stage17l4-native-conversation-timing-v2/cmuxy28ee00gjjkfoltm554ys/captured.json",
-  "correctedUncheckedTimingReceiptSha256": "470657c5f1bc4f6bad87d1a9ec3435230fbeb250b390ae6161c1756a61aafd04"
+  ]
 }

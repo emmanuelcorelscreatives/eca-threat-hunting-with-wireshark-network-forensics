@@ -6,4 +6,4 @@ Start with `setup.md`, complete `worksheet.md`, then compare `answers.md` and `v
 
 There is no earlier lesson prerequisite file. Python 3 and TShark validate the supplied captures without network access. Wireshark supports the interactive exercise. Building a fresh collection is optional and needs Linux, tcpdump capture privilege and OpenSSL. The normal student workflow opens the supplied PCAPs. File-specific answers apply only to these exact bytes. Fresh TLS randomness, ports and timing make rebuilds different: run the checker again for new answers.
 
-This kit does not approve main-video visuals or claim a native GUI walkthrough was executed. GUI tasks are student instructions; actual retained execution evidence is TShark and the collection application receipts. Source, instructor, lesson IDs and schedules remain unchanged.
+GUI tasks are student instructions; actual retained execution evidence is TShark and the collection application receipts. Source, instructor, lesson IDs and schedules remain unchanged.

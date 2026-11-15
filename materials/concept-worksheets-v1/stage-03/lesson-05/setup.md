@@ -6,7 +6,7 @@
 
 This pack supplements the saved no-file demonstration. It is a manually authored **SYNTHETIC EXERCISE**, not a capture, incident record, unchanged evidence, or Wireshark output. No case packets or companion files are supplied. The fictional recipient needs only the relationship between an authorization-bearing request and its response.
 
-These draft materials require separate review and do not constitute visual approval. Approved destination after review—not a publication claim: `materials/stage-3/lesson-5/` in the [verified course repository](https://github.com/emmanuelcorelscreatives/eca-threat-hunting-with-wireshark-network-forensics).
+Keep `setup.md`, `worksheet.md` and `answer-guide.md` together in this directory; complete the worksheet before consulting its key.
 
 ## Requirements and loading
 

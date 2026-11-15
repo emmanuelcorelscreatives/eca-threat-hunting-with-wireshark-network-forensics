@@ -19,7 +19,7 @@
         "-e",
         "-u",
         "-I",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/adminshares-materials-g0-v1/kit/admin-share-training.pcapng"
+        "admin-share-training.pcapng"
       ],
       "returncode": 0
     },
@@ -28,7 +28,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/adminshares-materials-g0-v1/kit/admin-share-training.pcapng",
+        "admin-share-training.pcapng",
         "-Y",
         "smb2",
         "-T",
@@ -81,7 +81,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/adminshares-materials-g0-v1/kit/admin-share-training.pcapng",
+        "admin-share-training.pcapng",
         "-T",
         "fields",
         "-e",
@@ -98,7 +98,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/adminshares-materials-g0-v1/kit/admin-share-training.pcapng",
+        "admin-share-training.pcapng",
         "-Y",
         "smb2",
         "-V"
@@ -110,7 +110,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/adminshares-materials-g0-v1/kit/admin-share-training.pcapng",
+        "admin-share-training.pcapng",
         "-Y",
         "smb2.tree contains \"ADMIN$\"",
         "-T",
@@ -127,7 +127,7 @@
       "argv": [
         "tshark",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/adminshares-materials-g0-v1/kit/admin-share-training.pcapng",
+        "admin-share-training.pcapng",
         "-Y",
         "_ws.malformed || tcp.analysis.lost_segment || tcp.analysis.retransmission || tcp.checksum.status == 0 || ip.checksum.status == 0",
         "-o",
@@ -145,7 +145,7 @@
       "name": "sha256",
       "argv": [
         "sha256sum",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/adminshares-materials-g0-v1/kit/admin-share-training.pcapng"
+        "admin-share-training.pcapng"
       ],
       "returncode": 0
     }

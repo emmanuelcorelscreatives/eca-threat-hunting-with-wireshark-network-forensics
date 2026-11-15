@@ -5,9 +5,6 @@
   "purpose": "Optional practice opening a saved capture in Wireshark without collecting traffic",
   "scope": "Independent six-event synthetic DNS example; not the saved no-file demonstration or an investigation case pack",
   "observationPoint": "Authored synthetic Ethernet frames; no real sensor or measured coverage",
-  "sourceLessonProjects": [
-    "cmuxy26k60011jkfokafo87ll"
-  ],
   "events": [
     {
       "timestamp": "2025-01-16T12:00:00.000000Z",

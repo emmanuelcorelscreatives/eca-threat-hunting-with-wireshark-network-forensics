@@ -10,4 +10,4 @@ If authorized, sanitized course evidence later arrives, preserve the original se
 
 `SYN-NAN-001`: fictional members of `SYNTH-OFFICE-RING-A` may run **Example Update Agent** on weekdays from 01:00 through 03:00 UTC and may create outbound TCP/443 sessions to changing vendor or CDN endpoints. This note does not establish workstation membership, execution, an initiating process, any destination, or a packet finding.
 
-Complete the worksheet, then check the guide. These are draft supporting artifacts requiring separate review; no validation run is claimed.
+Complete the worksheet, then check the guide.

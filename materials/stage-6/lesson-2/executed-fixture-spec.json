@@ -5,9 +5,6 @@
   "purpose": "Supplemental practice comparing repeated TCP ranges, ACKs, an observed-order gap and a reset without assigning a cause.",
   "scope": "Synthetic design only; not the unavailable capture in the saved narration or an observed network incident.",
   "observationPoint": "Authored single-view event order; receiver state, collection health and underlying path behavior are unspecified.",
-  "sourceLessonProjects": [
-    "cmuxy272y0057jkfo4fpb0qfm"
-  ],
   "events": [
     {
       "timestamp": "2025-01-16T12:00:00.000000Z",

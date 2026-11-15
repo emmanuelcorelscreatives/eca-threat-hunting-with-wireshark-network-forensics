@@ -6,7 +6,7 @@ Extract the complete kit into a new folder. Install Wireshark (GUI) and its TSha
 
 ## Known-good reference
 
-Open `lab-reference.pcapng` using File > Open. This is the actual PCAPNG conversion of the unchanged public `practice/dns-baseline/captures/synthetic-dns-baseline.pcap`, supplied here as `shared-dns-baseline.pcap`. The complete unchanged shared directory is in `unchanged-shared-dns-baseline.zip`; `shared-source-provenance.json` records its exact public commit and Git blob identities. Keep that file separate from `practice.pcap`.
+Open `lab-reference.pcapng` using File > Open. This is the actual PCAPNG conversion of the unchanged public `practice/dns-baseline/captures/synthetic-dns-baseline.pcap`, supplied here as `shared-dns-baseline.pcap`. Keep that file separate from `practice.pcap`.
 
 `reference-checks.json` contains measured reference answers: six packets, IPv4 Endpoints `{192.0.2.10,192.0.2.53}`, all packets with display filter clear; UTC window 2026-11-11 00:00:00.000000 through 00:01:00.020000. DNS answer 198.51.100.20 is not an IPv4 packet endpoint. Follow `worksheet.md` before reading the answers.
 
@@ -39,10 +39,8 @@ These commands replace the old draft proposal for a `lessons/06-troubleshoot-lab
 python3 offline-builder.py --spec fixture-spec.json --output my-practice.pcap
 ```
 
-The actual deterministic rebuild matched all 628 delivered bytes. Reusing the same output name was tested and refused without changing the file; see `builder-safety-and-rebuild-execution.json`. `all-frames.stdout.txt` provides the actual decoded fields. `assembly-manifest.json` is a preserved historical assembly receipt, not the current inventory: it describes old pre-repair guides and builder. Use `current-kit-inventory.json` for the current delivery.
+The actual deterministic rebuild matched all 628 delivered bytes. Reusing the same output name was tested and refused without changing the file; see `builder-safety-and-rebuild-execution.json`. `all-frames.stdout.txt` provides the actual decoded fields.
 
 ## Optional live assignment
 
 Use `optional-live.md` only with your approved isolated lab and capture plan. Offline success does not prove live-interface visibility. No live interface or exchange is required to finish the offline reference exercise, and no learner live result is claimed here.
-
-The delivered `current-kit-inventory.json` is an inventory envelope: its `files` array covers every other delivered kit member and excludes the envelope itself to avoid a self-referential hash. The independent review binds the envelope separately by SHA-256, and publication/ZIP audits cover it as a delivered file.

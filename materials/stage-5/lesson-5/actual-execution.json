@@ -4,7 +4,7 @@
     {
       "name": "current-fields",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "lesson5-synthetic-offline.pcapng",
         "-o",
@@ -65,7 +65,7 @@
     {
       "name": "current-filter-all",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "lesson5-synthetic-offline.pcapng",
         "-T",
@@ -80,7 +80,7 @@
     {
       "name": "current-filter-dns",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "lesson5-synthetic-offline.pcapng",
         "-Y",
@@ -97,7 +97,7 @@
     {
       "name": "current-filter-not-dns",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "lesson5-synthetic-offline.pcapng",
         "-Y",
@@ -114,7 +114,7 @@
     {
       "name": "current-filter-udp",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "lesson5-synthetic-offline.pcapng",
         "-Y",
@@ -131,7 +131,7 @@
     {
       "name": "current-filter-tcp",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "lesson5-synthetic-offline.pcapng",
         "-Y",
@@ -148,7 +148,7 @@
     {
       "name": "current-filter-dns-and-udp",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "lesson5-synthetic-offline.pcapng",
         "-Y",
@@ -165,7 +165,7 @@
     {
       "name": "current-filter-malformed",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "lesson5-synthetic-offline.pcapng",
         "-Y",
@@ -182,7 +182,7 @@
     {
       "name": "current-filter-truncated",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "lesson5-synthetic-offline.pcapng",
         "-Y",
@@ -199,7 +199,7 @@
     {
       "name": "current-commented",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "lesson5-commented.pcapng",
         "-T",
@@ -216,7 +216,7 @@
     {
       "name": "current-displayed",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "lesson5-displayed.pcapng",
         "-T",
@@ -233,7 +233,7 @@
     {
       "name": "current-captured",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "lesson5-captured.pcapng",
         "-T",
@@ -250,7 +250,7 @@
     {
       "name": "current-capture-info",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "lesson5-synthetic-offline.pcapng"
       ],
       "returncode": 0,
@@ -260,7 +260,7 @@
     {
       "name": "current-version",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "--version"
       ],
       "returncode": 0,
@@ -285,7 +285,7 @@
         "python3",
         "verify_fixture.py",
         ".",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark"
+        "tshark"
       ],
       "returncode": 0,
       "stdout": "current-verifier.stdout.txt",
@@ -334,10 +334,9 @@
     {
       "target": "expected-capture-sha256.json",
       "returncode": 1,
-      "stderr": "Traceback (most recent call last):\n  File \"/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/lesson5-color-comment-materials-v1/kit/verify_fixture.py\", line 6, in <module>\n    k=Path(sys.argv[1]);t=sys.argv[2];expected=json.loads((k/'expected-capture-sha256.json').read_text())\n                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/json/decoder.py\", line 340, in decode\n    raise JSONDecodeError(\"Extra data\", s, end)\njson.decoder.JSONDecodeError: Extra data: line 8 column 1 (char 489)\n",
+      "stderr": "Traceback (most recent call last):\n  File \"verify_fixture.py\", line 6, in <module>\n    k=Path(sys.argv[1]);t=sys.argv[2];expected=json.loads((k/'expected-capture-sha256.json').read_text())\n                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/json/__init__.py\", line 346, in loads\n    return _default_decoder.decode(s)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/json/decoder.py\", line 340, in decode\n    raise JSONDecodeError(\"Extra data\", s, end)\njson.decoder.JSONDecodeError: Extra data: line 8 column 1 (char 489)\n",
       "stdout": ""
     }
   ],
-  "sourceLectureChanged": false,
   "unannotatedInputPreserved": true
 }

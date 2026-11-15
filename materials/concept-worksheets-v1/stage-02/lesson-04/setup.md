@@ -1,6 +1,6 @@
 # Setup — Understand Where the Capture Comes From
 
-**Status:** Draft supporting artifact for separate review; not visual approval.
+**Exercise type:** Supplemental concept practice.
 
 ## Downloadable resources
 

@@ -5,9 +5,6 @@
   "purpose": "Offline synthetic full LLMNR, NBNS broadcast and configured-server, DNS, and bounded later TCP practice.",
   "scope": "Author-created practice, not historical case evidence or learner-owned collection.",
   "observationPoint": "Constructed Ethernet/IPv4 stream with all listed directions. No claim of real collector coverage.",
-  "sourceLessonProjects": [
-    "cmuxy27p800ajjkfocdpozyk7"
-  ],
   "events": [
     {
       "timestamp": "2025-02-03T12:00:00.000000Z",

@@ -3,7 +3,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/session-reuse-stage13l4-worker-v1/kit/supplemental-session-patterns.pcap",
+      "supplemental-session-patterns.pcap",
       "-Y",
       "tcp.analysis.retransmission",
       "-T",
@@ -31,7 +31,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/session-reuse-stage13l4-worker-v1/kit/supplemental-session-patterns.pcap",
+      "supplemental-session-patterns.pcap",
       "-Y",
       "frame.cap_len < frame.len",
       "-T",
@@ -59,7 +59,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/session-reuse-stage13l4-worker-v1/kit/supplemental-session-patterns.pcap",
+      "supplemental-session-patterns.pcap",
       "-Y",
       "http.request || http.response",
       "-T",
@@ -87,7 +87,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/session-reuse-stage13l4-worker-v1/kit/supplemental-session-patterns.pcap",
+      "supplemental-session-patterns.pcap",
       "-Y",
       "ip.addr == 192.0.2.40 && ip.addr == 198.51.100.25 && tcp",
       "-T",
@@ -115,7 +115,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/session-reuse-stage13l4-worker-v1/kit/supplemental-visibility-limits.pcap",
+      "supplemental-visibility-limits.pcap",
       "-Y",
       "tcp.analysis.retransmission",
       "-T",
@@ -143,7 +143,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/session-reuse-stage13l4-worker-v1/kit/supplemental-visibility-limits.pcap",
+      "supplemental-visibility-limits.pcap",
       "-Y",
       "frame.cap_len < frame.len",
       "-T",
@@ -171,7 +171,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/session-reuse-stage13l4-worker-v1/kit/supplemental-visibility-limits.pcap",
+      "supplemental-visibility-limits.pcap",
       "-Y",
       "http.request || http.response",
       "-T",
@@ -199,7 +199,7 @@
     "argv": [
       "tshark",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/session-reuse-stage13l4-worker-v1/kit/supplemental-visibility-limits.pcap",
+      "supplemental-visibility-limits.pcap",
       "-Y",
       "ip.addr == 192.0.2.40 && ip.addr == 198.51.100.25 && tcp",
       "-T",

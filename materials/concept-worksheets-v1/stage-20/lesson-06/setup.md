@@ -1,6 +1,6 @@
 # Setup
 
-**Status:** Draft supporting artifact; separate review required. This is not visual approval.
+**Exercise type:** Supplemental concept practice.
 
 > Four suspicious stages can tell a convincing story, even when the evidence doesn't prove they belong to one incident.
 

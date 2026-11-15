@@ -1,5 +1,9 @@
 import ssl,struct,socket,hashlib,json,pathlib,subprocess,tempfile
-out=pathlib.Path(__file__).parent/'cmuxy281000ddjkfo8qdyv7fr'
+import argparse
+parser=argparse.ArgumentParser(description='Build a new offline TLS teaching session; sends no network traffic')
+parser.add_argument('--output-dir',required=True,type=pathlib.Path,help='New directory; existing directories are refused')
+out=parser.parse_args().output_dir
+out.mkdir(parents=True,exist_ok=False)
 def ck(b):
  if len(b)%2:b+=b'\0'
  v=sum(struct.unpack('!%dH'%(len(b)//2),b));v=(v>>16)+(v&65535);v+=(v>>16);return (~v)&65535

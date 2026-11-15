@@ -5,9 +5,6 @@
   "purpose": "Independent supplemental offline practice for DNS coloring overlap, filter scope, temporary marks and packet-comment selection; pcapng authoring remains required.",
   "scope": "Not the unavailable case capture, production traffic, collection-coverage evidence, or a finding.",
   "observationPoint": "Constructed synthetic Ethernet link; not a real collector.",
-  "sourceLessonProjects": [
-    "cmuxy270x004pjkfouk11w72l"
-  ],
   "events": [
     {
       "timestamp": "2025-01-16T12:00:00.000000Z",

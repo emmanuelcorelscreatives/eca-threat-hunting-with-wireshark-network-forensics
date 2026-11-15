@@ -1,6 +1,5 @@
 {
   "at": "2026-11-12T00:50:57.935913+00:00",
-  "projectId": "cmuxy26zi004djkfope7aui0r",
   "slug": "fields",
   "captureSha256": "55faee8257fa47860f905c5b5f59d37dd04eb75cbf60f7ce0150dd6162b8db23",
   "currentFilename": "practice.pcap",
@@ -365,37 +364,8 @@
   "warnings": [
     "All packets and roles are clearly labelled invented Academy coursework, not the unavailable narrated incident.",
     "Port443 handshake does not establish TLS or file data; keep every original evidence limit.",
-    "Historical assembly proof retains earlier prose hashes; current-kit-inventory.json must be generated after updating the delivery prose.",
     "TCP conversation completeness SYN:Present is not the per-packet Syn:Set bit. Use the Flags section and measured tcp.flags.syn export.",
     "Native copied detail text includes more expanded rows than fit one screenshot; do not pretend all copied text appears in that viewport."
   ],
-  "newSafeBuilderVerified": true,
-  "wholeKitApproved": false,
-  "windowsGuiExactIndependentReviewReceipts": [
-    {
-      "file": "windows-independent-gui-batch-3.json",
-      "sha256": "f018cee109d4dcc41f4e0070e1e91c0c412693c37b92d349c2a3fbb84aa52251",
-      "views": 4
-    },
-    {
-      "file": "windows-independent-gui-batch-4.json",
-      "sha256": "dbf3d180c02f51f71f89a2db0b9586752c8e90881bd211cb923ba0d2b4cf4bb5",
-      "views": 2
-    },
-    {
-      "file": "windows-independent-gui-batch-1.json",
-      "sha256": "ba2c16c0c3bc5911a6592b528eeb1c2bb5049830eb12a0b16c859f4d5c5b1ebf",
-      "views": 4
-    },
-    {
-      "file": "windows-independent-gui-batch-0.json",
-      "sha256": "8eaa01848b8cf26986dc59666f1dc1b68833fd5b5943714cfcafb99610632e2a",
-      "views": 4
-    },
-    {
-      "file": "windows-independent-gui-batch-2.json",
-      "sha256": "7b166d6ef0a3f64bc7dabc241cf1fc222dc031f4cade7ba2cf383a6dfc9e1f08",
-      "views": 4
-    }
-  ]
+  "newSafeBuilderVerified": true
 }

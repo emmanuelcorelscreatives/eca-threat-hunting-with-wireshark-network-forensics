@@ -1,9 +1,10 @@
 {
-  "nativeBinary": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+  "nativeBinary": "tshark",
   "commands": [
     {
       "command": [
         "tshark",
+        "-n",
         "-r",
         "practice.pcap",
         "-Y",
@@ -60,6 +61,7 @@
     {
       "command": [
         "tshark",
+        "-n",
         "-r",
         "practice.pcap",
         "-Y",
@@ -76,6 +78,7 @@
     {
       "command": [
         "tshark",
+        "-n",
         "-r",
         "practice.pcap",
         "-Y",
@@ -89,6 +92,7 @@
     {
       "command": [
         "tshark",
+        "-n",
         "-r",
         "practice.pcap",
         "-Y",
@@ -102,5 +106,9 @@
       "stdoutFile": "later-address.stdout.txt",
       "stderrFile": "later-address.stderr.txt"
     }
-  ]
+  ],
+  "at": "2026-11-15T04:33:46.399115+00:00",
+  "toolVersion": "TShark (Wireshark) 4.2.2 (Git v4.2.2 packaged as 4.2.2-1.1build3).",
+  "scope": "Fresh offline decoding after Ethernet-model correction; DNS/IP/UDP bytes, packet order and times unchanged; no new GUI or live collection.",
+  "captureSha256": "5bcbd7d89e3632263dcdd077ff77b65e5858adb98cfe34c9afb1a112d0281df4"
 }

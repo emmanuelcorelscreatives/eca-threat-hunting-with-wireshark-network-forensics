@@ -14,4 +14,4 @@ python3 verify_fixture.py --spec spec.json --pcap source-original.pcap --expecte
 capinfos -c -a -e source-original.pcap
 tshark -r source-original.pcap -n -Y 'tcp.flags.syn == 1 && tcp.flags.ack == 0' -T fields -e frame.number -e frame.time_epoch -e ip.src -e ip.dst -e tcp.dstport
 ```
-The builder refuses existing output, preserving originals. Delete only your own disposable rebuilt file before deliberately rerunning. Actual build, repeat/refusal, verification, full decode, checksum and malformed checks are retained in execution-receipt.json and corresponding CLI logs. The local supplemental kit is reviewed before publication to Academy practice/discovery-scope-map; this guide alone does not assert that publication occurred. The original lecture and case limitation remain unchanged.
+The builder refuses existing output, preserving originals. Delete only your own disposable rebuilt file before deliberately rerunning. Actual build, repeat/refusal, verification, full decode, checksum and malformed checks are retained in execution-receipt.json and corresponding CLI logs. The original lecture and case limitation remain unchanged.

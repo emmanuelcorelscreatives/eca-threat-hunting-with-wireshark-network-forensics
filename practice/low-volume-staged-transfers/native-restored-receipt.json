@@ -1,7 +1,6 @@
 {
   "at": "2026-11-12T07:10:42.611959+00:00",
-  "projectId": "cmuxy28lm00idjkfohrcbtirs",
-  "sourceCapturePath": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy28lm00idjkfohrcbtirs/practice.pcap",
+  "sourceCapturePath": "practice.pcap",
   "sourceCaptureSha256": "bf5c781e12dc5fb86b65b724464bb70e944b1eb483910fd00facad9d2004f0bd",
   "sourcePreserved": true,
   "liveCaptureStarted": false,
@@ -18,7 +17,7 @@
         },
         {
           "id": "2097172",
-          "name": "Wireshark \u00b7 Follow TCP Stream (tcp.stream eq 1) \u00b7 practice.pcap"
+          "name": "Wireshark · Follow TCP Stream (tcp.stream eq 1) · practice.pcap"
         }
       ],
       "deliveredFile": "native-restored-follow-both.png"

@@ -1,5 +1,4 @@
 {
-  "projectId": "cmuxy276m0061jkfotb29dzp3",
   "synthetic": true,
   "toolsVersion": "4.4.0",
   "captureUnchanged": true,
@@ -8,7 +7,7 @@
     {
       "name": "convert-pcapng",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/editcap",
+        "editcap",
         "-F",
         "pcapng",
         "practice.pcap",
@@ -21,7 +20,7 @@
     {
       "name": "final-capture-info",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/capinfos",
+        "capinfos",
         "-c",
         "-a",
         "-e",
@@ -34,7 +33,7 @@
     {
       "name": "final-endpoints",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "synthetic-role-baseline.pcapng",
@@ -51,7 +50,7 @@
     {
       "name": "final-fields",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
         "synthetic-role-baseline.pcapng",
@@ -83,7 +82,7 @@
     {
       "name": "final-malformed",
       "argv": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-r",
         "synthetic-role-baseline.pcapng",
         "-Y",
@@ -112,11 +111,11 @@
       "name": "actual-rebuild",
       "argv": [
         "python3",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/lesson-materials-cmuxy276m-v2/kit/offline-builder.py",
+        "offline-builder.py",
         "--spec",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/lesson-materials-cmuxy276m-v2/kit/synthetic-role-events.json",
+        "synthetic-role-events.json",
         "--output",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/lesson-materials-cmuxy276m-v2/rebuild/practice.pcap"
+        "practice.pcap"
       ],
       "returncode": 0,
       "stdout": "actual-rebuild.stdout.txt",
@@ -126,7 +125,7 @@
       "name": "existing-file-refusal",
       "returncode": 1,
       "preserved": true,
-      "stderr": "Traceback (most recent call last):\n  File \"/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/lesson-materials-cmuxy276m-v2/kit/offline-builder.py\", line 149, in <module>\n    main()\n  File \"/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/lesson-materials-cmuxy276m-v2/kit/offline-builder.py\", line 143, in main\n    with args.output.open('xb') as handle:\n         ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: '/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/lesson-materials-cmuxy276m-v2/rebuild/practice.pcap'\n"
+      "stderr": "Traceback (most recent call last):\n  File \"offline-builder.py\", line 149, in <module>\n    main()\n  File \"offline-builder.py\", line 143, in main\n    with args.output.open('xb') as handle:\n         ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/pathlib.py\", line 1015, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileExistsError: [Errno 17] File exists: 'practice.pcap'\n"
     },
     {
       "name": "json-synthetic-capture-context",
@@ -194,6 +193,5 @@
       ]
     }
   ],
-  "actualGUIExecuted": false,
-  "sourceLectureChanged": false
+  "actualGUIExecuted": false
 }

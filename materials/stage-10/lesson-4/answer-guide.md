@@ -12,4 +12,4 @@ A complete register entry includes original capture ID/hash and authored scope/g
 
 A bounded conclusion: the supplied plaintext HTTP packets support reconstruction of this inert response object at the authored link. An ordinary download remains an explanation. The capture contains no endpoint file, process, execution or identity telemetry; whether an observed endpoint saved identical bytes or ran anything remains unresolved. A digest alone establishes neither safety nor execution. If a student's hash differs, check the selected row, saved path, reconstruction and subsequent file changes before forming a conclusion.
 
-The native screenshots and exact independent role-limited review receipts support these observations. They do not approve the main video or establish historical incident findings. `historical-assembly-manifest.json` preserves the earlier pre-completion snapshot; its pending prose labels and old hashes are historical, not current instructions. The current inventory separately binds the finished kit.
+The native screenshots support only their visible controls and values; CLI outputs and exported-byte comparisons document the separate checks.

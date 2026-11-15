@@ -1,8 +1,7 @@
 {
   "at": "2026-11-12T01:11:25.548880+00:00",
-  "projectId": "cmuxy26zi004djkfope7aui0r",
   "argv": [
-    "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+    "tshark",
     "-n",
     "-r",
     "practice.pcap",

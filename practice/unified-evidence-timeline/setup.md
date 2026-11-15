@@ -1,8 +1,8 @@
 # Setup
 
-## Release resources
+## Downloaded resources
 
-The reviewed lesson package must provide `worksheet.md`, `answer-guide.md`, and the course-owned blank workbook `practice/unified-evidence-timeline/unified-evidence-timeline.ods`. The workbook must have three sheets, the exact headers in `worksheet.md`, text-preserving timestamp and identifier cells, and no case rows. Its presence and validation are not claimed in this draft. Do not produce dependent visuals or exports until it is created and checked.
+Keep `worksheet.md`, `answer-guide.md` and `unified-evidence-timeline.ods` together in this directory. The supplied blank workbook has three sheets with the headers in `worksheet.md`, text-preserving timestamp and identifier cells, and no case rows. See [the README verification instructions](README.md#verification) for the existing checker and its actual platform limits. Save your own working copy before filling it.
 
 No case capture or log is required. The verified DNS-baseline fixture is unrelated and is not used.
 

@@ -30,6 +30,5 @@
   "liveCaptureStarted": false,
   "sourcePreserved": true,
   "odsSavedFromActualGui": true,
-  "originalGuiRawHistoryOutsideRelease": true,
-  "sourceLectureChanged": false
+  "originalGuiRawHistoryOutsideRelease": true
 }

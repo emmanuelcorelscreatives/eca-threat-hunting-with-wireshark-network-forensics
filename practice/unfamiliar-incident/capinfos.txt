@@ -1,4 +1,4 @@
-File name:           /var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/unfamiliar-incident-fullkit-v1/kit/practice.pcap
+File name:           practice.pcap
 File type:           pcap
 File encapsulation:  ether
 File timestamp precision:  microseconds (6)

@@ -9,8 +9,12 @@
     },
     {
       "file": "merged-B03-properties.png",
-      "sha256": "7a0387cedf85d2a245eb8f101bc074b5acbddc53150715eff55702a691372c50",
-      "action": "Actual Capture File Properties for executed/working/merged.pcapng"
+      "sha256": "2969734c82ab77a700a18df4c846a0e05aba1015acb0298c035508bb3ec97fe3",
+      "action": "Actual Capture File Properties for executed/working/merged.pcapng",
+      "originalScreenshotHashes": {
+        "sha256": "7a0387cedf85d2a245eb8f101bc074b5acbddc53150715eff55702a691372c50"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     },
     {
       "file": "original-B03-udp.png",
@@ -19,8 +23,12 @@
     },
     {
       "file": "original-B03-properties.png",
-      "sha256": "ddd1bd37f652045336af3c602745a999b01fbde977206c5813af31f21945fb0e",
-      "action": "Actual Capture File Properties for executed/originals/sim-sensor-B.pcap"
+      "sha256": "40bf11c054c23e058e700ae2ce8b0edcbe91e56291b5e4b273a5f224b9cc719a",
+      "action": "Actual Capture File Properties for executed/originals/sim-sensor-B.pcap",
+      "originalScreenshotHashes": {
+        "sha256": "ddd1bd37f652045336af3c602745a999b01fbde977206c5813af31f21945fb0e"
+      },
+      "studentCopyEdit": "Local authoring path display redacted in the student screenshot copy; packet observations and UI controls unchanged. Not a new GUI execution."
     }
   ],
   "sourceInputs": [

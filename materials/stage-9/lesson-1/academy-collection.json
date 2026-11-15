@@ -24,7 +24,7 @@
       "-c",
       "4",
       "-w",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-academy-dns-collection-v1/academy-loopback-dns.pcap",
+      "academy-loopback-dns.pcap",
       "host",
       "127.66.0.53",
       "and",
@@ -33,10 +33,10 @@
       "53"
     ],
     [
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+      "tshark",
       "-n",
       "-r",
-      "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-academy-dns-collection-v1/academy-loopback-dns.pcap",
+      "academy-loopback-dns.pcap",
       "-Y",
       "dns",
       "-V"

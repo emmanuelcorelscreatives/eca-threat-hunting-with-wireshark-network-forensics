@@ -1,6 +1,6 @@
 # Setup — Choose an Entry Point
 
-**Status:** Draft supporting artifact for separate review; not visual approval. This is a synthetic concept exercise, not a captured incident or observed result.
+**Exercise type:** Supplemental concept practice.
 
 > No case capture exists hypothetical contact suggests questions.
 >
@@ -14,7 +14,7 @@ Save all three supplied files at these draft repository-relative paths:
 - `practice/choose-entry-point/worksheet.md`
 - `practice/choose-entry-point/answer-guide.md`
 
-Verified public course repository: <https://github.com/emmanuelcorelscreatives/eca-threat-hunting-with-wireshark-network-forensics>. No publication or commit is claimed.
+Verified public course repository: <https://github.com/emmanuelcorelscreatives/eca-threat-hunting-with-wireshark-network-forensics>.
 
 A text editor or Markdown viewer is the only prerequisite. No capture, dataset, intelligence feed, credentials, network access, or shared setup is required. The existing six-packet synthetic DNS fixture at `practice/dns-baseline/` is not evidence for these situations.
 

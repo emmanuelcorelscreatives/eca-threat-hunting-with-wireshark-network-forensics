@@ -1,6 +1,6 @@
 # Setup — Define What Data Loss Would Mean
 
-**Status:** Draft supporting artifact requiring separate course review. This is not visual approval.
+**Exercise type:** Supplemental concept practice.
 
 ## Downloads and prerequisites
 

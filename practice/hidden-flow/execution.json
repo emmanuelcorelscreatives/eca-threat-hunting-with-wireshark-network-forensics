@@ -9,10 +9,10 @@
     {
       "name": "conversations",
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/hidden-flow-materials-v1/kit-v2/hidden-flows.pcapng",
+        "hidden-flows.pcapng",
         "-q",
         "-z",
         "conv,tcp"
@@ -24,10 +24,10 @@
     {
       "name": "name-visibility",
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/hidden-flow-materials-v1/kit-v2/hidden-flows.pcapng",
+        "hidden-flows.pcapng",
         "-Y",
         "dns || tls.handshake.extensions_server_name || quic",
         "-T",
@@ -46,10 +46,10 @@
     {
       "name": "decoded-fields",
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/hidden-flow-materials-v1/kit-v2/hidden-flows.pcapng",
+        "hidden-flows.pcapng",
         "-o",
         "tcp.check_checksum:TRUE",
         "-o",
@@ -106,10 +106,10 @@
     {
       "name": "malformed",
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/hidden-flow-materials-v1/kit-v2/hidden-flows.pcapng",
+        "hidden-flows.pcapng",
         "-Y",
         "_ws.malformed || tcp.analysis.lost_segment || tcp.analysis.retransmission || ip.checksum.status == 0 || tcp.checksum.status == 0",
         "-T",
@@ -124,10 +124,10 @@
     {
       "name": "tls-handshakes",
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/hidden-flow-materials-v1/kit-v2/hidden-flows.pcapng",
+        "hidden-flows.pcapng",
         "-Y",
         "tls.handshake.type == 1 || tls.handshake.type == 2",
         "-T",
@@ -148,10 +148,10 @@
     {
       "name": "graph-1s",
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/hidden-flow-materials-v1/kit-v2/hidden-flows.pcapng",
+        "hidden-flows.pcapng",
         "-q",
         "-z",
         "io,stat,1,ip.addr==198.51.100.20,ip.addr==203.0.113.40"
@@ -163,10 +163,10 @@
     {
       "name": "graph-180s",
       "command": [
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+        "tshark",
         "-n",
         "-r",
-        "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/hidden-flow-materials-v1/kit-v2/hidden-flows.pcapng",
+        "hidden-flows.pcapng",
         "-q",
         "-z",
         "io,stat,180,ip.addr==198.51.100.20,ip.addr==203.0.113.40"

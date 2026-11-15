@@ -1,7 +1,7 @@
 Traceback (most recent call last):
-  File "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/icmp-materials-worker-v1/kit/offline-builder.py", line 166, in <module>
+  File "offline-builder.py", line 166, in <module>
     main()
-  File "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/icmp-materials-worker-v1/kit/offline-builder.py", line 160, in main
+  File "offline-builder.py", line 160, in main
     with args.output.open('xb') as output:
          ^^^^^^^^^^^^^^^^^^^^^^
   File "/usr/lib/python3.12/pathlib.py", line 1015, in open

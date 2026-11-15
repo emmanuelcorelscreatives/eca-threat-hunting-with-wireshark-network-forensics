@@ -1,10 +1,10 @@
 {
   "at": "2026-11-12T03:21:37.599Z",
-  "binary": "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/native-wireshark-4.4.0-source-v1/build/run/tshark",
+  "binary": "tshark",
   "argv": [
     "-n",
     "-r",
-    "/var/lib/trejj-studio/maintenance/wireshark-pocket-production-20261111/actual-capture-kit-completion-v1/cmuxy290j00m1jkfotoel096o/practice.pcap",
+    "practice.pcap",
     "-o",
     "ip.check_checksum:TRUE",
     "-o",
