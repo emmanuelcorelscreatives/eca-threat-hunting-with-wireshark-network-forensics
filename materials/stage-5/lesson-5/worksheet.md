@@ -1,6 +1,6 @@
 # Worksheet: notice, return, annotate
 
-Use the unannotated `lesson5-synthetic-offline.pcapng` copied as `lesson5-open.pcapng` in your fresh working directory. This is separate Academy synthetic practice, not the unavailable narrated case. The author reference files are examples; create your own separately named outputs without overwriting downloads. Read setup.md first. The actual author screenshots were recorded on Linux; carry out and verify the narrated Windows 11 workflow in your authorized learner environment.
+Use the unannotated `lesson5-synthetic-offline.pcapng` copied as `lesson5-open.pcapng` in your fresh working directory. This is separate Academy synthetic practice, not the unavailable narrated case. The author reference files are examples; create your own separately named outputs without overwriting downloads. Read setup.md first. The actual author screenshots were recorded on Linux; carry out and record the exercise in Wireshark on Ubuntu.
 
 Hypothetical question: does traffic tied to an outbound connection need a closer look? There is no case finding, and the case capture’s coverage is unknown. For this **separate synthetic practice file**, record its visible time window ______ and constructed observation point ______. Neither establishes real collection coverage.
 
