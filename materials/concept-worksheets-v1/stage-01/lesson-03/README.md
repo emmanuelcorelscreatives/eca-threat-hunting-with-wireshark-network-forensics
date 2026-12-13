@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 1, lesson 3.
 
-These supplemental concept exercises support this lesson. They require no case capture or invented packet results. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the triage-and-hunt worksheet on Ubuntu. Use the reported workstation lead to distinguish checking an alert, testing a broader hunt question, and coordinating incident response. The written case supplies a reported lead, not packet-confirmed activity.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

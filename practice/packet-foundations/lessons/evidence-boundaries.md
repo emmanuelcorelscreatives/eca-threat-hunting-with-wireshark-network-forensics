@@ -1,12 +1,12 @@
 # What a Packet Can and Cannot Prove
 
-**Supplemental synthetic practice.** This is not the unavailable case mentioned in the saved lecture. Use only [the supplied tcp-http-download.pcap](../captures/tcp-http-download.pcap) and the declared synthetic specification. No live collection is needed.
+On Ubuntu, open a working copy of [the supplied `tcp-http-download.pcap`](../captures/tcp-http-download.pcap) in Wireshark. Inspect the visible HTTP response and decide which host claim the packets cannot support. The packets are authored for offline practice; no live collection is needed.
 
 ## File and collection context
 
 Filename: `tcp-http-download.pcap`. This is a complete authored offline fixture, generated from the matching JSON specification; it has no physical collection point or real organization. The fictional observation point sees the listed Ethernet/IPv4 exchanges only. It cannot establish what happened outside this file. The first/last packet timestamps are 2025-01-16T12:00:00.000+00:00 and 2025-01-16T12:00:00.300+00:00 (UTC).
 
-Before analysis, calculate SHA-256 of the downloaded file using `Get-FileHash -Algorithm SHA256` in PowerShell or `sha256sum` on Linux, supplying this file's path. SHA-256 is a byte-integrity fingerprint, not proof of provenance or a real incident. Compare it with `509e1644ee06cdecac679a07aa0384041ba0105efb03cd9270ba75682a48824d` and the linked verification receipt; retain the filename and digest in your notes. Record the actual displayed time zone. Compare absolute times only after accounting for that zone; elapsed differences are independent of the displayed zone.
+Before analysis, calculate SHA-256 of the downloaded file using `sha256sum` in the Ubuntu terminal, supplying this file's path. SHA-256 is a byte-integrity fingerprint, not proof of provenance or a real incident. Compare it with `509e1644ee06cdecac679a07aa0384041ba0105efb03cd9270ba75682a48824d` and the linked verification receipt; retain the filename and digest in your notes. Record the actual displayed time zone. Compare absolute times only after accounting for that zone; elapsed differences are independent of the displayed zone.
 
 ## Learner worksheet
 
@@ -38,4 +38,4 @@ No executable content.
 
 Compare the exported file's byte length and SHA-256 with the values above. For a claim that a person opened or executed an object, request authorized time-matched endpoint file-access or process-execution records and process-to-connection attribution, rather than inferring this from the GET. This validates a visible network transfer in the fixture, not a person opening it or host execution. A browser request, automated client or another explanation would need authorized host/context records to distinguish. No real incident, person, legitimate purpose or complete environmental coverage follows from this classroom file.
 
-The checks refer to the exact downloadable fixture, independently decoded with TShark. See [its verification receipt](../verification/tcp-http-download.json). These facts must not be presented as an observed result of the saved lecture's missing case.
+The checks refer to the exact downloadable fixture, independently decoded with TShark. See [its verification receipt](../verification/tcp-http-download.json). Cite this fixture by its own filename and frame numbers; the observations do not describe an actual incident.

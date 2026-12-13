@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 1, lesson introduction.
 
-These supplemental concept exercises support this lesson. They require no case capture or invented packet results. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+On Ubuntu, open the introduction worksheet and separate what the prompt reports from what you can infer. Record a limit and one authorized next check. This orientation activity uses written conditions; later lessons use their own supplied captures.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)
