@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 18, lesson 1.
 
-These supplemental concept exercises support this lesson. Use the source-aligned concept exercises now; retain the supplied conditions for optional capture, live-lab or learner-owned case work. No unavailable packet result is invented. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the nine remote-service comparison cards on Ubuntu. Distinguish a port lead from decoded protocol and recognizable setup evidence for RDP, SSH, and WinRM. The cards do not establish a successful login, user, action, or authorization. Optional packet work requires its own authorized capture and references.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

@@ -1,6 +1,6 @@
 # Project 7: From Suspicious Download to Outbound Transfer
 
-This complete, separate Academy case is an offline synthetic worked practice. It supplies actual inspectable packet files and numbered context records for the lesson's conditional investigation. It is not the absent historical case described in the saved video. No network contact, harmful payload, credentials, or production data is needed.
+On Ubuntu, read `supplemental-manifest.json` and open working copies of the two supplied PCAPs in Wireshark. Build the Project 7 timeline from frame citations, then test links against the numbered identity, host, and business-context rows. These are authored case inputs. No network contact, harmful payload, credentials, or production data is needed.
 
 Start with [setup.md](setup.md), complete [worksheet.md](worksheet.md), and then compare [answer-guide.md](answer-guide.md). Both packet files use classic `.pcap`, replacing the older proposed `.pcapng` filenames. All names below are included beside this guide.
 

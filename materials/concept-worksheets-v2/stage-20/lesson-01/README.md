@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 20, lesson 1.
 
-These supplemental concept exercises support this lesson. They require no case capture or invented packet results. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the worksheet on Ubuntu and organize source coverage, clock uncertainty, and address-to-asset mapping before drawing a case window. No case captures or source records are supplied here. Leave unsupported times, mappings, and frame references blank.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

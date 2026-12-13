@@ -1,6 +1,6 @@
 # Positive and negative display-filter controls
 
-This complete supplemental exercise uses seven deliberately synthetic Ethernet frames. It is authorized offline training material, not the saved lecture's working capture, a real incident, or a learner's capture. No live capture or network access is required. The original lesson's separate authorized-capture notebook task remains in `worksheet.md`.
+Open the supplied seven-frame `practice.pcap` in Wireshark on Ubuntu and use `worksheet.md` as your filter notebook. Write your expected matches before applying an expression. Inspect positive, reverse-direction, and excluded controls, then record the actual source and frame for each check. Use a separate notebook and authorized file for later case work; this offline practice requires no live traffic.
 
 Download every file in this directory together. Requirements: Wireshark or TShark, and Python 3 standard library; no pip packages are needed. From this directory:
 

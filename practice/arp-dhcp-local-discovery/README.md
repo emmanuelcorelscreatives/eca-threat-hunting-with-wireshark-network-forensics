@@ -1,6 +1,6 @@
 # ARP, DHCP and local discovery — supplemental packet lab
 
-This Academy-authored synthetic lab supplements the unchanged lecture's no-case-file interface rehearsal. It is not historical incident evidence. Both independent traces are supplied and decoded: client-facing-synthetic.pcap (17 frames) and relay-server-side-synthetic.pcap (2 frames). There is deliberately no ambiguous practice.pcap alias. No live traffic, production network or credentials are required.
+Open `client-facing-synthetic.pcap` in Wireshark on Ubuntu. Inspect ARP addresses, DHCP transactions, and local discovery separately, then open `relay-server-side-synthetic.pcap` for the relay view. Keep the 17-frame and 2-frame references distinct. The captures model practice scenarios; no live traffic, production network, or credentials are required.
 
 Use this complete directory at `practice/arp-dhcp-local-discovery/` in the Academy course repository. README.md is setup, DATA_DICTIONARY.md is schema, worksheet.md is the exercise and answer-guide.md is the worked solution. No alternate setup/SCHEMA/solutions filename is required.
 

@@ -1,7 +1,7 @@
 # Threat Hunting with Wireshark Course
 ## Stage 21 : Lesson 5 — Verify Containment and Look for Recurrence
 
-This student kit accompanies the exact saved lecture without changing its narration. The lecture's saved case supplies neither a post-action capture nor an action record: no genuine containment result is available for that case. The supplied supplemental files instead provide an explicitly fictional, offline Academy fixture. All packets, addresses, action records, coverage descriptions, owners and other scenario metadata are fictional, not actual incident evidence.
+On Ubuntu, open separate working copies of `pre_action.pcap` and `post_action.pcap` in Wireshark. Compare their traffic with `control_record.csv` and `coverage.csv`, then report whether the packet pattern recurs within the stated scenario coverage. All packets and operational records are authored exercise inputs, not a real containment result.
 
 ### Learning goal
 Test whether comparable communication appears after an approved action on observable paths. Distinguish a request, deployment, rule presence and verified enforcement; distinguish a TCP attempt from an established bidirectional exchange. Report uncertainty to the incident lead rather than declaring eradication.

@@ -8,7 +8,7 @@ Complete the concept comparison below; an optional continuation links the separa
 - `worksheet.md` — blank comparison activity.
 - `answer-guide.md` — fixed reasoning key.
 
-Open the files in that order with a UTF-8 Markdown viewer or editor. No capstone capture or instructor answer pack was supplied. No packet file, private data, credential, or software execution is required. A prior learner response is optional and may be used only if it was written for this same S1–S3 synthetic fixture. If available, preserve it unchanged as the original; otherwise use Candidate A. Candidate B is a practice comparator, not an instructor solution. Do not use `practice/dns-baseline` as capstone evidence.
+Open the files in that order on Ubuntu with a UTF-8 Markdown viewer or editor. This concept fixture does not embed a capture or answer pack; the separate Project 8 comparison route is below. No packet file, private data, credential, or software execution is required. A prior learner response is optional and may be used only if it was written for this same S1–S3 synthetic fixture. If available, preserve it unchanged as the original; otherwise use Candidate A. Candidate B is a practice comparator, not an instructor solution. Do not use `practice/dns-baseline` as capstone evidence.
 
 ## Synthetic exercise fixture
 

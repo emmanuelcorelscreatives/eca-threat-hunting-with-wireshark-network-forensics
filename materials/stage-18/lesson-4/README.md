@@ -1,6 +1,6 @@
 # Supplemental pivoting and multi-hop practice
 
-This complete offline synthetic lab models two observation points. It is separate from the saved lecture’s unavailable incident; it establishes neither a real intrusion nor the identity of a human operator. No network traffic needs to be sent. Use an authorized isolated practice machine. The supplied native execution evidence uses Ubuntu 24.04 and Wireshark 4.4.0; Windows commands below are learner instructions, not a claim of Windows execution.
+On Ubuntu, open `ab.pcap` and `bc.pcap` separately in Wireshark. Verify each connection before proposing a link through B, then compare the supplied address, host, identity, and work-order records. The captures and record context model two observation points for offline practice; they do not establish a real intrusion or a single human operator.
 
 Download and extract the whole kit. Keep its flat directory intact. Read [worksheet.md](worksheet.md) before [answer-guide.md](answer-guide.md). Open [ab.pcap](ab.pcap) and [bc.pcap](bc.pcap) separately in Wireshark. Each has its own frame numbering. Supporting records: [capture_inventory.csv](capture_inventory.csv), [address_assignments.csv](address_assignments.csv), [host_events.csv](host_events.csv), [identity_events.csv](identity_events.csv), [work_orders.csv](work_orders.csv), and their source [identity_and_work_orders.json](identity_and_work_orders.json). [DATA_DICTIONARY.md](DATA_DICTIONARY.md) explains their synthetic fields.
 

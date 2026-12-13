@@ -14,4 +14,4 @@ Learner procedure: record the downloaded capture’s actual path and a locally c
 
 `tshark -r "practice.pcap" -Y "tcp" -T fields -e frame.number`
 
-The second command makes frame-number comparison easier; the first is the lesson’s summary view. `-r` reads the saved file; `-Y` applies its display filter. Do not substitute `-f`, which specifies a capture filter. The narration’s `tshark -r "authorized-working-copy.pcapng" -Y "tcp"` remains an illustrative command, not a provided file or result. For another authorized working copy, use the expression already validated for *that* question, not necessarily `tcp`. Do not collect or combine traffic. Record the installed tool versions and recheck file identity after comparison.
+The second command makes frame-number comparison easier; the first is the lesson’s summary view. `-r` reads the saved file; `-Y` applies its display filter. Do not substitute `-f`, which specifies a capture filter. For another authorized working copy, use the expression already validated for *that* question, not necessarily `tcp`. Do not collect or combine traffic. Record the installed tool versions and recheck file identity after comparison.

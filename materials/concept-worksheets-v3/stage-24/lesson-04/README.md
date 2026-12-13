@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 24, lesson 4.
 
-These supplemental concept exercises support this lesson. Use the source-aligned concept exercises now; retain the supplied conditions for optional capture, live-lab or learner-owned case work. No unavailable packet result is invented. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the defense worksheet on Ubuntu. Bring your completed Project 8 evidence register and hypothesis, or use the written fallback if prior work is unavailable. Defend each claim with its source, strongest alternative, confidence limit, and next evidence request. The worksheet embeds no capture.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

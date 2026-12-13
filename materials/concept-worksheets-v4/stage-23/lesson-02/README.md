@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 23, lesson 2.
 
-These supplemental concept exercises support this lesson. Use the source-aligned concept exercises now; retain the supplied conditions for optional capture, live-lab or learner-owned case work. No unavailable packet result is invented. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the playbook worksheet on Ubuntu. Start with the written decision exercise and test the support, benign-explanation, and unresolved outcomes. Apply the procedure separately to a completed authorized case only with its verified observations and citations.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

@@ -1,6 +1,6 @@
 # Fields, strings and repeated values — Academy practice
 
-Purpose-built, offline synthetic coursework for the unchanged Wireshark Stage 5, Lesson 3. Start with `setup.md`, predict and inspect using `worksheet.md`, and then compare with `answer-guide.md`. `DATA_DICTIONARY.md` explains source fields, authored roles and evidence limits.
+Open `practice.pcap` in Wireshark on Ubuntu and keep `worksheet.md` beside it. Before filtering, find your reference request and control. Predict which packets each expression should keep, inspect their decoded fields, then compare with `answer-guide.md`. Use `DATA_DICTIONARY.md` for the practice field definitions and evidence limits.
 
 The complete local kit includes the PCAP, its consumed JSON spec, an exclusively creating standard-library Python builder, the unchanged authored CSV, a new decoded CSV with checked event/frame mapping, actual Linux and Windows command outputs, native GUI screenshots, and recorded Windows filter observations. Use the supplied files together; recorded execution is not proof of your own run.
 

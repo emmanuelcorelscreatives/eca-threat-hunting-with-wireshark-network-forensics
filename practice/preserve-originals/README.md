@@ -1,6 +1,6 @@
 # Preserve Originals and Work on Copies
 
-Stage 3 Lesson 2 supplemental Academy exercise. The saved lecture, instructor and original no-case-capture limitation remain unchanged. This is an isolated handling exercise, not a narrated incident or network collection.
+Practice preserving received bytes before opening a working copy in Wireshark. Follow the tested PowerShell 7 route on Ubuntu. The supplied zero-packet file is for the copy-and-hash exercise; use your authorized file and handoff for case work.
 
 Start with setup.md, then worksheet.md. Use Preserve-Copies.ps1 with notes-template.md and the supplied synthetic-handling-only.pcapng. synthetic-handoff.json describes its explicit synthetic identity, measured size and digest. synthetic-handling-only.pcapng.hex provides its exact hex representation; the downloadable binary removes any required conversion step. DATA_DICTIONARY.md explains the records. Consult answer-guide.md after completing your own checks.
 

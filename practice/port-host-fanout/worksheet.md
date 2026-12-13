@@ -8,7 +8,7 @@ Source file: ______  Observation point and visible directions: ______  UTC windo
 
 **Port fan-out:** Hold source and target fixed with `ip.src == 192.0.2.10 && ip.dst == 198.51.100.20 && tcp.flags.syn == 1 && tcp.flags.ack == 0`. Record each **distinct destination port**, its first UTC time and frame reference: ______. Record later attempts to the same tuple separately: ______.
 
-**Host fan-out:** Hold source and destination port fixed with `ip.src == 192.0.2.10 && tcp.dstport == 8443 && tcp.flags.syn == 1 && tcp.flags.ack == 0`. Record each **distinct target address**, first UTC time and frame reference: ______. Record repeats: ______. Here 8443 belongs to the supplemental design; the lecture's 443 is only an example.
+**Host fan-out:** Hold source and destination port fixed with `ip.src == 192.0.2.10 && tcp.dstport == 8443 && tcp.flags.syn == 1 && tcp.flags.ack == 0`. Record each **distinct target address**, first UTC time and frame reference: ______. Record repeats: ______. Port 8443 is the value in this fixture; use the recorded port for another capture.
 
 **Replies:** Broaden to `ip.addr == 192.0.2.10 && tcp`. For each attempt, record its source and destination **IP and port**, nearby reply time/frame, and any visible third ACK: ______. Which tuples have no visible reply? ______. Do not turn absence or SYN-ACK alone into a completed-handshake claim.
 

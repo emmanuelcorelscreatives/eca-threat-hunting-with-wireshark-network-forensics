@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 2, lesson 5.
 
-These supplemental concept exercises support this lesson. Use the source-aligned concept exercises now; retain the supplied conditions for optional capture, live-lab or learner-owned case work. No unavailable packet result is invented. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Start with the worksheet: choose an observation point, specify the approved window, and write down what your collection filter would leave out. If your lab explicitly authorizes the optional live route, verify the scope in setup.md before selecting Start.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

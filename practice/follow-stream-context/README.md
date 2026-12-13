@@ -1,6 +1,6 @@
 # Follow Streams Without Losing Context
 
-This complete supplemental lab uses two explicitly synthetic offline captures. They are not the historical capture in the saved lesson. No network packets are transmitted. Keep TCP and UDP files separate; each has its own capture-local stream index. This lab preserves the lesson's full workflow: state a hypothesis, retain the prior filter, inspect combined and directional content and Hex, return to packet times and directions, test Close and Back, inspect adjacent context, and separate observations from assumptions.
+Start with `tcp.pcap` in Wireshark on Ubuntu, then use the separate `udp.pcap` for the UDP comparison. Keep the worksheet open while you inspect combined content, each direction, and Hex. Test Close and Back, check the filter bar, then return to packet timing and surrounding context. Each practice file has its own stream index; no network traffic is sent.
 
 Download and extract the whole ZIP. Keep every file in one directory. Requirements: Python 3.11+, Wireshark desktop with matching TShark and capinfos 4.4 or later. Actual included execution evidence uses Ubuntu native Wireshark/TShark 4.4.0. Other platforms may place controls differently; verify visible states.
 

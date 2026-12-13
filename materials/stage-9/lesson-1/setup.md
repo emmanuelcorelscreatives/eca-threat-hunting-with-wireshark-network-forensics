@@ -1,6 +1,6 @@
 # Setup and resources
 
-**Status:** This assembled kit contains a real, offline-built `practice.pcap`, its packaged `offline-builder.py`, and the builder input `executed-fixture-spec.json`. It has **not** been published at a verified repository path or versioned filename. The capture is labelled synthetic Academy coursework, not the saved lecture’s capture or historical case evidence. Work only with files you have actually received and checked; do not rely on an unverified repository URL.
+Open the bundled `practice.pcap` on Ubuntu and read its collection notes first. The package includes `offline-builder.py` and the exact rebuild input `executed-fixture-spec.json`. The supplied capture models client-facing and upstream exchanges; it does not contain historical incident traffic.
 
 Keep `practice.pcap`, both supplied JSON specifications, `offline-builder.py`, `collection-notes.md`, `dns-transaction-worksheet.csv`, and the Markdown instructions together in a local kit directory. The supplied command-output logs provide a read-only Linux reference. `dns-fixture-spec.json` is the earlier authored alias with the same modeled events but different file bytes; **`executed-fixture-spec.json` is the input to the attested deterministic rebuild**. Do not replace or edit either specification to make the hashes agree.
 

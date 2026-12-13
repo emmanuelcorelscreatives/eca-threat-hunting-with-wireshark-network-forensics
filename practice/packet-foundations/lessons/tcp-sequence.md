@@ -1,6 +1,6 @@
 # Read TCP Setup, Transfer and Teardown
 
-**Supplemental synthetic practice.** This is not the unavailable case mentioned in the saved lecture. Use only [the supplied tcp-http-download.pcap](../captures/tcp-http-download.pcap) and the declared synthetic specification. No live collection is needed.
+Open a working copy of [tcp-http-download.pcap](../captures/tcp-http-download.pcap) in Wireshark on Ubuntu. Use the worksheet below to find setup, data acknowledgments and closure separately. These are practice packets; no live collection is needed and transport completion alone does not establish an application outcome.
 
 ## Learner worksheet
 

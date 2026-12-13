@@ -1,6 +1,6 @@
 # Setup
 
-Use an isolated authorized lab with Python 3, Wireshark 4.4, TShark and capinfos. The delivered PCAP is synthetic and can be inspected offline. Extract the whole kit and open a terminal in its directory; every command below uses that directory. Retain the downloaded files and use copies for answers. Do not capture production traffic for this exercise.
+Use an isolated authorized Ubuntu lab with Python 3, Wireshark 4.4, TShark and capinfos. The delivered PCAP is synthetic and can be inspected offline. Extract the whole kit and open a terminal in its directory; every command below uses that directory. Retain the downloaded files and use copies for answers. Do not capture production traffic for this exercise.
 
 Run:
 

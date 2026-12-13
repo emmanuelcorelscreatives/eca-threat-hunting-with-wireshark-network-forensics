@@ -1,6 +1,6 @@
 # Read HTTP Requests and Responses as a Sequence
 
-**Supplemental synthetic practice.** This is not the unavailable case mentioned in the saved lecture. Use only [the supplied tcp-http-download.pcap](../captures/tcp-http-download.pcap) and the declared synthetic specification. No live collection is needed.
+Open [tcp-http-download.pcap](../captures/tcp-http-download.pcap) in Wireshark on Ubuntu. Pair the request and response, then compare the Host header, packet endpoints and preceding DNS answer. The supplied packets were authored offline for practice; no live collection is needed.
 
 ## File and collection context
 

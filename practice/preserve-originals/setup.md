@@ -2,7 +2,7 @@
 
 The saved lesson supplies no historical case PCAP. For that demonstration select an authorized received file and its handoff; if unavailable, stop at path selection. The separately supplied Academy synthetic fixture is a 48-byte, zero-packet pcapng for practicing file handling only. It supplies no traffic findings. Do not substitute it for an unavailable case.
 
-Extract this entire kit into a local folder. This separate supplemental lab was actually tested with PowerShell 7.6.9 on Linux. The saved lecture demonstrates Windows 11, Windows PowerShell 5.1 and Wireshark 4.4.0 but explicitly does not require those versions. Windows 5.1 execution is not asserted; use the tested PowerShell 7 route for this downloadable lab. Set `$lab` to that folder before choosing either branch. Keep notes-template.md beside Preserve-Copies.ps1.
+Extract the kit into a local folder. In Ubuntu Terminal, open `pwsh` and follow this route, which was tested with PowerShell 7.6.9 on Linux. Set `$lab` to your extracted folder before choosing either branch. Keep notes-template.md beside Preserve-Copies.ps1.
 
 ```powershell
 $ErrorActionPreference = 'Stop'

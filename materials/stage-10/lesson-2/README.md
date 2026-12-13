@@ -1,6 +1,6 @@
 # Investigate redirects and download chains
 
-This Academy-designed synthetic HTTP exercise supplements Stage 10 Lesson 2. The saved lesson deliberately demonstrates an empty view because no case PCAP was supplied. This new `practice.pcap` is independent practice, never evidence from that unavailable incident. All bodies are harmless text. The builder writes bytes offline without sending packets or resolving names.
+Open `practice.pcap` in Wireshark on Ubuntu. Match each redirect to its original request, then check whether the capture contains a later request to the proposed destination. This offline exercise contains harmless text bodies; the builder does not send packets or resolve names.
 
 Start with setup.md, complete worksheet.md and redirect-chain-worksheet.csv, then consult answer-guide.md. DATA_DICTIONARY.md explains the fields. actual-http.csv contains real TShark 4.4.0 decoding of this newly built fixture. fixture-spec.json and build_capture.py reproduce the exact PCAP. execution-proof.json records actual Linux CLI validation. No Windows or native GUI execution is asserted by these logs.
 

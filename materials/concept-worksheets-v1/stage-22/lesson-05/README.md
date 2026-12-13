@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 22, lesson 5.
 
-These supplemental concept exercises support this lesson. They require no case capture or invented packet results. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the executive-summary worksheet on Ubuntu. Fill Part A only from a verified technical record, and keep the independent written exercise in Part B separate. Show supported findings, business impact, confidence, the requested decision, and assigned next actions without inventing case facts.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

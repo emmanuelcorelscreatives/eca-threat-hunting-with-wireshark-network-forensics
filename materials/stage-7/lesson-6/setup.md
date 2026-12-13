@@ -1,6 +1,6 @@
 # Supplemental decision-log practice
 
-This separate Academy synthetic exercise supports the saved lesson. The unavailable lecture case remains unavailable: these files provide no findings, peers, frames or ranking for it. All addresses are documentation-only. Open files offline; do not contact them or start a live capture.
+Open working copies of both supplied files in Wireshark on Ubuntu. Keep the context and decision log beside them. Compare the same clock window on both days, inspect the packets behind each candidate, then record why one lead comes first. The addresses are for offline practice only; do not contact them or start a live capture.
 
 Keep every file in the downloaded kit together. Open normal-day.pcap and practice.pcap in Wireshark. The former spans 2025-02-03 15:00–21:00 UTC; the latter spans 2025-02-04 20:15–20:45 UTC. practice.pcap is the incident slice; the draft name incident.pcap is superseded. Use worksheet.md and a working copy of decision-log-template.csv. context.json contains the inventory, dated jobs, device configuration and missing-telemetry records. DATA_DICTIONARY.md describes their interpretation. These are synthetic context, never packet-derived identity.
 

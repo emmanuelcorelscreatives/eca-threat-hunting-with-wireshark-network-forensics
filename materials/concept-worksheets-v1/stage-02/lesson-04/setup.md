@@ -19,6 +19,4 @@ No other input or shared prerequisite is required. Do not supply a PCAP, private
 3. Treat T0–T1 as a symbolic hypothetical collection window, not actual timestamps.
 4. Complete the blanks before comparing `answer-guide.md`.
 
-> No case PCAP was supplied for this lesson so this screen shows where to check, not an observed result.
-
-Wireshark references are menu guidance only; they provide no file properties, packets, counts, or findings.
+When you later have an authorized case file, open Capture File Properties in Wireshark. Record the time range and interface details the file supplies; ask the collector for the missing details. Keep those observations separate from this topology worksheet.

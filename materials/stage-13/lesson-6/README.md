@@ -1,6 +1,6 @@
 # Supplemental beacon-candidate practice — Stage 13, Lesson 6
 
-This offline Academy kit accompanies **EMMANUEL CORELS’s** lesson, *Document a Beacon Candidate*. It does not change the lecture. The original incident capture is not supplied; `practice.pcap` is **separately labelled synthetic coursework**, not a historical case or a learner’s own collection.
+Open `practice.pcap` in Wireshark on Ubuntu and use the worksheet to identify comparable starts, test ordinary explanations, and write a ranked candidate brief. Separate confidence in the measured traffic pattern from confidence in its purpose. The supplied file is an offline practice fixture, not a historical case or a learner collection.
 
 A beacon is a regular check-in; a **beacon candidate** is recurring contact worth examining, not a finding of malicious purpose. Command-and-control means remote instructions to a compromised device. Timing, a SYN (the packet that starts a TCP connection), and packet counts cannot by themselves establish command-and-control, a responsible process, or authorization. The task is to define comparable events, cite their original frames and times, test ordinary explanations, provisionally rank candidates, and write a bounded brief with separate packet-observation and suspicious-interpretation confidence judgments.
 

@@ -1,6 +1,6 @@
 # Synthetic capstone intake kit — setup
 
-Download all eight files in this kit into one isolated, offline folder: `setup.md`, `case-brief.md`, `asset-inventory.csv`, `capture-register.csv`, `rules-of-engagement.md`, `worksheet.md`, `DATA_DICTIONARY.md`, and `answer-guide.md`. A UTF-8 Markdown and CSV reader is the only prerequisite. No capture, shared dataset, account, or network access is required.
+On Ubuntu, download all eight files in this kit into one isolated, offline folder: `setup.md`, `case-brief.md`, `asset-inventory.csv`, `capture-register.csv`, `rules-of-engagement.md`, `worksheet.md`, `DATA_DICTIONARY.md`, and `answer-guide.md`. A UTF-8 Markdown and CSV reader is the only prerequisite. No capture, shared dataset, account, or network access is required.
 
 Read the brief, inventory, register, rules, and dictionary; then complete `worksheet.md`. Keep `answer-guide.md` closed until the worksheet is complete. Do not open or collect traffic, choose a Wireshark filter, or treat a capture listing as a capture. Wireshark remains the packet-analysis tool for later lessons, not this intake exercise.
 

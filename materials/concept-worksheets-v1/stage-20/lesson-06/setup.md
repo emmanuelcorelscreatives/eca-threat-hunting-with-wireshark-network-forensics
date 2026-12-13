@@ -11,7 +11,7 @@
 - `answer-guide.md`: reasoning key and acceptance checks.
 - Tool: a UTF-8 Markdown editor. No credentials or production data are required.
 
-No Project Seven packets, capture metadata, address assignments, endpoint records, or business records are supplied. The worksheet is intentionally blank; never substitute private or production data. The optional verified `practice/dns-baseline/README.md` synthetic DNS supplement is not required and cannot establish Project Seven compromise or links.
+No Project Seven packets, capture metadata, address assignments, endpoint records, or business records are embedded in this worksheet. The worksheet is intentionally blank. For optional source-based work, use the separate `materials/stage-20/lesson-4/` Project 7 kit and cite its files and authored records independently; never substitute private or production data. The optional verified `practice/dns-baseline/README.md` synthetic DNS supplement is not required and cannot establish Project Seven compromise or links.
 
 ## Use
 

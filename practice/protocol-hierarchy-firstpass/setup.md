@@ -1,6 +1,6 @@
 # Setup — supplemental offline Protocol Hierarchy practice
 
-This is a **separate, labelled synthetic Academy coursework capture**, not the unavailable case pack narrated in the unchanged lesson and not evidence about its historical case. Work only with an authorized offline copy. No live traffic or packets need be sent. If an instructor assigns the narrated case, obtain its authorized capture and inventory separately; do not transfer this fixture's percentages, frame numbers, roles, or findings to it.
+Open a working copy of `practice.pcap` in Wireshark on Ubuntu and keep `capture-context.csv` beside the worksheet. Compare the hierarchy’s decoded protocol mix with the stated practice context, then inspect a supporting packet. Use only this file’s percentages and frame references for this exercise; a separate case needs its own authorized sources.
 
 ## Obtain and identify the assembled kit
 

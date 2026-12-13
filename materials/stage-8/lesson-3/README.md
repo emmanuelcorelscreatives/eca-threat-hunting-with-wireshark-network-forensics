@@ -1,6 +1,6 @@
 # Summarize Endpoints and Conversations in Batches
 
-This separate synthetic Academy lab practices the complete saved lesson workflow: three known offline files, separate intake and working-copy identities, installed versions and Default profile, per-file IPv4 Endpoints/TCP/UDP Conversations, explicit statistics filters, native GUI comparison, representative packets and cautious cross-source interpretation. It is not the unavailable narrated historical case.
+On Ubuntu, follow setup to identify the three supplied offline captures and make working copies. Use the same profile and options for each TShark run, keep IPv4 Endpoints and TCP/UDP Conversations outputs separate by source, then inspect representative frames in Wireshark. The supplied capture points and coverage describe a practice scenario, not a measured historical case.
 
 Start with [setup.md](setup.md), complete [worksheet.md](worksheet.md), and compare with [answer-guide.md](answer-guide.md). The specs and offline builder send no packets. Three verified PCAPNG originals and byte-identical working copies are supplied; no external capture is needed for the worked practice. An authorized-file extension is included in the worksheet.
 

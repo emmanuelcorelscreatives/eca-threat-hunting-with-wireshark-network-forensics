@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 5, lesson 1.
 
-These supplemental concept exercises support this lesson. They require no case capture or invented packet results. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the worksheet on Ubuntu and trace what happens to a UDP packet under each filter. In Wireshark, locate the collection filter in Capture Options and the display-filter toolbar above the packet list. Leave collection stopped. Record what clearing a display filter can reveal and what it cannot recover.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

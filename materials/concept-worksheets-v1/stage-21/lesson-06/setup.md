@@ -1,6 +1,6 @@
 # Setup and use
 
-> **Draft supplemental exercise:** this is not Project 7 evidence, and no capture or response finding is supplied.
+Open the worksheet on Ubuntu. It supplies decision prompts, not Project 7 evidence or measured recovery results.
 
 ## Downloadable resources
 

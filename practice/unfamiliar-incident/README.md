@@ -1,6 +1,6 @@
 # Project 8: Investigate the Unfamiliar Incident
 
-This is an executable isolated synthetic capstone supplement, not historical evidence from the recorded demonstration. No verdict is supplied in the student materials. All addresses and application labels are invented for offline training. Never connect to them. Keep your own findings separate from instructor-verification.md.
+On Ubuntu, read `case-bundle.json` and open a working copy of `practice.pcap` in Wireshark. Record the supplied packet and support-record references in `investigation-workbook.md`, then test competing explanations. Project 8 uses authored offline traffic and scenario records; its assets and dates differ from the earlier intake exercise. Never connect to the fixture addresses. Keep `instructor-verification.md` closed until your provisional answer is complete.
 
 Requires Python 3, Wireshark, TShark and capinfos; no Python packages or network needed. Extract the complete ZIP, retain an untouched original folder and make a separate working copy. Read case-bundle.json and corroborating-records.jsonl before opening practice.pcap. Record SHA-256 with `sha256sum practice.pcap corroborating-records.jsonl`; compare case-bundle.json. The actual-verification.json and CLI logs record author execution, not learner completion.
 

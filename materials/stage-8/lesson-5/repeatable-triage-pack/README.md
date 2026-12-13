@@ -1,6 +1,6 @@
 # Build a repeatable three-source triage pack
 
-This complete Academy-authored offline synthetic exercise supports Stage 8 Lesson 5. It is a new practice case, separate from the unavailable narrated incident. It sends no packets. The package contains three immutable PCAP originals, their JSON specifications, the offline builder, source manifest, executed CLI outputs, source-labeled CSV timeline, native Linux Wireshark screenshots, worksheets and a checked answer guide.
+On Ubuntu, use the three supplied originals and paths-manifest.csv to build a repeatable triage pack. Keep per-source summaries, filtered derivatives, and CSV rows linked to their original files, then return to Wireshark to check representative frames. This offline practice case includes the specifications, builder, worked outputs, worksheets, and answer guide; its traffic is not evidence of a historical incident.
 
 Start with setup.md, complete worksheet.md, then compare answer-guide.md. Keep source originals unchanged and outside results/. Worked outputs are in worked-results/; use a new results/ for your own work. All shipped results were executed on Ubuntu 24.04 with native Wireshark/TShark 4.4.0. There is no Windows execution claim. GUI screenshots record actual native views, not a drawing or a learner run. The screenshots require independent approval before release.
 

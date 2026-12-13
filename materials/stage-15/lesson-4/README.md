@@ -1,6 +1,6 @@
 # Decode a documented DNS TXT value
 
-This complete offline supplemental lab teaches field-specific decoding and evidence limits alongside the saved encoding-versus-encryption lesson. The classroom `TEFC` → `LAB` illustration remains a reference example. This separate author-built synthetic capture uses `T0s=` → `OK`; it does not supply the unavailable proposed lesson capture or claim a learner collected traffic.
+On Ubuntu, open a working copy of `practice.pcap` and identify the exact DNS TXT response field. Use the documented Base64 format to compare `T0s=` with the harmless reference `OK`. Keep the separate `TEFC`/`LAB` explanation distinct from the supplied packet value. The fixture was built offline; a successful representation check does not establish encryption, tunneling, or exposure.
 
 Start with [setup.md](setup.md), read [case-brief.md](case-brief.md), complete [worksheet.md](worksheet.md), then compare [answer-guide.md](answer-guide.md). The tiny downloadable `practice.pcap`, reference `marker.json`, safe offline builder, independent raw checker, actual command outputs and native GUI evidence are included. Use only an unchanged copy of this author fixture or another explicitly authorized file. No network access, credentials, or packet transmission is needed.
 

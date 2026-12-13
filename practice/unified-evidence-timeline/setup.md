@@ -8,6 +8,6 @@ No case capture or log is required. The verified DNS-baseline fixture is unrelat
 
 ## Environment and handling
 
-Use Windows 11, Wireshark 4.4.0, English menus, light theme, and LibreOffice Calc 24.2. Keep the blank template unchanged; save filled work separately. Preserve authorized originals and identify working or adjusted copies.
+Use LibreOffice Calc on Ubuntu. Use Wireshark on the same desktop for the optional packet check. Keep the blank template unchanged; save filled work separately. Preserve authorized originals and identify working or adjusted copies.
 
 With an authorized capture, first document its collection point and window. Open an appropriate working copy. Check `Statistics > Capture File Properties`; then use `View > Time Display Format` and absolute date and time. In an empty workspace, Capture File Properties is unavailable. Display format does not validate capture-clock accuracy.

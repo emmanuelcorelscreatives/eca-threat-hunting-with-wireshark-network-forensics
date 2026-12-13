@@ -1,6 +1,6 @@
 # Administrative shares and file transfers — worked Academy lab
 
-This supplemental exercise implements the saved lesson topic with a new, explicitly synthetic SMB2 packet model. It is not the unavailable historical case. No packets were transmitted. Standard-library Python authored deterministic Ethernet/IP/TCP/SMB2 bytes in a genuine PCAPNG; TShark actually decoded them. Empty security blobs deliberately model accepted sessions and are not a realistic authentication exchange. No real credentials, actor identity or Windows host activity are supplied.
+On Ubuntu, open `admin-share-training.pcapng` in Wireshark. Link share access and file opens to matching WRITE requests and responses before reporting bytes accepted. These deterministic offline SMB2 packets use empty security blobs to model accepted sessions; they are not evidence of a real authentication exchange, Windows host activity, or execution.
 
 Download the complete kit into one directory. Start with setup.md, complete worksheet.md, then compare answer-guide.md. Preserve admin-share-training.pcapng and its SHA256 in capture-manifest.json. The design ledger is historical scenario planning; decoded-fields.stdout.txt and smb2-detailed.stdout.txt contain actual decoding of the implemented fixture. The manifest gives current original frame pairs. case-context.csv is limited synthetic inventory/change context; blank approval coverage does not establish unauthorized activity.
 

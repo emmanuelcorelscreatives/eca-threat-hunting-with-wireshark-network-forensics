@@ -3,7 +3,7 @@
 > Every packet can be documented, yet the decision-maker still asks, “What do I decide?”
 
 ## Boundary
-No Project 7 traffic or findings are supplied. Keep Part A bracketed until a course-supplied technical record supports each entry. Do not manufacture compromise, theft, control, attribution, packet detail, or loss. Part B is separate.
+This template embeds no Project 7 traffic or findings. Keep Part A bracketed until a course-supplied technical record supports each entry. Do not manufacture compromise, theft, control, attribution, packet detail, or loss. Part B is separate.
 
 ## Part A — Project 7 Blank Evidence Template
 

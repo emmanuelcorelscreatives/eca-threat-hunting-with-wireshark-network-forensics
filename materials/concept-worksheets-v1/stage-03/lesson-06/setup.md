@@ -1,3 +1,3 @@
 # Setup and resources
 
-Download `worksheet.md` and `answer-guide.md` with this file. The synthetic practice input and field schema are embedded in the worksheet; no other input or shared prerequisite is required. Use a Markdown editor to save a separate completed copy, then consult the guide. No case capture or Wireshark inspection is supplied. Do not substitute the existing DNS supplement for this request’s capture.
+Open a copy of `worksheet.md` in your Ubuntu text editor. Use the embedded practice handoff to record the source, collection scope, custody, and gaps. Keep collector statements separate from details you verified. Leave fields that need packet inspection pending; the unrelated DNS supplement does not answer this case question. Compare your note with `answer-guide.md` after completing it.

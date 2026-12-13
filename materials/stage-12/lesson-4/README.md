@@ -1,6 +1,6 @@
 # Ticket and relay investigation limits
 
-Complete supplemental offline record-analysis lab for Stage 12 Lesson 4. Start with setup.md, complete worksheet.md, and compare answer-guide.md. The three CSVs are actual supplied sample data, entirely synthetic authored records. This exercise preserves the lecture's empty-screen demonstration: no original case capture or case finding is supplied. No PCAP, protocol generator, or packet answer is claimed. The separate optional packet assignment uses an independently obtained, authorized file and is not required to complete this lab.
+On Ubuntu, open the identity, destination, and host CSVs in Calc or a text editor. Use the worksheet to compare ticket-related and possible intermediary evidence, then identify the record needed to test each unresolved link. These authored scenario rows are not packet observations or native event exports. The optional authorized-capture assignment remains separate; no PCAP is required for the record exercise.
 
 The inventory binds every other member; it does not recursively hash itself.
 

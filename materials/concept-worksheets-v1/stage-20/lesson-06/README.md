@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 20, lesson 6.
 
-These supplemental concept exercises support this lesson. They require no case capture or invented packet results. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the worksheet on Ubuntu and write a source-traceable account of observations, possible links, alternatives, and gaps. The worksheet has no embedded packet evidence. You may cite the separately supplied Project 7 kit if you have completed that practice; otherwise, keep unsupported evidence fields blank.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

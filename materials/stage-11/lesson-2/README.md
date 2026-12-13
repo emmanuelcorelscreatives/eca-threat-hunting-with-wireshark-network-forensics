@@ -1,6 +1,6 @@
 # Analyze Failed and Partial Connections — complete supplemental lab
 
-This separate, explicitly synthetic Academy exercise supplies six worked cases A–F. The saved lecture supplied no PCAP and no historical finding; its method remains unchanged. This generated sample is not a recording of real hosts or a learner's own traffic. Authorization and intent cannot be established from these bytes.
+Open `failed_partial_synthetic.pcap` in Wireshark on Ubuntu. For cases A–F, compare opening attempts, visible returns, and quoted ICMP packet details before explaining the pattern. The 14 authored practice frames do not establish authorization or intent.
 
 Start with [setup.md](setup.md), complete [worksheet.md](worksheet.md), then compare [answer-guide.md](answer-guide.md). [DATA_DICTIONARY.md](DATA_DICTIONARY.md) describes the CSV plan and synthetic identities. `failed_partial_synthetic.pcap` is the complete 14-frame Ethernet/IPv4/TCP/ICMP practice. The original historical TCP-only subset is not included and must not be confused with this file.
 

@@ -2,7 +2,7 @@
 
 Download `setup.md`, `worksheet.md`, and `answer-guide.md`; together they are the complete source-limited exercise. Open them in a Markdown viewer or text editor; no execution is required.
 
-No Project 1 PCAP, case file/manifest, authorization record, packet metadata, process records, credentials, or verified verdict is supplied. Do not invent or replace these with private production data. The verified repository's `practice/dns-baseline/README.md` and six-packet synthetic DNS fixture are not Project 1 evidence.
+Bring your worksheet from the [Project 1 practice kit](../../../stage-4/lesson-5/project-1-supplemental/README.md) and cite only the observations you recorded there. Keep its practice findings separate from any case assessment. This debrief worksheet still works without a capture: leave unsupported evidence fields pending and name the request that would resolve the gap.
 
 If authorized, sanitized course evidence later arrives, preserve the original separately from working copies. Record authorization, observation point, window, visible directions, clock basis, and gaps. Frame numbers are capture-local. A display filter hides packets without deleting or renumbering them; restore the broader view before ruling out nearby activity.
 

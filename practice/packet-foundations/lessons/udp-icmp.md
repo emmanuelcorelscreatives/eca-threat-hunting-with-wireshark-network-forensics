@@ -1,6 +1,6 @@
 # Investigate UDP and ICMP Conversations
 
-**Supplemental synthetic practice.** This is not the unavailable case mentioned in the saved lecture. Use only [the supplied udp-icmp.pcap](../captures/udp-icmp.pcap) and the declared synthetic specification. No live collection is needed.
+Open a working copy of [udp-icmp.pcap](../captures/udp-icmp.pcap) in Wireshark on Ubuntu. Keep the worksheet beside it while you check both directions, then clear the UDP-only view before looking for ICMP. These practice packets require no live collection.
 
 ## File and collection context
 

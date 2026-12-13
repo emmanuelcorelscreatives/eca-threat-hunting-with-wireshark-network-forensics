@@ -1,6 +1,6 @@
 # Setup
 
-This blank capstone aid contains no case findings. Work only from an authorized prior case, its revised conclusion and scope, and approved handling, redaction, recipient, and mapping-protection rules. Keep originals in approved secure storage; include only inspected derivatives. Assign separate stable IDs to originals and derivatives, and protect any identity mapping separately. Replace unnecessary names, addresses, and personal details consistently in derivatives; protect the mapping for authorized tracing.
+Open the portfolio worksheet on Ubuntu. The blank template contains no case findings. Work only from an authorized prior case, its revised conclusion and scope, and approved handling, redaction, recipient, and mapping-protection rules. Keep originals in approved secure storage; include only inspected derivatives. Assign separate stable IDs to originals and derivatives, and protect any identity mapping separately. Replace unnecessary names, addresses, and personal details consistently in derivatives; protect the mapping for authorized tracing.
 
 Inspect retained packets, metadata, screenshots, attachments, and embedded decryption secrets. Record removals and permitted recipients; selecting fewer packets is not sanitization.
 

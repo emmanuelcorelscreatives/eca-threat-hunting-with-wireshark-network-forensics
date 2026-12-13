@@ -1,6 +1,6 @@
 # Plan ownership, monitoring and review
 
-This complete offline practice kit supports Stage 23 Lesson 6. Start with setup.md, complete worksheet.md and compare answer-guide.md. The saved lecture supplies no original case file or packet results. This separate Academy synthetic DNS exercise supplies real packet bytes for optional observation practice, not historical incident evidence or a deployed detection rule.
+On Ubuntu, use `plan-handoff-template.json` and the worksheet to prepare responsibilities, source-health checks, reviewer delivery, and review triggers. Follow setup.md and compare answer-guide.md after completing the work. The optional six-frame DNS capture supports packet-observation practice only; it does not establish a deployed detection or healthy production source.
 
 The lesson's main work is a maintainable handoff: accepted responsibilities, source verification, controlled positive and delivery checks, review routing back to the proposal owner, documented decisions, and separate acceptance evidence for visibility gaps. Never infer a compromise or a healthy production feed from DNS lookups.
 

@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 1, lesson 7.
 
-These supplemental concept exercises support this lesson. Use the source-aligned concept exercises now; retain the supplied conditions for optional capture, live-lab or learner-owned case work. No unavailable packet result is invented. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Start with the skills worksheet. Work through the TCP/IP, DNS, HTTP, TLS, and Wireshark questions, then note what you need to refresh. If your instructor supplies an authorized diagnostic capture, use the capture route below and record the frames you actually inspect. Keep capture-specific fields pending until you have that file.
 
 - [worksheet.md](worksheet.md)
 - [answer-guide.md](answer-guide.md)

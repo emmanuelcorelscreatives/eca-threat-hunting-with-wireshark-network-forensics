@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Threat Hunting with Wireshark: Network Forensics · Stage 18, Lesson 3.
 
-This is new, controlled Academy practice for the lecture's **SSH authentication** branch. It is not the unavailable original case, a Windows event 4624 dataset, a production incident, or evidence of a real organization's assets. The authored lecture remains unchanged.
+On Ubuntu, open `ssh-auth-practice.pcap` in Wireshark and compare its session with `sanitized-auth-records.csv`. Preserve source references, time bases, and the documented classroom aliases before proposing a match. This controlled SSH lab supports the authentication-correlation exercise; it is not a Windows event 4624 dataset or a production incident.
 
 Start with [setup.md](setup.md), complete [worksheet.md](worksheet.md), then compare [answer-guide.md](answer-guide.md). All files are self-contained under `practice/ssh-auth-correlation/` in the course repository. Download this directory or the lesson's offline ZIP. No live login, private key, server, account or Internet service is needed to complete the exercise.
 

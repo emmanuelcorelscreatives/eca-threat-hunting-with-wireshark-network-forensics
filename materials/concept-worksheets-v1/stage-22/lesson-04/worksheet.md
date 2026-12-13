@@ -2,7 +2,7 @@
 
 > A correct finding is useless if the next analyst cannot trace how you reached it.
 
-**Practice status:** Project 7's capture and supporting records are not supplied. This worksheet records no case finding. Enter verified values only. Use `Unavailable—not supplied` for an absent input and `Unknown—[reason]` when evidence cannot answer. Do not infer a physical observation point from interface metadata or clock accuracy from displayed precision.
+**Practice status:** This template does not embed the separately supplied Project 7 captures or records. This worksheet records no case finding. Enter verified values only. Use `Unavailable—not supplied` for an absent input and `Unknown—[reason]` when evidence cannot answer. Do not infer a physical observation point from interface metadata or clock accuracy from displayed precision.
 
 ## 1. Question and Scope
 

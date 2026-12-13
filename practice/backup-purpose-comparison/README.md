@@ -1,7 +1,5 @@
-# Distinguish Backup, Synchronization, and Exfiltration — separate Academy lab
+# Distinguish Backup, Synchronization, and Exfiltration
 
-This tiny synthetic offline practice accompanies the saved lesson without supplying its unavailable historical case. It is not a large transfer or evidence of real exfiltration. All supplied addresses are documentation addresses. No packets are sent by the builder. Start with setup.md, complete worksheet.md, then compare answer-guide.md.
+On Ubuntu, open the supplied fifteen-frame `practice.pcap` in Wireshark. Compare its two directions in Conversations, inspect both sides of the TCP stream, then test backup, synchronization, and administrative explanations against the scenario activity CSV. Start with [setup.md](setup.md), complete [worksheet.md](worksheet.md), and compare [answer-guide.md](answer-guide.md).
 
-The complete kit includes the exact executable builder, specification, 15-frame practice.pcap, fictional activity CSV, measured CLI output and execution receipts. Historical paths are not download instructions.
-
-Public course path: practice/backup-purpose-comparison/. Download this complete directory or Academy ZIP. This supplemental kit uses actual Linux TShark execution; the saved lesson retains its Windows 11 English light-theme demonstration context. The same named Wireshark menus can be exercised on an authorized local installation. No supplied evidence claims a learner has completed the task.
+The kit includes an offline builder, specification, documentation-address capture, authored activity records, measured CLI output, and execution receipts. The builder sends no packets. The capture and records do not establish an actual large transfer, account, authorization, or exfiltration.

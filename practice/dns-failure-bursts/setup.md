@@ -1,6 +1,6 @@
 # Setup and reproducible checks
 
-Download the entire kit with its directory structure. Use a local working directory you own. This offline exercise needs Python 3 (standard library only) and Wireshark 4.6 with TShark. The Academy actually ran Python 3 and Wireshark/TShark 4.6.9 on Ubuntu 24.04.5; inspect `host-platform.txt`, `tshark-version.txt`, `verification.json`, and `builder-safety-and-rebuild-execution.json`. No Windows validation is claimed. The lecture's Windows 11 platform remains its original context; menus may differ on another platform.
+Download the entire kit with its directory structure. Use a local working directory you own. This offline exercise needs Python 3 (standard library only) and Wireshark 4.6 with TShark. The Academy actually ran Python 3 and Wireshark/TShark 4.6.9 on Ubuntu 24.04.5; inspect `host-platform.txt`, `tshark-version.txt`, `verification.json`, and `builder-safety-and-rebuild-execution.json`.
 
 The two PCAPs are already supplied. `generate.py` refuses to overwrite an existing capture. For a reproducibility check, create a NEW sibling output directory, not `fixtures`:
 

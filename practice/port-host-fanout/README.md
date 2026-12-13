@@ -1,6 +1,6 @@
 # Port and host fan-out — offline Academy lab
 
-This separately authored synthetic exercise supplements Stage 11 Lesson 1. The saved lecture has no supplied capture; these 12 packets are not historical incident evidence. No network traffic is generated. Use Wireshark 4.4 on Ubuntu 24.04 in English. Open `practice.pcap` offline; do not start Capture. All files in this folder travel together. Read `capture-context.json`, `DATA_DICTIONARY.md`, then `worksheet.md`; consult `answer-key.md` after your attempt.
+Open `practice.pcap` offline in Wireshark on Ubuntu. Read `capture-context.json`, then use the worksheet to count distinct ports and distinct target addresses separately. Compare timing and observed replies before explaining the pattern. These 12 authored packets support the practice, not an authorization or incident finding. No network traffic is generated.
 
 The delivered Python 3 standard-library builders send no packets and refuse to overwrite files. From this folder, reproduce with a fresh output path:
 

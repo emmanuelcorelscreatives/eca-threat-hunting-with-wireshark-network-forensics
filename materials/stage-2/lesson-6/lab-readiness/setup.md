@@ -2,7 +2,7 @@
 
 Use this kit with Stage 2, Lesson 6. It provides a known-good **synthetic shared Academy reference**, plus a separate six-packet troubleshooting exercise. Neither is a historical incident or evidence of compromise. No traffic is sent by the offline tools.
 
-Extract the complete kit into a new folder. Install Wireshark (GUI) and its TShark/editcap/capinfos utilities, and Python 3. The recorded worked example uses native Wireshark 4.4.0 on Ubuntu 24.04.5 LTS with `TZ=UTC`; it is not Windows execution. Your menus and local time zone can differ. Use a disposable profile for this exercise.
+Extract the complete kit into a new folder. Install Wireshark (GUI) and its TShark/editcap/capinfos utilities, and Python 3. The recorded worked example uses native Wireshark 4.4.0 on Ubuntu 24.04.5 LTS with `TZ=UTC`. Record your own Wireshark version and display time zone before comparing packet times. Your menus and local time zone can differ. Use a disposable profile for this exercise.
 
 ## Known-good reference
 

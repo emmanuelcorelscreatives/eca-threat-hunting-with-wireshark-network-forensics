@@ -5,7 +5,7 @@ This is a supplemental, isolated exercise. No case capture or logs were supplied
 
 ## Required resources
 1. Download or check out the course repository at verified commit `ef3b60b0094f19db99d7ac5160212ff3fc742fac`: <https://github.com/emmanuelcorelscreatives/eca-threat-hunting-with-wireshark-network-forensics>.
-2. Read `practice/dns-baseline/README.md`. Before using the six-row worksheet and key, verify `captures/synthetic-dns-baseline.pcap` against SHA-256 `ff377b9bbe3c06df6ef68fe10b9beed6735421ae61b77330e59af574b0286e50` (also recorded in `practice/dns-baseline/baseline-manifest.json`); open that verified synthetic capture in an authorized working copy.
+2. From the repository root, read `practice/dns-baseline/README.md`. Before using the six-row worksheet and key, verify `practice/dns-baseline/captures/synthetic-dns-baseline.pcap` against SHA-256 `ff377b9bbe3c06df6ef68fe10b9beed6735421ae61b77330e59af574b0286e50` (also recorded in `practice/dns-baseline/baseline-manifest.json`); open that verified synthetic capture in an authorized working copy.
 3. Use Wireshark for the packet exercise. TShark, capinfos, and the Python 3 standard library are maintainer-verification prerequisites, not student requirements for the written scenarios.
 
 No other capture, case pack, credentials, or private data is required.

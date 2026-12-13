@@ -1,6 +1,6 @@
 # Start from a weak indicator and expand carefully
 
-This separate Academy synthetic practice implements the saved weak-indicator design. It is not the unavailable narrated case and establishes no command-and-control finding. Keep the original capture intact and work on a copy. Nothing in this package sends traffic or captures a live interface. The private addresses belong only to this offline fixture; no authorization to contact them is implied.
+Open a working copy of `practice.pcap` in Wireshark on Ubuntu. Keep the host and time window fixed, then add a peer only when packet evidence supports the link. Test the strongest ordinary explanation and preserve unsupported leads separately. The alert and collection context are authored practice assumptions; nothing in the package sends traffic or permits contact with its addresses.
 
 Read setup.md, complete worksheet.md, then compare answer-guide.md. Python 3.10 or later and native Wireshark/TShark 4.4 are sufficient; the builder and checker use the standard library. No pip dependency, account or network installation is needed. The earlier proposed Scapy installation is superseded by this complete dependency-free implementation.
 

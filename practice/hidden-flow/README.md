@@ -1,6 +1,6 @@
 # Hunt When Names and Payloads Are Hidden
 
-This complete Academy supplemental lab accompanies Stage 14 Lesson 6. The lecture remains a method with no supplied case. This is a newly authored synthetic exercise, not that missing case, a production collection, or a learner's completed homework.
+On Ubuntu, open `hidden-flows.pcapng` in Wireshark and compare the four sessions by peer, timing, direction, and visible handshake fields. The kit uses encrypted exchanges in authored transport records; it supplies no collected endpoint or proxy evidence.
 
 Start with [setup.md](setup.md), complete [worksheet.md](worksheet.md), then compare [answer-key.md](answer-key.md). Keep every file in this directory together. The actual PCAPNG is [hidden-flows.pcapng](hidden-flows.pcapng).
 

@@ -1,6 +1,6 @@
 # Read SMB sessions and visible operations
 
-This separate Academy exercise contains a real packet capture of controlled SMB2.0.2 client/server operations on this host's IPv4 loopback interface. Activity and files were created for teaching; this is not an incident capture. The saved lecture has no case capture and its case fields remain unresolved. No person, attacker, permission, or lateral movement conclusion follows from this practice.
+On Ubuntu, open `practice.pcap` in Wireshark and map TCP port 17452 to NBSS. Pair setup, share, and file-operation requests with their responses, then compare the shortened `window-ended.pcapng` separately. The full capture contains controlled SMB2 client/server operations recorded on IPv4 loopback. Neither file establishes a real incident, operator identity, or permission.
 
 Start with setup.md, then worksheet.md and worksheet.csv. Use answer-guide.md only after attempting the exercise. The complete package includes the actual full capture, a deliberately shortened variant, collection receipts, executable collector, exact fixture checker and actual CLI observations. No GUI walkthrough was executed for this package; the Wireshark navigation below is learner instruction, not screenshot evidence. The capture's wall clock is the collector host's recorded clock, not an independently verified event date.
 

@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 16, lesson 2.
 
-These supplemental concept exercises support this lesson. They require no case capture or invented packet results. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the worksheet on Ubuntu and build separate lanes for DNS, sessions, visible application fields, and corroborating records. Record what each source can show before connecting events. No packet capture is required for the written exercise; optional authorized packet work must retain its own source and frame references.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

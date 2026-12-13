@@ -1,6 +1,6 @@
 # Correlate RPC and service-related traffic
 
-This complete supplemental Academy lab accompanies Stage 17 Lesson 4. The saved lesson demonstrates a method with no case file. This package adds a separate, real loopback capture of an inert mock SCMR responder. It preserves the lesson's limits: service queries, start requests, installation and process execution are different claims. No operating-system service was created, started or queried by the responder. Do not interpret its simulated state as a real service state.
+On Ubuntu, open `rpc-service-synthetic.pcapng` in Wireshark and map TCP port 17454 to NBSS. Link the visible SMB session to the RPC interface and match calls to replies. The supplied capture records an inert loopback SCMR responder; it did not query, install, or start an operating-system service. Treat the responder’s state as lab data, not host evidence.
 
 Start with setup.md, complete worksheet.md and rpc-service-evidence-chain.csv, then compare answer-guide.md. DATA_DICTIONARY.md explains every supplied evidence class. practice.pcap is the unchanged tcpdump original; rpc-service-synthetic.pcapng is its lossless editcap conversion used in the exercises. The original frame numbers, packet bytes and timestamps are preserved. expected-results.json and decoded-fields.csv bind the worked answers to the delivered capture. collection.json records the actual lab collection; collect_rpc_lab.py is its inert client/responder source. No external target or credentials are involved.
 

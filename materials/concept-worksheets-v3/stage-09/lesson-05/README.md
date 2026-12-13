@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 9, lesson 5.
 
-These supplemental concept exercises support this lesson. Use the source-aligned concept exercises now; retain the supplied conditions for optional capture, live-lab or learner-owned case work. No unavailable packet result is invented. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Work through the missing-DNS scenarios on Ubuntu. Separate what each observation point can show from the cache, configuration, and encrypted-resolution explanations you still need to test. Use the supplied baseline for the packet-field exercise; the written scenarios do not supply endpoint evidence or establish a later connection. Retain the stated conditions for any optional authorized collection.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

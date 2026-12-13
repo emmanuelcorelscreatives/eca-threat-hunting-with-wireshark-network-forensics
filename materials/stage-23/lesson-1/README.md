@@ -7,7 +7,7 @@
 
 Choose a behaviour that remains worth reviewing when a peer address changes, and identify whether named telemetry can actually show it across the intended asset group and observation window. Keep packet-supported observation, interpretation and unknowns separate. Recurring outbound communication is not proof of malicious activity or a command channel.
 
-The narrated incident and proposed course cases were not supplied. This kit is separate, clearly labelled **synthetic Academy coursework**, not a reconstruction of that incident or a completed learner-owned investigation. The lecture is unchanged. Inspect only captures you are authorized to use.
+On Ubuntu, open `practice.pcap` in Wireshark and compare separate TCP starts with `asset-inventory.csv` and the observation window. This kit contains authored traffic and role records, not an incident reconstruction or collected endpoint telemetry. Inspect only captures you are authorized to use.
 
 ## Learning route
 

@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 24, lesson 6.
 
-These supplemental concept exercises support this lesson. Use the source-aligned concept exercises now; retain the supplied conditions for optional capture, live-lab or learner-owned case work. No unavailable packet result is invented. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the portfolio worksheet on Ubuntu and use your reviewed Project 8 work or another authorized prior case. Reconcile all seven artifacts with the revised conclusion and verify source traceability, sharing permissions, and the next skill check. The worksheet itself contains no findings.
 
 - [worksheet.md](worksheet.md)
 - [answer-guide.md](answer-guide.md)

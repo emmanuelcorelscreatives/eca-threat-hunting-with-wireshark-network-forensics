@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Threat Hunting with Wireshark: Network Forensics · Stage 22, Lesson 1.
 
-Open `unified-evidence-timeline.ods` in LibreOffice Calc 24.2. It contains three blank sheets: Sources (16 columns), Observations (18), and Proposed Links (11). These are the exact headers specified in the matching worksheet; there are no case observations. All authored columns preserve text rather than automatically interpreting timestamps or identifiers. Save an analysis copy before entering independently authorized evidence.
+On Ubuntu, open `unified-evidence-timeline.ods` in LibreOffice Calc. It contains three blank sheets: Sources (16 columns), Observations (18), and Proposed Links (11). These are the exact headers specified in the matching worksheet; there are no case observations. All authored columns preserve text rather than automatically interpreting timestamps or identifiers. Save an analysis copy before entering independently authorized evidence.
 
 Read `setup.md`, complete `worksheet.md`, and check your reasoning against `answer-guide.md` and `DATA_DICTIONARY.md`. The blank workbook is a reusable source register, not an incident reconstruction or a replacement for missing captures/logs. Nearby rows do not prove a finding.
 

@@ -1,6 +1,6 @@
 # Pivot through endpoints and conversations
 
-Separate Academy coursework for Stage 7 Lesson 3. These are authored, deterministic, documentation-address packets. They are not the narrated capture, real collector evidence, learner observations, or proof of normal operations. Work offline on authorized copies. No live capture or network traffic is needed.
+Open a working copy of `practice.pcap` in Wireshark on Ubuntu and keep the role inventory beside your worksheet. Compare address-level endpoints with address-and-port rows, then investigate the peer relationships behind a shortlist. Use `ipv6-practice.pcap` for the separate IPv6 comparison. Both files are offline practice inputs, not proof of normal operations or an incident.
 
 Start with [setup.md](setup.md), complete [worksheet.md](worksheet.md), and compare [answer-guide.md](answer-guide.md). The kit includes both PCAPs, both offline builders, IPv4 specification, two synthetic role inventories, expected results, actual CLI output, execution receipts, and raw native Linux GUI evidence. The published destination is the Academy course repository under `materials/stage-7/lesson-3/`.
 

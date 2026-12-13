@@ -1,7 +1,7 @@
 # Offline setup and evidence preservation
 
 ## Prerequisites
-Have Python 3, Wireshark and TShark available locally. No particular version is required. Commands below use a POSIX shell; use a local terminal supporting it. Do not capture live traffic or run as root for this exercise. Put all supplied source files in one flat local directory and run commands there.
+On Ubuntu, have Python 3, Wireshark and TShark available locally. No particular version is required. Commands below use a POSIX shell; use a local terminal supporting it. Do not capture live traffic or run as root for this exercise. Put all supplied source files in one flat local directory and run commands there.
 
 ## Fresh scratch directory, reconstruction and copies
 Never overwrite originals. `mkdir scratch` must succeed; if scratch already exists, stop and use a new exercise directory rather than reusing it. The supplied packet specifications are data; the builder sends no packets. Because binary PCAPs are reproducible from these supplied specifications, build them in scratch, not over any source capture.

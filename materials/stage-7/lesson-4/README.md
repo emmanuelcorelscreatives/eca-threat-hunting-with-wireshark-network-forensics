@@ -1,6 +1,6 @@
 # Compare wide and short I/O Graph intervals
 
-This is newly authored synthetic offline Academy practice for Stage 7 Lesson 4, Build Time-Based Views with I/O Graphs. It is separate from the saved lecture, which has no supplied capture and claims no finding. The lecture uses Windows 11 / Wireshark 4.6.0; our executed checks use Ubuntu 24.04 / native Wireshark GUI 4.4.0 and TShark CLI 4.2.2. No Windows execution is claimed.
+Open `practice.pcap` in Wireshark on Ubuntu. Compare the wide and short intervals using the same filter, measure, time basis and smoothing. Check the packets behind a candidate interval before explaining it. The reference checks used Ubuntu 24.04, Wireshark GUI 4.4.0 and TShark CLI 4.2.2; record your own versions.
 
 All addresses are documentation addresses. Packets were constructed offline: no traffic was sent, no actual host was observed, and there is no real collection point, loss counter, process inventory or clock calibration. The file cannot establish production coverage, silence, purpose, software or maliciousness. TCP sessions contain opening handshakes only; a port number does not identify an application. The designed schedule is educational, not a historical incident.
 

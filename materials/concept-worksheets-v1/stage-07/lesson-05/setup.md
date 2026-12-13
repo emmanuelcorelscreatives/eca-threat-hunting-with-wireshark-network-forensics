@@ -2,7 +2,7 @@
 
 The downloadable resources are `setup.md`, `worksheet.md`, and `answer-guide.md`. They form a standalone concept exercise; no capture, inventory, schedule, or case finding is required.
 
-The lesson's reference environment is English, light-theme Wireshark 4.4.0 on Windows 11. If an Academy-reviewed applied pack is later supplied, use separate authorized offline working copies and open each independently.
+Open a copy of the worksheet on Ubuntu. Match the role, operating period, capture point and view settings before comparing totals. If you have an authorized pair of captures for the applied exercise, open each working copy separately in Wireshark and check those conditions in both files.
 
 Use **Statistics > Capture File Properties**, **Statistics > Endpoints**, **Statistics > Conversations**, and **Statistics > I/O Graphs**. Record the displayed time zone and every filter or statistics setting; never guess a clock correction. Keep frame references separate by file.
 

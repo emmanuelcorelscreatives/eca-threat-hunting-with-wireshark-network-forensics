@@ -1,8 +1,8 @@
 # Unusual DNS names and TXT: independent offline Academy lab
 
-This kit supplements the lecture without replacing its unavailable historical capture or the learner's own authorized-capture homework. Both PCAPs are explicitly synthetic and send no traffic. The original A-only `practice.pcap` is retained unchanged; use **practice-v2.pcap** for the complete lab. The v2 adds a real encoded TXT question and matching answer, unlike the separately labelled hypothetical `txt-example.csv`.
+Open **practice-v2.pcap** in Wireshark on Ubuntu. Compare question-name labels and distinct names over the same window, then match the TXT question to its recorded answer. The earlier A-only `practice.pcap` and the hypothetical `txt-example.csv` are separate resources. Both captures were built offline and contain practice data.
 
-Use Wireshark/TShark 4.4.0, Python 3.10+ and an authorized local working directory. The lecture demonstrates Windows 11, English, light theme. Supplied execution evidence is Ubuntu24.04 native Linux4.4.0; no Windows execution is claimed. Python commands also provide a complete portable workflow, replacing the older proposed unimplemented PowerShell checker. On Windows use `py -3` in place of `python3`, and a full TShark executable path if needed. Run commands from the extracted kit folder.
+Use Wireshark/TShark and Python 3.10+ from the extracted kit directory on Ubuntu. The retained command and GUI evidence used Wireshark/TShark 4.4.0 on Ubuntu 24.04. Record your installed versions and keep any output separate from the supplied files.
 
 Keep the supplied originals separate from working copies. This read-only checker consumes the original without modifying it:
 

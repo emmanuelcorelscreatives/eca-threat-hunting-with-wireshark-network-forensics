@@ -1,6 +1,6 @@
 # Challenge your own C2 conclusion
 
-Complete Academy supplemental practice for Stage 16 Lesson 5. This is an entirely authored synthetic exercise, not Project 5 or a production incident. The saved lecture explains a method because no case files were supplied. These new files let you practise that method without assigning a verdict to the missing case. No narration or instructor identity is changed.
+Open `lookalike-traffic.pcapng` in Wireshark on Ubuntu and compare the visible sessions with one process scenario at a time. Ask which new record would change your conclusion, without erasing the traffic observation. The host scenarios are alternatives, not events from one history or evidence about the separate Project 5 exercise.
 
 Start with [setup.md](setup.md), complete [worksheet.md](worksheet.md), then consult [answer-guide.md](answer-guide.md). [DATA_DICTIONARY.md](DATA_DICTIONARY.md) defines the evidence and its limits. [lookalike-traffic.pcapng](lookalike-traffic.pcapng) contains 30 checked packets: DNS, four distinct TCP openings and four TLS ClientHello/ServerHello pairs. It has no complete TLS handshake, certificate or application data. TCP/TLS observations cannot reveal commands, authorization or a process owner.
 

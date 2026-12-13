@@ -1,6 +1,6 @@
 # HTTP/2, QUIC and HTTP/3 boundaries — complete Academy practice
 
-This is a separate, actual Academy loopback lab collected from owned local applications. It supplies a worked practice for Stage 14 Lesson 5; it does not establish findings for the lecture's unavailable original capture, and it does not claim that a learner has performed their own capture. The unchanged lecture's statement that no capture was supplied describes its original source, not this later supplement.
+On Ubuntu, open `supplemental-boundaries.pcapng` in Wireshark. Compare the transport and visible handshake clues before checking decoded HTTP/2 and HTTP/3 streams with the supplied disposable matching secrets. These are actual owned loopback sessions; they are not an external investigation or a learner collection.
 
 Start with setup.md, complete worksheet.md, then compare answer-guide.md. The capture, matching disposable lab secrets, manifest, verifier, actual command output, application receipts and six native Wireshark views are included. No external website, account or production secret is needed.
 

@@ -1,5 +1,5 @@
 # Distinguish failures, retries and suspicious bursts
 
-Start with [setup.md](setup.md), complete [worksheet.md](worksheet.md), then consult [answer-guide.md](answer-guide.md). This complete offline exercise supplies four actual CSV files containing a wholly synthetic scenario, their data dictionary, an executable Python validator, frozen controls and actual execution/rejection evidence. It preserves the saved lesson's no-case-capture demonstration. These are authored training records, not native Windows event exports or decoded packet observations. No credentials, network access or live authentication actions are needed.
+On Ubuntu, start with [setup.md](setup.md) and open the four supplied CSV files in Calc as text. Use the [worksheet](worksheet.md) to compare exchange, identity, and change records before consulting the [answer guide](answer-guide.md). The records are authored training scenarios, not native Windows event exports or decoded packets. The kit includes its data dictionary, Python validator, controls, and retained validation evidence. No credentials, network access, or live authentication is needed.
 
 Run `python3 validate_case.py --case-dir .` from this folder. Keep the complete extracted kit together.

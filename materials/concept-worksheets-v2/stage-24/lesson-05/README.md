@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 24, lesson 5.
 
-These supplemental concept exercises support this lesson. They require no case capture or invented packet results. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the worksheet on Ubuntu. Compare the written candidates against their stated evidence, or compare your preserved Project 8 submission with its separate instructor verification. Keep the two source sets distinct and record which evidence changed your conclusion.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

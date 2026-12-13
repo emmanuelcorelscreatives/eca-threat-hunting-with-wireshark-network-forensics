@@ -1,11 +1,11 @@
 # Setup and reproducible checks
 
-Use an authorized analysis workstation with Wireshark, TShark, capinfos, Python 3 and optional PowerShell 7. Author CLI validation used Linux TShark and capinfos 4.2.2; native GUI validation used Linux Wireshark 4.4.0; exact versions and execution results are in execution.json and native-execution.json. Windows installation paths vary; in PowerShell invoke the installed executable path with `&` if it is not on PATH. Record `tshark --version`, `capinfos --version`, `python --version` and `$PSVersionTable` locally. This exercise does not install software or require network access.
+Use Wireshark, TShark, capinfos, and Python 3 on Ubuntu. The optional inventory command uses PowerShell 7 on Ubuntu; you can also open the CSV in Calc. Retained author CLI and GUI versions are recorded in execution.json and native-execution.json. No network access is required.
 
-Preserve synthetic-smb-relationships.pcapng, record its SHA-256, and work on a copy. On Windows use `Get-FileHash .\synthetic-smb-relationships.pcapng -Algorithm SHA256` and `Copy-Item .\synthetic-smb-relationships.pcapng .\working-copy.pcapng`. In a terminal opened in this kit directory, the offline builder command is:
+Preserve synthetic-smb-relationships.pcapng, record its SHA-256, and work on a copy. In Ubuntu Terminal use `sha256sum -- synthetic-smb-relationships.pcapng` and `cp -n -- synthetic-smb-relationships.pcapng working-copy.pcapng` in a fresh workspace where the copy does not exist. Confirm that both hashes match. In a terminal opened in this kit directory, the offline builder command is:
 
 ```text
-python build_capture.py rebuilt.pcapng
+python3 build_capture.py rebuilt.pcapng
 ```
 
 Use an output name that does not exist. The builder refuses replacement. It builds raw Ethernet/IPv4/TCP/SMB2 bytes using Python's standard library and writes PCAPNG; it never sends packets. The author rebuilt byte-identically and tested existing-file refusal; see execution.json. Compare the new hash with README.md. Synthetic capture scope has no real capture point or real host coverage: three designed conversations, January 16 2025, 12:01:00.000000–12:07:00.050000 UTC, 18 packets, 360.05 seconds. Six packets per conversation include a SYN/SYN-ACK/ACK, request, response and ACK; there is no FIN/RST. Gaps between conversations do not prove inactivity in a real network.

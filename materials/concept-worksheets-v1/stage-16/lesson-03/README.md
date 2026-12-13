@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 16, lesson 3.
 
-These supplemental concept exercises support this lesson. They require no case capture or invented packet results. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the comparison cards on Ubuntu. Test whether similar handshake features are explained by software reuse, shared infrastructure, or an intermediary. The JA3, JA3S, and JA4 tokens are exercise values, not measured fields; preserve unavailable evidence rather than assuming absence.
 
 - [worksheet.md](worksheet.md)
 - [answer-guide.md](answer-guide.md)

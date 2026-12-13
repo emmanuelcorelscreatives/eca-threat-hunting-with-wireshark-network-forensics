@@ -1,5 +1,6 @@
 # Build a Discovery Scope Map — supplemental offline lab
-This 14-frame synthetic Academy practice is separate from the unavailable case capture described in the saved lesson. It implements the gateway ICMP error omitted by the prior 13-frame draft. Documentation addresses replace draft 10.77.* addresses as recorded in collection-context.json. No original case findings or learner-owned capture are claimed.
+
+Open a working copy of `practice.pcap` in Wireshark on Ubuntu and `scope-map.csv` in Calc. Record visible attempts, replies, and coverage limits. The 14-frame practice fixture includes the gateway’s ICMP error; this reply is not an answer from the target host. Use collection-context.json for the scenario assumptions.
 
 Use Wireshark and LibreOffice Calc. Python 3.10+ standard library is needed only for optional offline rebuild; no pip dependency. TShark and capinfos are needed for CLI validation. All bundled execution receipts describe native Linux Wireshark/TShark 4.4.0; they are not Windows execution. No network traffic is sent by the builder.
 

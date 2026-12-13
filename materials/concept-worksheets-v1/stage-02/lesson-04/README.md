@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 2, lesson 4.
 
-These supplemental concept exercises support this lesson. They require no case capture or invented packet results. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the topology worksheet and trace the paths from Endpoint A to Endpoint B and to the gateway. Mark where an endpoint, TAP, or switch mirror could see each path. Record what each viewpoint leaves unknown. You can complete this worksheet without a capture.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 21, lesson 3.
 
-These supplemental concept exercises support this lesson. They require no case capture or invented packet results. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the worksheet on Ubuntu. Identify the response-changing question, choose the source most likely to answer it, and name the owner and preservation risk. The connection premise is written scenario input, not an observed packet finding. No capture or network connection is required.
 
 - [worksheet.md](worksheet.md)
 - [answer-guide.md](answer-guide.md)

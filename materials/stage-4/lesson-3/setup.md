@@ -1,10 +1,10 @@
 # Supplemental ATT&CK mapping practice — setup
 
-This is a **separately labelled, synthetic Academy exercise**, not the Project One case or evidence for the case narrated in the lesson. The saved lecture is unchanged: no Project One capture was supplied, so its host, peer, frames, authorization and outcome cannot be determined here. Begin with the previous lesson’s bounded-hypothesis method—host, traffic and time—then describe packets before considering an ATT&CK label.
+Use this practice kit in Wireshark on Ubuntu. Begin with the previous lesson’s bounded question—host, traffic, and time—then inspect the packets before proposing an ATT&CK mapping. Record the practice file’s own identity and frames. It remains separate from Project One and establishes neither an attack nor an outcome for that case.
 
 ## Materials and status
 
-The supplied lesson bundle contains `practice.pcap`, `offline-builder.py`, `executed-fixture-spec.json`, the currently identical alias `fixture-spec.json`, `supplemental-context.csv`, these Markdown files, and the executed Linux command logs. The intended eventual location is `materials/stage-4/lesson-3/` in the Academy course repository; a versioned public download and its layout have **not** been confirmed or published. Do not treat that intended path as a working download link. No earlier DNS-baseline fixture is required.
+The supplied lesson bundle contains `practice.pcap`, `offline-builder.py`, `executed-fixture-spec.json`, the currently identical alias `fixture-spec.json`, `supplemental-context.csv`, these Markdown files, and the executed Linux command logs. The pinned course repository contains this kit under `materials/stage-4/lesson-3/`. Keep the capture and its companion files together when following this setup. No earlier DNS-baseline fixture is required.
 
 The packaged capture is 1,159 bytes, SHA-256 `5a86a3faeee6761289d4f2ab75e11ddb01b83a1b26ce65d1969aa492985885f3`. The packaged builder is `offline-builder.py` (SHA-256 `287db0760fd6042f4fe0ab58617ccf6df2b9bdc2f1744a1847348a776329a85c`), **not** `build_fixture.py`. `executed-fixture-spec.json` is its actual deterministic input (SHA-256 `c0796cbcf821aecce19f7e7016dd26e75f2b27ebb181a995384ada16b20d2b9d`); `fixture-spec.json` has that same hash in this bundle, but use the executed-spec name rather than assuming an alias will always agree. A local rebuild from the packaged builder and executed spec produced identical capture bytes. The builder reads local JSON, sends no packets and **refuses an existing output path**.
 

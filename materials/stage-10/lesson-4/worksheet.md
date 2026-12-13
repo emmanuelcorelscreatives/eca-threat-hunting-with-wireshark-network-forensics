@@ -6,12 +6,14 @@ Hypothesis: a decoded HTTP response in this authorized working copy contains the
 2. Locate `/training/inert-training-object.txt`. Record the actual request frame, method, Host header and path. Locate the matching response; record its frame, status, declared content type, and decoded request/response pairing references. Expand HTTP in packet details as needed. A path or content type does not prove behavior.
 3. Inspect the response's TCP reassembly context. Choose File → Export Objects → HTTP. Compare hostname, type, size and filename across both rows. Select only the inert text row, then choose Save, never Save All. Save into your isolated `exports` directory under an intentional text filename. Do not launch, install, preview or double-click it.
 4. Record that row's Packet number. Close the exporter, choose Go → Go to Packet, and enter that number. Check the matching request/response and all body-carrying frames. The exporter Packet value is a starting point, not necessarily all body segments. Keep the export path separate from the capture path.
-5. In Windows PowerShell run the following commands. Enter the full path of the file you actually just saved when prompted:
+5. In Ubuntu Terminal, run the following commands. Enter the full path of the file you actually just saved when prompted:
 
-```powershell
-$path = Read-Host 'Enter full path to the exported file'
-Get-FileHash -LiteralPath $path -Algorithm SHA256
+```bash
+read -r -p 'Export path: ' path
+sha256sum -- "$path"
 ```
+
+The quotes preserve spaces and `--` ends command options. Record the algorithm as SHA-256.
 
 Record the displayed algorithm, full digest and exact path. Check that the path names the intended export. Hash the supplied `inert-training-object.txt` separately to compare actual bytes. If a file changes, hash it again; a previous digest identifies previous bytes. No path read or hash operation executes the text object.
 

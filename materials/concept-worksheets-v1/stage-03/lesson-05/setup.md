@@ -4,7 +4,7 @@
 
 ## Scope
 
-This pack supplements the saved no-file demonstration. It is a manually authored **SYNTHETIC EXERCISE**, not a capture, incident record, unchanged evidence, or Wireshark output. No case packets or companion files are supplied. The fictional recipient needs only the relationship between an authorization-bearing request and its response.
+Open the recipient-view worksheet on Ubuntu. Decide what to keep when the learner only needs to see the relationship between an authorization-bearing request and its response. Use the fields below to check what a recipient could see. The marker values are intentionally unusable; do not substitute real credentials or captures.
 
 Keep `setup.md`, `worksheet.md` and `answer-guide.md` together in this directory; complete the worksheet before consulting its key.
 

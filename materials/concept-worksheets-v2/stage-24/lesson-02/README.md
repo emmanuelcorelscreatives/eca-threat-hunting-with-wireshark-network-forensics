@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 24, lesson 2.
 
-These supplemental concept exercises support this lesson. They require no case capture or invented packet results. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the worksheet on Ubuntu. Prepare source identities, originals and working copies, time coverage, and specific gap requests before filtering traffic. This blank exercise embeds no case captures or findings. Cite separately supplied authorized materials independently and leave unchecked values unresolved.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

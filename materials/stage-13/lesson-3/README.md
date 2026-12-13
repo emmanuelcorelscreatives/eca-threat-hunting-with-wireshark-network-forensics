@@ -1,6 +1,6 @@
 # Interpret Jitter, Gaps and Long-Lived Sessions
 
-Supplemental Emmanuel Corels Academy practice for Stage 13, Lesson 3, taught by **EMMANUEL CORELS**. The lecture and its original topics are unchanged. The original incident capture is unavailable; `practice.pcap` is a separate, explicitly synthetic exercise. It is not a historical incident or a learner-owned capture.
+Open `practice.pcap` in Wireshark on Ubuntu. Use the worksheet to compare regular, variable, apparently interrupted, and persistent-session examples. Check event definitions and coverage before explaining a gap, and keep transport probes separate from visible application requests. The supplied file is an offline practice fixture, not a historical incident.
 
 Use the fixture to compare regular, variable and apparently interrupted **TCP connection-attempt** spacing, remove a repeated SYN from the event count, and distinguish a long-lived TCP connection from visible HTTP requests and transport-only probes. Timing alone does not establish an application's purpose or command-and-control.
 

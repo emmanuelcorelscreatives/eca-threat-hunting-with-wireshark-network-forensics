@@ -1,6 +1,6 @@
 # Inspect Cleartext Exposure in Training Traffic
 
-This separate Academy supplemental exercise supplies a new synthetic capture. The saved lecture's original packet file was not supplied; this lab does not recover it or change the lecture. All authentication strings here are deliberately fictional, have never been valid accounts, and must never be tried against a service. No network connection is required.
+On Ubuntu, open `cleartext-training-synthetic.pcap` in Wireshark. Check the surrounding session and transport protection before recording a redacted exposure finding. All authentication values are isolated practice strings that have never been valid accounts; never try them against a service. No network connection is required.
 
 The fixture models a single bidirectional training capture point between client 192.0.2.10 and server 198.51.100.20. Its entire constructed interval is 2026-01-01 00:00:00.000000–00:00:05.100000 UTC. It is an offline constructed trace, not an actual sensor observation or evidence of an account login. All 52 records have captured length equal to original length. It models two FTP sessions and two HTTP sessions, each with complete opening/closing exchanges. It includes no TLS, HTTPS or encrypted comparison capture, and cannot establish what encrypted credentials would contain. Reserved addresses are used as design choices, not identities inferred from packets.
 

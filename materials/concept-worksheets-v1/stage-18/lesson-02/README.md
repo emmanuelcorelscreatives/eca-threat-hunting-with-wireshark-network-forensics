@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 18, lesson 2.
 
-These supplemental concept exercises support this lesson. They require no case capture or invented packet results. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the worksheet on Ubuntu. Separate what a network observer can see from authenticated identity, activity, and approval claims that need other records. Use the scenario cards to choose a focused next request. No capture or completed remote-access finding is supplied.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

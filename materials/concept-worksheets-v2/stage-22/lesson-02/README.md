@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 22, lesson 2.
 
-These supplemental concept exercises support this lesson. They require no case capture or invented packet results. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the worksheet on Ubuntu. Split each written claim into an observation, an inference to test, and an unknown. Record an alternative and the smallest check that could change confidence. The exercise supplies written claims, not packet findings from Project 7.
 
 - [worksheet.md](worksheet.md)
 - [answer-guide.md](answer-guide.md)

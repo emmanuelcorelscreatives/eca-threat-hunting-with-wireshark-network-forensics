@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 23, lesson 3.
 
-These supplemental concept exercises support this lesson. They require no case capture or invented packet results. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the worksheet on Ubuntu. Translate the recurrence premise into an observable source, grouping and time conditions, a justified exclusion, and an analyst-facing output. This is a written proposal exercise; no capture, connection log, or installed Zeek instance is required.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

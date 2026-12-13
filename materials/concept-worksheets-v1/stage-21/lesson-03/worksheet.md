@@ -2,7 +2,7 @@
 
 ## Status and required input
 
-**Synthetic exercise—not a captured incident or observed result.** No Project 7 packet file was supplied. Lesson premise: Wireshark might show a workstation's encrypted connection within a defined incident time window. It is not a finding from an available case capture. The file, frames, host, peers, times, process, owner coverage, retention, and clock difference remain unknown.
+**Synthetic exercise—not a captured incident or observed result.** No packet file is embedded in this worksheet. Lesson premise: Wireshark might show a workstation's encrypted connection within a defined incident time window. It is not a finding from an available case capture. The file, frames, host, peers, times, process, owner coverage, retention, and clock difference remain unknown.
 
 Required input: this worksheet only. Setup/loading: none. No capture or DNS fixture is required. The verified `practice/dns-baseline/README.md` and its fixture are unrelated.
 

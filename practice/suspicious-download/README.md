@@ -1,6 +1,6 @@
 # Project 3: The Suspicious Download — supplemental practice
 
-This complete Academy-authored synthetic exercise supports the lesson’s HTTP delivery, host-save and execution distinctions. It is separate from the unavailable narrated incident, whose outcome remains unknown. No live capture, external request or executable download is required. Addresses are reserved examples and .test names. Text objects are inert. Endpoint rows and approval context are authored scenario metadata, not collected host evidence.
+Open `http-case.pcapng` on Ubuntu and reconstruct the visible HTTP chain before comparing `endpoint-events.csv` and the updater control. Assess transfer, host saving, and execution as separate claims. The inert text and packet fixture support safe offline practice; endpoint rows and approval context are authored scenario metadata, not collected host evidence. No live capture, external request, or executable download is required.
 
 Use Ubuntu 24.04, Wireshark/TShark 4.4.0, capinfos, editcap, Python 3, unzip, sha256sum and LibreOffice Calc. Keep the downloaded directory intact. Start with `setup.md`, complete `worksheet.md` or its editable `investigation-workbook.ods`, and compare `answer-guide.md` afterward. The workbook has Timeline, Artifacts, Assessments and Scope sheets; each starts with PENDING cells for your own investigation. Widen columns as desired and save your work under a new filename.
 

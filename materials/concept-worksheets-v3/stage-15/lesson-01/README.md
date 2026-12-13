@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 15, lesson 1.
 
-These supplemental concept exercises support this lesson. Use the source-aligned concept exercises now; retain the supplied conditions for optional capture, live-lab or learner-owned case work. No unavailable packet result is invented. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the worksheet on Ubuntu and separate three claims: recurring DNS contact, information used as a command, and data transfer. Identify which observations could support each and which require endpoint or service context. The worksheet scenarios do not establish packet findings; optional authorized packet inspection uses its own references.
 
 - [worksheet.md](worksheet.md)
 - [answer-guide.md](answer-guide.md)

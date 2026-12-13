@@ -8,10 +8,10 @@
 
 These files are the complete set for this blank practice exercise. No shared prerequisite, capture or supporting record is required.
 
-## Use in Windows 11 Notepad
+## Use on Ubuntu
 
-1. Open `worksheet.md` in Notepad.
-2. Enter answers only where the saved lesson context supports them.
+1. Open `worksheet.md` in a text editor.
+2. Enter only supported values. For optional source-based work, cite the separately supplied Project 7 kit or your completed authorized investigation; keep those sources distinct.
 3. Mark unavailable case values explicitly and save the draft.
 4. Compare it with `answer-guide.md`; revise any unsupported statement.
 

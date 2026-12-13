@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 12, lesson 6.
 
-These supplemental concept exercises support this lesson. They require no case capture or invented packet results. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the escalation worksheet on Ubuntu and build a bounded decision question, confidence statement, and prioritized requests with named owners. This worksheet supplies no new packet or identity findings. Keep unsupported fields unresolved and distinguish any separately verified practice results from a real incident.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

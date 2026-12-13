@@ -1,6 +1,6 @@
 # Rule out updates, monitoring and keepalives
 
-Academy supplemental synthetic lab for Stage 13 Lesson 5. This is designed TCP practice, not the unavailable narrated case capture, a recording of real software, or a learner's own capture. The lecture, instructor, and case limitations remain unchanged. No traffic collection or internet service is needed.
+Open `supplemental_ordinary_traffic.pcap` in Wireshark on Ubuntu. Test the update, monitoring, and TCP keep-alive explanations separately, comparing the packet sequence with the supplied scenario records. This offline practice requires no internet service or traffic collection.
 
 Start with `setup.md`, then complete `worksheet.md` before reading `answer-guide.md`. All files in this kit belong together. The inputs are `supplemental_ordinary_traffic.pcap`, `fixture_spec.json`, `fixture_manifest.json`, `asset_inventory.csv`, `approved_configuration.csv`, and `simulated_owner_record.md`. `schema.md` defines them. `generate_fixture.py` and `verify_fixture.py` provide an offline rebuild and fail-closed validation. `verification.json`, `decoded-fields.csv`, `conversations.txt`, `keepalive.txt`, `io-60seconds.txt`, and `execution.json` record actual local command execution. Native screenshots and their execution records, where included, document this exact synthetic file, not a different case.
 

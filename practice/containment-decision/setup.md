@@ -2,11 +2,11 @@
 
 Keep this complete directory together: `setup.md`, `worksheet.md`, `answer-guide.md`, `supplemental-scenario.md`, `fixture-spec.json`, `build_synthetic_connection.py` and `synthetic-connection.pcap`. The supplied synthetic PCAP is a three-frame TCP handshake; it is not live or historical case evidence. Complete the worksheet from your own observations before checking the answer guide.
 
-Use Wireshark to open the supplied file offline; Python is not needed for that task. The Windows 11 / Wireshark 4.4 workflow below is a learner procedure, not a claim of Windows execution. Optional offline rebuild with Python 3, from this directory:
+Use Wireshark to open the supplied file offline; Python is not needed for that task. Use Wireshark on Ubuntu for the offline packet view and the Ubuntu terminal for optional checks. Optional offline rebuild with Python 3, from this directory:
 
-```powershell
-py -3 -m json.tool fixture-spec.json
-py -3 build_synthetic_connection.py --spec fixture-spec.json --output NEW-synthetic-connection.pcap
+```sh
+python3 -m json.tool fixture-spec.json
+python3 build_synthetic_connection.py --spec fixture-spec.json --output NEW-synthetic-connection.pcap
 ```
 
 Choose a new output filename: this builder can overwrite its target. Never point it at the supplied original. These optional commands do not establish your own successful execution until you run and inspect them.
@@ -15,8 +15,8 @@ Choose a new output filename: this builder can overwrite its target. Never point
 
 1. Keep the verified PCAP as the practice original. Make and open a separate analysis copy; overwrite neither.
 2. Record identifying details and calculate each file’s actual hash:
-   ```powershell
-   Get-FileHash -Algorithm SHA256 -LiteralPath 'synthetic-connection.pcap'
+   ```sh
+   sha256sum synthetic-connection.pcap
    ```
 3. In the copy, inspect Capture File Properties for identity and time coverage. Inspect Conversations for observed systems, timing, and counts—not maliciousness.
 4. Apply `tcp`, record the visible result, then clear it. A display filter does not change the original capture.

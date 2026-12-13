@@ -1,6 +1,6 @@
 # Interpret retransmissions and Expert Information
 
-This is a new Academy-authored, offline synthetic exercise for Stage 6, Lesson 2. It supplements the saved lecture and is not a capture of its hypothetical incident. No live packets were sent. The capture encodes observations, not an actual receiver state or network failure.
+Open `synthetic-tcp-evidence.pcapng` in Wireshark on Ubuntu and keep the worksheet beside it. Use Expert Information to locate a candidate, then test its sequence ranges and acknowledgments in both directions. The practice file does not establish an actual receiver state or network failure; no live packets are sent.
 
 Open `synthetic-tcp-evidence.pcapng` in your installed Wireshark. This complete supplied fixture has 17 records on two named synthetic interfaces in a 0.2 second interval. `practice.pcap` is the distinct original 16-record single-interface fixture; its frame numbers differ after frame 4. Use the PCAPNG for every worksheet answer. Neither interface name describes a real collection point.
 

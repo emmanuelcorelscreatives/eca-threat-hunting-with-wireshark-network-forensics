@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 22, lesson 6.
 
-These supplemental concept exercises support this lesson. They require no case capture or invented packet results. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the peer-review worksheet on Ubuntu. Check whether the draft claim has a traceable source, comparable times, evidence for any loss claim, and an actionable recommendation. The written fixture embeds no capture; verify separately supplied case evidence only against its own original.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

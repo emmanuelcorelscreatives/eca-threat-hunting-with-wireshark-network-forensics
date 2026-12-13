@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 12, lesson 1.
 
-These supplemental concept exercises support this lesson. They require no case capture or invented packet results. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the worksheet on Ubuntu and compare the Kerberos, NTLM, and LDAP conversation cards with the supplied role map. Explain what each operation does and which account or authorization claims it cannot establish. Keep exercise record IDs separate from frame references in any optional authorized-capture work.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

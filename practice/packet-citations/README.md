@@ -1,6 +1,6 @@
 # Make packet citations reproducible
 
-This complete supplemental offline exercise contains deliberately synthetic TCP and DNS packets. It is separate from the unavailable narrated case and from your own authorized capture. Leave the real-case worksheet fields blank until you have that identified original. No network access, credentials, packet transmission or pip package is required.
+On Ubuntu, open `original-a.pcap` in Wireshark, check its hash against `checked-intake.json`, and cite an original frame. Compare that citation with the subset and merge without confusing their frame numbers. The supplied TCP and DNS packets are authored practice inputs. Keep any own-case citation separate and blank until its identified original is available. No network access, credentials, packet transmission, or pip package is required.
 
 Download all files together. Requirements: Python 3 and Wireshark tools (TShark, Editcap, Mergecap), plus Wireshark GUI. Put command-line tools on PATH, or set WIRESHARK_BIN_DIR to their directory. The maintainer executed the scripts on Ubuntu 24.04.5 LTS with TShark/Editcap 4.4.0 and the Mergecap version recorded in actual-verification.json. Native GUI evidence is Linux, not Windows validation.
 

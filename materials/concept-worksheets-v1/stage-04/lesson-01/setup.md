@@ -1,6 +1,6 @@
 # Setup — packet-free exercise
 
-Download `setup.md`, `worksheet.md`, and `answer-guide.md` together. This setup file contains the exercise’s only roster; no separate data file, capture, Wireshark installation, or shared prerequisite is needed. Read the roster, complete the worksheet, then use the guide to check your reasoning. Leave evidence fields blank: no case capture or observations were supplied.
+Open the roster below and a copy of `worksheet.md` on Ubuntu. Turn the concern into a bounded question: which listed devices, which time window, and what observable contact? Complete that plan before checking `answer-guide.md`. Leave packet references and measured times pending until an authorized case source supports them.
 
 ## Synthetic exercise roster
 

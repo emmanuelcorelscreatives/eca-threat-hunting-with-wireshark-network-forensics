@@ -1,6 +1,6 @@
 # Tune Thresholds to the Environment
 
-This is new, explicitly synthetic supplemental coursework for Stage 23 Lesson 5. The saved lecture's blank demonstration stays blank: no historical baseline or case pack was supplied there. These packets and labels are authored training data, not a real incident, a learner capture, proof of compromise, or production alert-rate evidence. Public location: practice/environment-thresholds in the course Academy repository, main branch; the immutable release commit is recorded in the downloadable resource metadata.
+On Ubuntu, open `synthetic-authorized-baseline.pcap` and `synthetic-labelled-cases.pcap` as separate captures. Use `case-manifest.csv` to compare role-matched sixty-second UDP datagram counts. Freeze the proposed threshold using training cases before reading the holdout result. The packets and labels are authored coursework, not an incident, learner capture, or measurement of production alert rates.
 
 Use an offline authorized directory. Python 3 standard library, TShark and Capinfos are needed; exact executed versions are in tool-versions.txt (CLI Wireshark 4.2.2). Native supplemental screenshots use Linux Wireshark 4.4.0 in an isolated Xvfb desktop. Windows is not asserted. No pip packages, credentials, network traffic or live capture is needed. Extract the complete resource ZIP. Read packet-records.json, case-manifest.csv and the code before executing it. Commands below run from the kit directory. Output directories/files must be new: existing output is refused, never overwritten.
 

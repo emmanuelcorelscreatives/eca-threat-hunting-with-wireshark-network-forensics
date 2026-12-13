@@ -1,6 +1,6 @@
 # Export Fields for a Timeline — supplemental offline lab
 
-Stage 8, Lesson 2, EMMANUEL CORELS. This kit supplies new, explicitly synthetic coursework. It does not change the saved lesson's unexecuted demonstration or establish any historical incident, suspicious activity, collection coverage, application initiator, or attribution.
+Stage 8, Lesson 2, EMMANUEL CORELS. On Ubuntu, open `working-copy.pcap` in Wireshark, check the `dns` selection, and export its fields with TShark. Import the CSV in Calc without evaluating formulas, then trace selected rows back to their capture and frame numbers. The practice data supports those checks, not claims about a historical incident, collection coverage, or attribution.
 
 Start with `setup.md`, complete `worksheet.md`, then compare `answer-guide.md`. The dictionary explains every exported column. `practice.pcap` is the original six-frame teaching fixture; `repeated-a.pcap` is a separate two-frame fixture with two A answers in frame 2. Never combine their frame numbers without their capture identities. Both are deterministic offline constructions, not learner captures. No network traffic is sent.
 

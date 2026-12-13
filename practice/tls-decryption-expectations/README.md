@@ -1,6 +1,6 @@
 # Troubleshoot decryption expectations: actual Academy lab
 
-This supplementary fixture contains five **actual controlled loopback TLS exchanges**, collected on Ubuntu 24.04 for the Academy. It is separate from the original lecture's no-file demonstration and from any historical incident. The original lecture is unchanged. Use only these disposable training secrets and captures in an isolated profile. The private key and secret log are intentionally supplied lab inputs, never reusable credentials. Real case secrets and decrypted derivatives require restricted handling.
+On Ubuntu, open `tls-troubleshooting-cases.pcapng` and compare cases A–E against `case-manifest.csv`. Check the selected method, matching secrets, and missing packets separately before explaining a failed decode. These five controlled loopback exchanges use disposable lab inputs; they are not historical incident traffic. Keep actual case secrets and readable derivatives restricted.
 
 Download the complete folder and keep relative paths. Required: Python3 for offline replay; Wireshark/TShark4.4 with TLS support. RSA-key decryption additionally requires a build with GnuTLS. The actual Linux4.4 build used here lacks GnuTLS; its log controls execute, while the additional RSA control was actually executed on system TShark4.2.2 with GnuTLS. See version and execution receipts. Do not mistake either for Windows execution.
 

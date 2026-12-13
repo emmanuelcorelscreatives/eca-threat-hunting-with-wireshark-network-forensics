@@ -2,17 +2,11 @@
 
 **Exercise type:** Supplemental concept practice.
 
-> No case capture exists hypothetical contact suggests questions.
->
-> We have no actual peer or packets to inspect.
+Open the worksheet on Ubuntu. Compare its three starting situations and choose the first question you could test. Keep the observation you need, a routine explanation, and the source to request in separate fields.
 
 ## Downloadable resources
 
-Save all three supplied files at these draft repository-relative paths:
-
-- `practice/choose-entry-point/setup.md`
-- `practice/choose-entry-point/worksheet.md`
-- `practice/choose-entry-point/answer-guide.md`
+Keep `setup.md`, `worksheet.md`, and `answer-guide.md` together in this lesson directory: `materials/concept-worksheets-v1/stage-04/lesson-02/`.
 
 Verified public course repository: <https://github.com/emmanuelcorelscreatives/eca-threat-hunting-with-wireshark-network-forensics>.
 

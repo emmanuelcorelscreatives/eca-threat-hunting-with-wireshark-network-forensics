@@ -1,6 +1,6 @@
 # Trace collection and outbound transfer clues
 
-This complete offline supplement practices the saved lesson with two independent synthetic observation points. It is not the unavailable staged case and does not assert that collection, an upload, SMB, TLS, or malicious intent occurred. No network traffic is sent. Use Python 3 standard library, Wireshark and TShark on your practice computer. No credentials, internet connection or production capture is required.
+On Ubuntu, inspect `internal-observation.pcap` and `edge-observation.pcap` separately. Use the supplied scenario records for clock and address mapping and keep the interval between files unobserved. The files contain authored HTTP and opaque TCP observations, not proof of collection, upload, SMB, TLS, or intent. No network access is required.
 
 The ZIP includes both generated PCAPs, separate specifications, `offline_builder.py`, fictional mapping/calibration records, worksheet, checked key, decoded CSVs and actual execution receipts. Open each PCAP separately using File → Open. Retain each filename as a source identity; never merge away the observation-point distinction.
 

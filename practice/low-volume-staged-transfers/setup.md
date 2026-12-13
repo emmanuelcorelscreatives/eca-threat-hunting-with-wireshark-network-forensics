@@ -1,6 +1,6 @@
 # Supplemental offline practice: low-volume and staged transfers
 
-This is a **separate, labelled synthetic Academy exercise**, not the historical case discussed in the unchanged lecture. The lecture supplied no case capture or case packet results. The fixture lets students establish repeated, small, asset-sourced exchanges and test a possible staging clue; it does **not** establish a local file operation, an encrypted transfer, authorization, or sensitive-data loss. Use only an authorized offline copy.
+Start with the authored `practice.pcap` offline on Ubuntu. Use it to inspect repeated small, asset-sourced exchanges and identify a possible staging clue. That file cannot show a local file operation, an encrypted transfer, authorization, or sensitive-data loss. The collected loopback exercise later in this guide has separate packets and host records.
 
 ## Packaged resources and provenance
 
@@ -8,7 +8,7 @@ Use the packaged `practice.pcap`, `offline-builder.py`, **`executed-fixture-spec
 
 The assembly reports an identical deterministic rebuild: builder SHA-256 `2e3f5f0f28b7f44cc7f0a84f8fec600ed2298db85a683619cb835c6be44ae98e`, executed-spec SHA-256 `1955a6aeecfa57ae15b1efc480b8b0e40b633f7ad38f4e7789542cf81d1f3944`, and capture SHA-256 `bf5c781e12dc5fb86b65b724464bb70e944b1eb483910fd00facad9d2004f0bd`. `capture-info.stdout.txt` independently reports the capture hash, 2,585-byte PCAP, and 34 packets. These identify *this fixture*, not a narrated-case exhibit.
 
-On an offline Linux workstation, have Python 3 and Wireshark available. The supplied read-only logs were produced with pinned **TShark 4.4.0 Linux** tools, including `capinfos`. Separate native Linux GUI evidence is now included; no Windows procedure is claimed. Record your own tool versions, workstation time zone, and any differing decode. Do not run TShark as root merely because the supplied stderr logs contain a root-user warning.
+On an offline Ubuntu workstation, have Python 3 and Wireshark available. The supplied read-only logs were produced with pinned **TShark 4.4.0 Linux** tools, including `capinfos`. Separate native Linux GUI evidence is now included; no Windows procedure is claimed. Record your own tool versions, workstation time zone, and any differing decode. Do not run TShark as root merely because the supplied stderr logs contain a root-user warning.
 
 For an optional **new** local build, preserve the packaged PCAP and write into a fresh directory. The following student shell invocation is a suggested reproduction path, **not** one of the logged commands:
 

@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 19, lesson 1.
 
-These supplemental concept exercises support this lesson. They require no case capture or invented packet results. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the worksheet on Ubuntu and define what a loss claim would mean for the asset, destination, channel, data sensitivity, and authorization. State which source could answer each question. This written exercise does not supply a transfer volume or a packet-backed loss finding.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

@@ -2,7 +2,7 @@
 
 Emmanuel Corels Academy · Stage 15, lesson 6.
 
-These supplemental concept exercises support this lesson. Use the source-aligned concept exercises now; retain the supplied conditions for optional capture, live-lab or learner-owned case work. No unavailable packet result is invented. Their fictional conditions and blank evidence fields remain clearly labelled. They supplement the lecture; they do not turn its proposed or unavailable case evidence into observed findings.
+Open the worksheet on Ubuntu and bring structure, timing, direction, and independent context together without treating them as interchangeable evidence. Record a disposition, confidence limits, and one targeted evidence request. No new packet measurements or incident findings are supplied; optional authorized packet work must cite its own sources.
 
 - [setup.md](setup.md)
 - [worksheet.md](worksheet.md)

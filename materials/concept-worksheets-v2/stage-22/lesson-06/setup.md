@@ -1,6 +1,6 @@
 # Setup: Synthetic Paper-Only Fixture
 
-**Status:** **SYNTHETIC PAPER-ONLY EXERCISE**—not a captured incident, packet finding, or software output. No Project 7 capture is supplied or implied. Do not use the unrelated DNS practice fixture.
+**Status:** **SYNTHETIC PAPER-ONLY EXERCISE**—not a captured incident, packet finding, or software output. No packet capture is embedded in this exercise. Do not use the unrelated DNS practice fixture.
 
 ## Required downloads
 
@@ -59,4 +59,4 @@ Use `setup.md` (fixture and dictionary), `worksheet.md`, and, after attempting t
 - `clock`: whether source times are comparable; guessed offsets are not measurements.
 - `evidence` and owner roles: support needed for a loss claim and actionable request.
 
-Only if the Academy later supplies the authorized original: on Windows 11 with Wireshark 4.6.0, use **File > Open**, inspect **Statistics > Capture File Properties**, confirm **View > Time Display Format**, and use **Go > Go to Packet** for supplied frames. Until then, mark verification unresolved.
+Only when reviewing a separately authorized case with an identified original: in Wireshark on Ubuntu, use **File > Open**, inspect **Statistics > Capture File Properties**, confirm **View > Time Display Format**, and use **Go > Go to Packet** for supplied frames. Until then, mark verification unresolved.

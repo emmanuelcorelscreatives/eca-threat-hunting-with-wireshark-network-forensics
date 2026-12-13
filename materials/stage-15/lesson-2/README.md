@@ -1,3 +1,3 @@
 # DNS query shape, diversity and volume
 
-Start with [setup.md](setup.md), then complete [worksheet.md](worksheet.md). Read [DATA_DICTIONARY.md](DATA_DICTIONARY.md) for input semantics and [answer-guide.md](answer-guide.md) after your attempt. The unfiltered [practice.pcap](practice.pcap) is a reproducible synthetic comparison of candidate, telemetry and content-delivery groups. No GUI execution or historical service identity is claimed.
+On Ubuntu, open `practice.pcap` in Wireshark and use [setup.md](setup.md) and [worksheet.md](worksheet.md) to compare query shape, distinct names, message counts, types, and outcomes within the same window. Read the data dictionary before using the authored candidate, telemetry, and content-delivery roles; those labels are not proof of an actual application or incident. Consult the answer guide after measuring.

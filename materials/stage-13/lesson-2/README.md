@@ -1,6 +1,6 @@
 # Threat Hunting with Wireshark Course — Stage 13, Lesson 2: Measure Inter-Arrival Timing
 
-Instructor: **EMMANUEL CORELS**. This supplemental Academy exercise does not change the lecture. The next lesson is **Interpret Jitter, Gaps and Long-Lived Sessions**.
+On Ubuntu, open `practice.pcap` in Wireshark and read scope-card.md. Build separate series for accepted TCP connection attempts and visible HTTP request starts, keeping the original frame references and exclusion reasons. Measure only comparable starts before interpreting the gaps.
 
 **Measure comparable beginnings, not nearby packets.** A TCP connection attempt and an HTTP request start are different events; requests can reuse a connection. A SYN retry is not a new attempt. Even repeated, verified gaps do not establish a process, remote instructions or command and control. Scheduled software and other ordinary explanations remain possible.
 

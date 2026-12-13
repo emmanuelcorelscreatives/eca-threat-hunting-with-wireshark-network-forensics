@@ -1,14 +1,14 @@
 # Controlled TLS session: complete supplemental Academy practice
 
-This separate Academy exercise supplies real encrypted TLS traffic and its matching disposable session key log. The saved lecture remains a no-file demonstration and does not claim these results. These files are synthetic Academy-owned teaching materials, not a historical incident or a learner's own capture.
+Open a working copy of `controlled-tls-session.pcapng` in Wireshark on Ubuntu. Compare the same session before and after selecting its supplied disposable key log, then verify the known lab request and response using their original frame references. The encrypted traffic is owned teaching material, not a historical incident.
 
-Use Wireshark 4.4 on Windows 11 (English/light theme) to follow the lecture. Actual included native screenshots were recorded on Ubuntu 24.04 with Wireshark 4.4.0; they do not certify Windows actions. TShark evidence was independently executed locally. No network connection or live capture is needed.
+Use Wireshark on Ubuntu. The retained native screenshots used Ubuntu 24.04 with Wireshark 4.4.0, and TShark checks were executed independently. Record your installed versions. The supplied files require no live capture or network connection.
 
 ## Download and restrict
 
 Download the complete lesson ZIP from the Academy lesson resources and extract into a case directory restricted to authorized lab analysts. Keep the original unchanged and create a working copy of `controlled-tls-session.pcapng`. `controlled-tls-session.keys` contains only disposable secrets generated for this public synthetic lab; it is intentionally distributed for this exercise. The filename and public distribution are not technical access controls. In real casework, use actual restricted storage and never publish real keys. Apply the same restricted handling to readable derivatives and screenshots. Do not copy secret values into the worksheet.
 
-Read `case-note.json`, check capture and key-log SHA256 using `verification.json`, and record origin and authorization. PowerShell: `Get-FileHash .\controlled-tls-session.pcapng -Algorithm SHA256`. No production secrets, private certificates or external service credentials are supplied.
+Read `case-note.json`, check capture and key-log SHA256 using `verification.json`, and record origin and authorization. On Ubuntu: `sha256sum -- controlled-tls-session.pcapng controlled-tls-session.keys`. Record digests only, never secret file contents. No production secrets, private certificates or external service credentials are supplied.
 
 ## Same-session test
 
