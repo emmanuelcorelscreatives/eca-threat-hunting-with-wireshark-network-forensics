@@ -1,5 +1,0 @@
-# Stage 5 Lesson 5: Color, Comment and Bookmark the Evidence
-
-Open a working copy of the supplied [practice pcapng](lesson5-synthetic-offline.pcapng) in Wireshark on Ubuntu. Follow [setup.md](setup.md), then use [worksheet.md](worksheet.md) to add a coloring rule, revisit a marked packet, and save a checked comment. Reopen the saved copy before comparing with [answer-guide.md](answer-guide.md). [DATA_DICTIONARY.md](DATA_DICTIONARY.md) documents the practice packets; [verification-notes.md](verification-notes.md) records the author’s checks and platform limits.
-
-Color helps notice, temporary marks help return, saved filters reuse expressions, and a checked pcapng packet comment records an observation with uncertainty. None establishes malicious intent. The complete directory also includes generation and verification programs, immutable author reference outputs, actual CLI logs and native author screenshots. These are separate from a learner's own authorized capture and cannot establish that learner task has already been completed.

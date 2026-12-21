@@ -1,0 +1,12 @@
+# SOC-ThreatHunting Priority Coloring Rules (First-Match-Wins)
+# Emmanuel Corels Academy — Threat Hunting & Network Forensics with Wireshark
+@SOC: TCP RST / Reset@tcp.flags.reset == 1@[45000,6000,9000][65535,65535,65535]
+@SOC: SYN Scan (SYN No-ACK)@tcp.flags.syn == 1 && tcp.flags.ack == 0@[58000,15000,18000][65535,65535,65535]
+@SOC: DNS NXDOMAIN Fail@dns.flags.rcode == 3@[65535,50000,12000][5000,5000,5000]
+@SOC: HTTP POST / Port 8080@http.request.method == "POST" || (http && tcp.port == 8080)@[32000,12000,52000][65535,65535,65535]
+@SOC: TLS ClientHello SNI@tls.handshake.type == 1@[8000,36000,46000][65535,65535,65535]
+@Bad TCP@tcp.analysis.flags && !tcp.analysis.window_update && !tcp.analysis.keep_alive && !tcp.analysis.keep_alive_ack@[4718,10030,11796][63479,34695,34695]
+@DNS@dns@[58000,63500,65535][4718,10030,11796]
+@HTTP@http || tcp.port == 80@[58596,65535,51143][4718,10030,11796]
+@TCP@tcp@[59345,58980,65535][4718,10030,11796]
+@UDP@udp@[56026,61166,65535][4718,10030,11796]

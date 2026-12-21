@@ -1,5 +1,0 @@
-File name:           lookalike-traffic.pcapng
-Number of packets:   30
-File size:           3400 bytes
-First packet time:   2025-01-16 12:00:00.000000
-Last packet time:    2025-01-16 12:02:01.205000

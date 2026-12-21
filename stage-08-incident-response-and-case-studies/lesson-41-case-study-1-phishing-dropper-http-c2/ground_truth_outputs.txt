@@ -1,0 +1,98 @@
+=== LAB 1: EVIDENCE INTEGRITY & CAPINFOS ===
+e1001ae0d40e6e5c5457cd5b75ee6b221397993ad3702a69aee4bc9d237ba821  lesson41_phishing_http_c2.pcapng
+File name:           lesson41_phishing_http_c2.pcapng
+Number of packets:   92
+File size:           12 kB
+Capture duration:    81.018000 seconds
+Earliest packet time: 2026-12-18 14:12:01.000000
+Latest packet time:   2026-12-18 14:13:22.018000
+
+=== LAB 1: MALFORMED CHECK ===
+Malformed frames: 0
+
+=== LAB 1: DNS TRAIL ===
+1	Dec 18, 2026 14:12:01.000000000 UTC	10.90.20.5	intranet.corp.local	
+2	Dec 18, 2026 14:12:01.018000000 UTC	10.90.20.2	intranet.corp.local	10.90.20.2
+13	Dec 18, 2026 14:12:03.500000000 UTC	10.90.20.9	updates.corp-mirror.example	
+14	Dec 18, 2026 14:12:03.518000000 UTC	10.90.20.2	updates.corp-mirror.example	192.0.2.10
+25	Dec 18, 2026 14:12:08.000000000 UTC	10.90.20.18	hr-benefits-portal.net	
+26	Dec 18, 2026 14:12:08.018000000 UTC	10.90.20.2	hr-benefits-portal.net	203.0.113.44
+37	Dec 18, 2026 14:12:09.100000000 UTC	10.90.20.18	cdn-docs-delivery.org	
+38	Dec 18, 2026 14:12:09.118000000 UTC	10.90.20.2	cdn-docs-delivery.org	198.51.100.77
+49	Dec 18, 2026 14:12:20.000000000 UTC	10.90.20.5	metrics.corp.local	
+50	Dec 18, 2026 14:12:20.018000000 UTC	10.90.20.2	metrics.corp.local	10.90.20.2
+91	Dec 18, 2026 14:13:22.000000000 UTC	10.90.20.9	portal.corp.local	
+92	Dec 18, 2026 14:13:22.018000000 UTC	10.90.20.2	portal.corp.local	10.90.20.2
+
+=== LAB 1: HTTP OVERVIEW (302 REDIRECT, REFERER, USER-AGENT) ===
+6	10.90.20.5	10.90.20.2	80	GET	/status				Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0.0.0
+8	10.90.20.2	10.90.20.5	51200		/status	200			
+18	10.90.20.9	192.0.2.10	80	GET	/healthcheck				Mozilla/5.0 (X11; Linux x86_64) Chrome/131.0.0.0
+20	192.0.2.10	10.90.20.9	52300		/healthcheck	200			
+30	10.90.20.18	203.0.113.44	80	GET	/verify?user=m.vance				Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0.0.0
+32	203.0.113.44	10.90.20.18	49812		/verify?user=m.vance	302	http://cdn-docs-delivery.org/dl/benefits_update_2026.ps1		
+42	10.90.20.18	198.51.100.77	80	GET	/dl/benefits_update_2026.ps1			http://hr-benefits-portal.net/verify?user=m.vance	Mozilla/5.0 (Windows NT 10.0; Win64; x64) Edge/131.0.0.0
+44	198.51.100.77	10.90.20.18	49815		/dl/benefits_update_2026.ps1	200			
+54	10.90.20.18	198.51.100.77	8080	POST	/api/v2/checkin				Mozilla/5.0 (Windows NT 10.0; ECA-Agent/4.1)
+56	198.51.100.77	10.90.20.18	49901		/api/v2/checkin	200			
+64	10.90.20.18	198.51.100.77	8080	POST	/api/v2/checkin				Mozilla/5.0 (Windows NT 10.0; ECA-Agent/4.1)
+66	198.51.100.77	10.90.20.18	49902		/api/v2/checkin	200			
+74	10.90.20.18	198.51.100.77	8080	POST	/api/v2/checkin				Mozilla/5.0 (Windows NT 10.0; ECA-Agent/4.1)
+76	198.51.100.77	10.90.20.18	49903		/api/v2/checkin	200			
+84	10.90.20.18	198.51.100.77	8080	POST	/api/v2/checkin				Mozilla/5.0 (Windows NT 10.0; ECA-Agent/4.1)
+86	198.51.100.77	10.90.20.18	49904		/api/v2/checkin	200			
+
+=== LAB 2: EXPORT HTTP OBJECTS ===
+total 48K
+-rw-r--r-- 1 box box 668 Dec 21 06:20 benefits_update_2026.ps1
+-rw-r--r-- 1 box box  89 Dec 21 06:20 checkin
+-rw-r--r-- 1 box box  34 Dec 21 06:20 checkin(1)
+-rw-r--r-- 1 box box  88 Dec 21 06:20 checkin(2)
+-rw-r--r-- 1 box box  46 Dec 21 06:20 checkin(3)
+-rw-r--r-- 1 box box 204 Dec 21 06:20 checkin(4)
+-rw-r--r-- 1 box box  66 Dec 21 06:20 checkin(5)
+-rw-r--r-- 1 box box 200 Dec 21 06:20 checkin(6)
+-rw-r--r-- 1 box box  38 Dec 21 06:20 checkin(7)
+-rw-r--r-- 1 box box   3 Dec 21 06:20 healthcheck
+-rw-r--r-- 1 box box  41 Dec 21 06:20 status
+-rw-r--r-- 1 box box  63 Dec 21 06:20 verify%3fuser=m.vance
+1ea433dc55dfe7480da269e8267730a887f0708e9dbbaa253d6776d8b6124c96  carved_dropper/benefits_update_2026.ps1
+
+=== LAB 2: INSPECT DROPPER SCRIPT ===
+# Synthetic Lab Dropper (Emmanuel Corels Academy - Case Study 1)
+# Benign educational artifact for Wireshark HTTP object carving
+$EncodedConfig = "eyJjMl91cmwiOiJodHRwOi8vMTk4LjUxLjEwMC43Nzo4MDgwL2FwaS92Mi9jaGVja2luIiwidXNlcl9hZ2VudCI6Ik1vemlsbGEvNS4wIChXaW5kb3dzIE5UIDEwLjA7IEVDQS1BZ2VudC80LjEpIiwic2Vzc2lvbl9pZCI6IkNTMS04ODQxIiwiYmVhY29uX2ludGVydmFsX3NlYyI6MTV9"
+$ConfigJson = [System.Text.Encoding]::UTF8.GetString([System.Convert]::FromBase64String($EncodedConfig))
+$Cfg = $ConfigJson | ConvertFrom-Json
+# Lab beacon loop targeting $Cfg.c2_url with $Cfg.user_agent and X-Session-ID: $Cfg.session_id
+Write-Output "ECA Lab Dropper Config Loaded: $($Cfg.session_id)"
+
+=== LAB 2: DECODE EMBEDDED BASE64 C2 CONFIG ===
+{"c2_url":"http://198.51.100.77:8080/api/v2/checkin","user_agent":"Mozilla/5.0 (Windows NT 10.0; ECA-Agent/4.1)","session_id":"CS1-8841","beacon_interval_sec":15}
+
+=== LAB 3: RUN decode_http_c2.py ===
+=== HTTP C2 Takeover Reconstruction (CS1-8841) ===
+
+[Stream 4 | Frame 54 | Dec 18, 2026 14:12:30.030000000 UTC | Delta: baseline]
+  Victim -> C2 (10.90.20.18 -> 198.51.100.77:8080) | Stage: init
+  Victim Output : (initial check-in)
+  C2 Task #1    : whoami
+
+[Stream 5 | Frame 64 | Dec 18, 2026 14:12:45.130000000 UTC | Delta: +15.100s]
+  Victim -> C2 (10.90.20.18 -> 198.51.100.77:8080) | Stage: result
+  Victim Output : corp\m.vance
+  C2 Task #2    : ipconfig /all
+
+[Stream 6 | Frame 74 | Dec 18, 2026 14:13:00.030000000 UTC | Delta: +14.900s]
+  Victim -> C2 (10.90.20.18 -> 198.51.100.77:8080) | Stage: result
+  Victim Output : Host Name: WKSTN-MVANCE | IPv4 Address: 10.90.20.18 | Subnet Mask: 255.255.255.0 | DNS Server: 10.90.20.2
+  C2 Task #3    : dir C:\Users\m.vance\Documents
+
+[Stream 7 | Frame 84 | Dec 18, 2026 14:13:15.230000000 UTC | Delta: +15.200s]
+  Victim -> C2 (10.90.20.18 -> 198.51.100.77:8080) | Stage: result
+  Victim Output : Q4_Payroll_Export.xlsx (48120 bytes) | HR_Benefits_Roster.csv (19440 bytes) | STATUS: ECA-CS1-EXFIL-OK
+  C2 Task #4    : sleep 300
+
+=== Beacon Timing Summary ===
+Beacons: 4 | Intervals: [15.1, 14.9, 15.2]s | Mean: 15.067s
+Saved full IOC & transcript report -> cs1_iocs_and_transcript.json

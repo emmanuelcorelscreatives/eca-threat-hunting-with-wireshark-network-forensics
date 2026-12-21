@@ -1,0 +1,57 @@
+=== GROUND TRUTH: PCAP INVENTORY & MALFORMED CHECK ===
+captures/branch_office_01.pcapng   packets=104  malformed=0  bytes=12200
+captures/dmz_web_03.pcapng         packets= 88  malformed=0  bytes=10756
+captures/finance_vlan_02.pcapng    packets=106  malformed=0  bytes=12240
+
+=== LAB 1: tshark_stream_hunter.py ===
+=== TSHARK STREAM HUNTER: captures/finance_vlan_02.pcapng ===
+Frames scanned: 106 | Total IOC hits: 48 | Elapsed: 0.159s
+FRAME  SEVERITY  TYPE      MATCHED_IOC                 SRC -> DST                       MITRE
+--------------------------------------------------------------------------------------------------
+   61  CRITICAL  DNS       update-cdn-auth.xyz         10.70.10.24 -> 10.70.0.53        T1071.004
+   63  CRITICAL  DNS       update-cdn-auth.xyz         10.70.10.24 -> 10.70.0.53        T1071.004
+   65  CRITICAL  DNS       update-cdn-auth.xyz         10.70.10.24 -> 10.70.0.53        T1071.004
+   70  CRITICAL  HTTP_UA   CobaltBeacon/4.9            10.70.10.24 -> 198.51.100.214    T1071.001
+   78  CRITICAL  HTTP_UA   CobaltBeacon/4.9            10.70.10.24 -> 198.51.100.214    T1071.001
+   86  CRITICAL  HTTP_UA   CobaltBeacon/4.9            10.70.10.24 -> 198.51.100.214    T1071.001
+   94  CRITICAL  TLS_SNI   vault-sync-drop.top         10.70.10.24 -> 198.51.100.214    T1573.002
+  102  CRITICAL  TLS_SNI   vault-sync-drop.top         10.70.10.24 -> 198.51.100.214    T1573.002
+--------------------------------------------------------------------------------------------------
+Hit breakdown by IOC type: DNS=3, HTTP_UA=3, IP=40, TLS_SNI=2
+
+=== LAB 2: pyshark_deep_inspect.py ===
+=== PYSHARK DEEP INSPECTOR: captures/dmz_web_03.pcapng ===
+Filtered packets inspected: 14 | Alerts: 7 | Elapsed: 0.318s
+FRAME  SEVERITY  TYPE      EVIDENCE                        SRC -> DST                       MITRE
+------------------------------------------------------------------------------------------------------
+   56  HIGH      HTTP_UA   GET sqlmap/1.8                  203.0.113.188 -> 10.70.50.10     T1190
+   64  HIGH      HTTP_UA   GET sqlmap/1.8                  203.0.113.188 -> 10.70.50.10     T1190
+   72  HIGH      HTTP_UA   GET sqlmap/1.8                  203.0.113.188 -> 10.70.50.10     T1190
+   72  CRITICAL  HTTP_URI  GET /cgi-bin/.%2e/etc/passwd    203.0.113.188 -> 10.70.50.10     T1190
+   80  CRITICAL  HTTP_URI  GET /cgi-bin/.%2e/etc/passwd    203.0.113.188 -> 10.70.50.10     T1190
+   85  CRITICAL  DNS_QRY   c2.shadow-relay.net             10.70.50.10 -> 10.70.0.53        T1071.004
+   87  CRITICAL  DNS_QRY   c2.shadow-relay.net             10.70.50.10 -> 10.70.0.53        T1071.004
+
+=== LAB 3: batch_ioc_scanner.py ===
+=== SOC BATCH IOC TRIAGE (ECA-SOC-2026-Q4) ===
+Captures: 3 | Total Frames: 298 | Total Hits: 87 | Elapsed: 0.453s
+CAPTURE                   STATUS    FRAMES  HITS  CRIT  HIGH  MITRE TECHNIQUES
+----------------------------------------------------------------------------------------
+finance_vlan_02.pcapng    CRITICAL     106    48    48     0  T1071.001, T1071.004, T1573.002
+dmz_web_03.pcapng         CRITICAL      88    39     4    35  T1071.004, T1190
+branch_office_01.pcapng   CLEAN        104     0     0     0  None
+----------------------------------------------------------------------------------------
+  [finance_vlan_02.pcapng] Unique IOCs (4): DNS:update-cdn-auth.xyz, HTTP_UA:CobaltBeacon/4.9, IP:198.51.100.214, TLS_SNI:vault-sync-drop.top
+  [dmz_web_03.pcapng] Unique IOCs (4): DNS:c2.shadow-relay.net, HTTP_UA:sqlmap/1.8, HTTP_URI:/cgi-bin/.%2e/etc/passwd, IP:203.0.113.188
+  [branch_office_01.pcapng] CLEAN - 0 false positives
+Saved JSON report -> soc_triage_report.json
+
+=== LAB 3: soc_triage_report.json summary ===
+{
+  "watchlist": "ECA-SOC-2026-Q4",
+  "captures_scanned": 3,
+  "total_frames": 298,
+  "total_hits": 87,
+  "elapsed_seconds": 0.453
+}
+Triage counts: [('finance_vlan_02.pcapng', 'CRITICAL', 48, 48, 0, ['T1071.001', 'T1071.004', 'T1573.002']), ('dmz_web_03.pcapng', 'CRITICAL', 39, 4, 35, ['T1071.004', 'T1190']), ('branch_office_01.pcapng', 'CLEAN', 0, 0, 0, [])]

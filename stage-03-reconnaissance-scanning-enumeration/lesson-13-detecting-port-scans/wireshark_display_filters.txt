@@ -1,0 +1,28 @@
+# Lesson 13: Port Scan Detection — Wireshark Display Filters
+# Instructor: Emmanuel Corels | Emmanuel Corels Academy
+
+# TCP SYN fan-out (brand-new connection attempts)
+tcp.flags.syn == 1 && tcp.flags.ack == 0
+
+# Open ports responding SYN-ACK to scanner
+tcp.flags == 0x012 && ip.dst == 192.168.50.99
+
+# Bare RST (0x004) half-open teardown vs RST-ACK (0x014) closed ports
+tcp.flags.reset == 1
+
+# TCP Connect scan (-sT) zero-payload ACKs & teardowns
+ip.addr == 192.168.50.101 && (tcp.flags == 0x012 || tcp.flags == 0x010 || tcp.flags == 0x014)
+
+# Combined RFC 793 Stealth Flag Scan sweep (FIN, Xmas, NULL)
+tcp.flags == 0x001 || tcp.flags == 0x029 || tcp.flags == 0x000
+
+# Individual stealth flag filters
+tcp.flags == 0x001    # FIN scan (-sF)
+tcp.flags == 0x029    # Xmas scan (-sX: FIN + PSH + URG)
+tcp.flags == 0x000    # NULL scan (-sN: zero flags)
+
+# UDP scan probes (excluding ICMP error packets)
+udp && ip.src == 192.168.50.99 && !icmp
+
+# UDP closed-port ICMP Type 3 Code 3 (Port Unreachable)
+icmp.type == 3 && icmp.code == 3

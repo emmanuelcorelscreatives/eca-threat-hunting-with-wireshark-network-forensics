@@ -1,0 +1,231 @@
+{
+  "incident_id": "ECA-IR-2026-044",
+  "evidence": {
+    "pcap": "lesson44_capstone_enterprise_breach.pcapng",
+    "bytes": 16760,
+    "packets": 130,
+    "sha256": "d59bddab81ac0283017af3be5b47501874c60675729ba85a6fa1d6b169eadecd"
+  },
+  "patient_zero": "10.60.15.44 (EXEC-WKS-44)",
+  "crown_jewel_impacted": "10.60.30.50 (FIN-SRV-50.acme.local)",
+  "events_count": 19,
+  "carved_artifacts": [
+    {
+      "file": "exec_q4_bundle.tar.gz",
+      "bytes": 681,
+      "sha256": "aca23c2be531a44fb2e3122dba329be84ed997b6e1beb2aae2434b3dd38d3f88"
+    },
+    {
+      "file": "q4_invoice_loader.ps1",
+      "bytes": 312,
+      "sha256": "733619e961bbc2d28725c8abb93bb0d7ce3cfbbbc1dfce6411895343209efaf8"
+    }
+  ],
+  "iocs": {
+    "ips": [
+      "198.51.100.210",
+      "203.0.113.140"
+    ],
+    "domains": [
+      "db-srv-52.acme.local",
+      "dc01.acme.local",
+      "docs-invoice-portal.example",
+      "fin-srv-50.acme.local",
+      "hr-srv-51.acme.local",
+      "telemetry-sync.edge-cdn.example"
+    ],
+    "urls": [
+      "http://docs-invoice-portal.example/dl/q4_invoice_loader.ps1",
+      "http://telemetry-sync.edge-cdn.example:8080/api/v1/checkin?id=EXEC-WKS-44&seq=1",
+      "http://telemetry-sync.edge-cdn.example:8080/api/v1/checkin?id=EXEC-WKS-44&seq=2",
+      "http://telemetry-sync.edge-cdn.example:8080/api/v1/checkin?id=EXEC-WKS-44&seq=3",
+      "http://telemetry-sync.edge-cdn.example:8080/v2/backup/exec_q4_bundle.tar.gz"
+    ],
+    "smb_shares": [
+      "\\\\\\\\10.60.30.50\\\\ADMIN$",
+      "\\\\\\\\10.60.30.50\\\\Exec_Reports"
+    ],
+    "smb_files": [
+      "M_and_A_Targets_2027.txt",
+      "Q4_Board_Financials.csv",
+      "win_audit_svc.exe"
+    ],
+    "hashes": {
+      "exec_q4_bundle.tar.gz": "aca23c2be531a44fb2e3122dba329be84ed997b6e1beb2aae2434b3dd38d3f88",
+      "q4_invoice_loader.ps1": "733619e961bbc2d28725c8abb93bb0d7ce3cfbbbc1dfce6411895343209efaf8"
+    }
+  },
+  "timeline": [
+    {
+      "frame": 13,
+      "t_rel": 7.5,
+      "stage": "Initial Access / C2",
+      "mitre": "T1071.004",
+      "src": "10.60.15.44",
+      "detail": "DNS query docs-invoice-portal.example"
+    },
+    {
+      "frame": 18,
+      "t_rel": 8.53,
+      "stage": "Initial Access (Dropper)",
+      "mitre": "T1105",
+      "src": "10.60.15.44",
+      "dst": "203.0.113.140:80",
+      "detail": "GET docs-invoice-portal.example/dl/q4_invoice_loader.ps1"
+    },
+    {
+      "frame": 25,
+      "t_rel": 19.5,
+      "stage": "Initial Access / C2",
+      "mitre": "T1071.004",
+      "src": "10.60.15.44",
+      "detail": "DNS query telemetry-sync.edge-cdn.example"
+    },
+    {
+      "frame": 30,
+      "t_rel": 20.53,
+      "stage": "Command & Control (Beacon)",
+      "mitre": "T1071.001",
+      "src": "10.60.15.44",
+      "dst": "198.51.100.210:8080",
+      "detail": "GET telemetry-sync.edge-cdn.example:8080/api/v1/checkin?id=EXEC-WKS-44&seq=1"
+    },
+    {
+      "frame": 40,
+      "t_rel": 35.53,
+      "stage": "Command & Control (Beacon)",
+      "mitre": "T1071.001",
+      "src": "10.60.15.44",
+      "dst": "198.51.100.210:8080",
+      "detail": "GET telemetry-sync.edge-cdn.example:8080/api/v1/checkin?id=EXEC-WKS-44&seq=2"
+    },
+    {
+      "frame": 50,
+      "t_rel": 50.53,
+      "stage": "Command & Control (Beacon)",
+      "mitre": "T1071.001",
+      "src": "10.60.15.44",
+      "dst": "198.51.100.210:8080",
+      "detail": "GET telemetry-sync.edge-cdn.example:8080/api/v1/checkin?id=EXEC-WKS-44&seq=3"
+    },
+    {
+      "frame": 57,
+      "t_rel": 57.5,
+      "stage": "Internal Recon",
+      "mitre": "T1018",
+      "src": "10.60.15.44",
+      "detail": "DNS query dc01.acme.local"
+    },
+    {
+      "frame": 59,
+      "t_rel": 59.0,
+      "stage": "Internal Recon",
+      "mitre": "T1018",
+      "src": "10.60.15.44",
+      "detail": "DNS query fin-srv-50.acme.local"
+    },
+    {
+      "frame": 61,
+      "t_rel": 60.5,
+      "stage": "Internal Recon",
+      "mitre": "T1018",
+      "src": "10.60.15.44",
+      "detail": "DNS query hr-srv-51.acme.local"
+    },
+    {
+      "frame": 63,
+      "t_rel": 62.0,
+      "stage": "Internal Recon",
+      "mitre": "T1018",
+      "src": "10.60.15.44",
+      "detail": "DNS query db-srv-52.acme.local"
+    },
+    {
+      "frame": 78,
+      "t_rel": 68.511,
+      "stage": "Internal Port Sweep (RST-ACK)",
+      "mitre": "T1046",
+      "src": "10.60.15.44",
+      "dst": "10.60.30.51:445",
+      "detail": "Closed port probe rejected by 10.60.30.51:445"
+    },
+    {
+      "frame": 80,
+      "t_rel": 70.011,
+      "stage": "Internal Port Sweep (RST-ACK)",
+      "mitre": "T1046",
+      "src": "10.60.15.44",
+      "dst": "10.60.30.52:445",
+      "detail": "Closed port probe rejected by 10.60.30.52:445"
+    },
+    {
+      "frame": 82,
+      "t_rel": 71.511,
+      "stage": "Internal Port Sweep (RST-ACK)",
+      "mitre": "T1046",
+      "src": "10.60.15.44",
+      "dst": "10.60.30.52:3389",
+      "detail": "Closed port probe rejected by 10.60.30.52:3389"
+    },
+    {
+      "frame": 90,
+      "t_rel": 77.948,
+      "stage": "Lateral Movement (SMB2 Share)",
+      "mitre": "T1021.002",
+      "src": "10.60.15.44",
+      "dst": "10.60.30.50",
+      "detail": "SMB2 Tree Connect \\\\\\\\10.60.30.50\\\\ADMIN$"
+    },
+    {
+      "frame": 94,
+      "t_rel": 78.366,
+      "stage": "Remote Service Staging",
+      "mitre": "T1569.002",
+      "src": "10.60.15.44",
+      "dst": "10.60.30.50",
+      "detail": "SMB2 Create win_audit_svc.exe"
+    },
+    {
+      "frame": 102,
+      "t_rel": 79.702,
+      "stage": "Lateral Movement (SMB2 Share)",
+      "mitre": "T1021.002",
+      "src": "10.60.15.44",
+      "dst": "10.60.30.50",
+      "detail": "SMB2 Tree Connect \\\\\\\\10.60.30.50\\\\Exec_Reports"
+    },
+    {
+      "frame": 106,
+      "t_rel": 80.17,
+      "stage": "Data Collection",
+      "mitre": "T1039",
+      "src": "10.60.15.44",
+      "dst": "10.60.30.50",
+      "detail": "SMB2 Create Q4_Board_Financials.csv"
+    },
+    {
+      "frame": 110,
+      "t_rel": 80.638,
+      "stage": "Data Collection",
+      "mitre": "T1039",
+      "src": "10.60.15.44",
+      "dst": "10.60.30.50",
+      "detail": "SMB2 Create M_and_A_Targets_2027.txt"
+    },
+    {
+      "frame": 124,
+      "t_rel": 99.53,
+      "stage": "Exfiltration Over Web",
+      "mitre": "T1041",
+      "src": "10.60.15.44",
+      "dst": "198.51.100.210:8080",
+      "detail": "POST telemetry-sync.edge-cdn.example:8080/v2/backup/exec_q4_bundle.tar.gz"
+    }
+  ],
+  "containment_actions": [
+    "Isolate patient zero workstation 10.60.15.44 (EXEC-WKS-44) via EDR immediately.",
+    "Block external dropper 203.0.113.140 and C2/exfil server 198.51.100.210 at perimeter firewall and DNS.",
+    "Reset compromised privileged credentials and inspect FIN-SRV-50 (10.60.30.50) ADMIN$ for win_audit_svc.exe.",
+    "Preserve PCAP and carved artifacts under SHA-256 chain of custody for legal and executive breach notification."
+  ]
+}

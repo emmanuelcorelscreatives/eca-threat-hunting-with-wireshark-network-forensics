@@ -1,0 +1,139 @@
+{
+  "case_study": "Case Study 3 - Ransomware Precursor Hunt",
+  "pcap": "lesson43_ransomware_precursor.pcapng",
+  "patient_zero": "10.40.10.22",
+  "total_precursor_events": 16,
+  "containment_verdict": "CONTAIN_BEFORE_ENCRYPTION: Isolate 10.40.10.22, block 198.51.100.77, quarantine svc_stage.exe on 10.40.20.11",
+  "timeline": [
+    {
+      "stage": "1_INTERNAL_RECON",
+      "frame": 13,
+      "utc_time": "Dec 21, 2026 09:00:12 UTC",
+      "src": "10.40.10.22",
+      "indicator": "DNS lookup dc01.corp.local"
+    },
+    {
+      "stage": "1_INTERNAL_RECON",
+      "frame": 15,
+      "utc_time": "Dec 21, 2026 09:00:13 UTC",
+      "src": "10.40.10.22",
+      "indicator": "DNS lookup fs01.corp.local"
+    },
+    {
+      "stage": "1_INTERNAL_RECON",
+      "frame": 17,
+      "utc_time": "Dec 21, 2026 09:00:14 UTC",
+      "src": "10.40.10.22",
+      "indicator": "DNS lookup fs02.corp.local"
+    },
+    {
+      "stage": "1_INTERNAL_RECON",
+      "frame": 19,
+      "utc_time": "Dec 21, 2026 09:00:16 UTC",
+      "src": "10.40.10.22",
+      "indicator": "DNS lookup bkup01.corp.local"
+    },
+    {
+      "stage": "1_INTERNAL_RECON",
+      "frame": 21,
+      "utc_time": "Dec 21, 2026 09:00:18 UTC",
+      "src": "10.40.10.22",
+      "dst": "10.40.1.10",
+      "port": 389,
+      "indicator": "TCP SYN probe to 10.40.1.10:389"
+    },
+    {
+      "stage": "1_INTERNAL_RECON",
+      "frame": 27,
+      "utc_time": "Dec 21, 2026 09:00:20 UTC",
+      "src": "10.40.10.22",
+      "dst": "10.40.1.10",
+      "port": 88,
+      "indicator": "TCP SYN probe to 10.40.1.10:88"
+    },
+    {
+      "stage": "1_INTERNAL_RECON",
+      "frame": 33,
+      "utc_time": "Dec 21, 2026 09:00:23 UTC",
+      "src": "10.40.10.22",
+      "dst": "10.40.20.15",
+      "port": 445,
+      "indicator": "TCP SYN probe to 10.40.20.15:445"
+    },
+    {
+      "stage": "1_INTERNAL_RECON",
+      "frame": 35,
+      "utc_time": "Dec 21, 2026 09:00:23 UTC",
+      "src": "10.40.10.22",
+      "dst": "10.40.20.18",
+      "port": 445,
+      "indicator": "TCP SYN probe to 10.40.20.18:445"
+    },
+    {
+      "stage": "1_INTERNAL_RECON",
+      "frame": 37,
+      "utc_time": "Dec 21, 2026 09:00:24 UTC",
+      "src": "10.40.10.22",
+      "dst": "10.40.20.11",
+      "port": 445,
+      "indicator": "TCP SYN probe to 10.40.20.11:445"
+    },
+    {
+      "stage": "1_INTERNAL_RECON",
+      "frame": 43,
+      "utc_time": "Dec 21, 2026 09:00:25 UTC",
+      "src": "10.40.10.22",
+      "dst": "10.40.20.12",
+      "port": 445,
+      "indicator": "TCP SYN probe to 10.40.20.12:445"
+    },
+    {
+      "stage": "2_SMB_LATERAL_MOVEMENT",
+      "frame": 56,
+      "utc_time": "Dec 21, 2026 09:00:34 UTC",
+      "src": "10.40.10.22",
+      "dst": "10.40.20.11",
+      "indicator": "SMB2 TreeConnect \\\\10.40.20.11\\ADMIN$"
+    },
+    {
+      "stage": "2_SMB_LATERAL_MOVEMENT",
+      "frame": 60,
+      "utc_time": "Dec 21, 2026 09:00:35 UTC",
+      "src": "10.40.10.22",
+      "dst": "10.40.20.11",
+      "indicator": "SMB2 Create/Open \\\\10.40.20.11\\ADMIN$\\svc_stage.exe"
+    },
+    {
+      "stage": "2_SMB_LATERAL_MOVEMENT",
+      "frame": 78,
+      "utc_time": "Dec 21, 2026 09:00:46 UTC",
+      "src": "10.40.10.22",
+      "dst": "10.40.20.12",
+      "indicator": "SMB2 TreeConnect \\\\10.40.20.12\\Finance_Vault"
+    },
+    {
+      "stage": "2_SMB_LATERAL_MOVEMENT",
+      "frame": 82,
+      "utc_time": "Dec 21, 2026 09:00:47 UTC",
+      "src": "10.40.10.22",
+      "dst": "10.40.20.12",
+      "indicator": "SMB2 Create/Open \\\\10.40.20.12\\Finance_Vault\\Q4_Board_Financials.xlsx"
+    },
+    {
+      "stage": "2_SMB_LATERAL_MOVEMENT",
+      "frame": 86,
+      "utc_time": "Dec 21, 2026 09:00:48 UTC",
+      "src": "10.40.10.22",
+      "dst": "10.40.20.12",
+      "indicator": "SMB2 Create/Open \\\\10.40.20.12\\Finance_Vault\\Payroll_2026_Master.csv"
+    },
+    {
+      "stage": "3_STAGED_EXFILTRATION",
+      "frame": 103,
+      "utc_time": "Dec 21, 2026 09:01:10 UTC",
+      "src": "10.40.10.22",
+      "dst": "198.51.100.77:8080",
+      "indicator": "HTTP POST /sync/upload/finance_q4_archive.tar.gz (1637 bytes)"
+    }
+  ]
+}

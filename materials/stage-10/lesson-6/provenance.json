@@ -1,7 +1,0 @@
-{
-  "captureKind": "Actual owned loopback collection of synthetic TLS 1.3 traffic",
-  "mockEndpoint": true,
-  "earlierDraft": "Proposed network namespaces replaced with loopback; no namespace/route changes required",
-  "nativeGuiExecution": false,
-  "sourceLectureModified": false
-}

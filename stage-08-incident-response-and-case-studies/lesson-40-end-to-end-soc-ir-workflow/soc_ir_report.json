@@ -1,0 +1,180 @@
+{
+  "incident_id": "ECA-IR-2026-040",
+  "severity": "HIGH",
+  "status": "Contained - Ready for Eradication",
+  "chain_of_custody": {
+    "raw_capture": {
+      "file": "lesson40_soc_ir_incident.pcapng",
+      "size_bytes": 14408,
+      "sha256": "9323b5c05ee552c4841a97fb2dbe6966cf41363d19118b5f8640731cdd639914"
+    },
+    "sliced_evidence": {
+      "file": "ir_evidence_10_80_10_42.pcapng",
+      "size_bytes": 8744,
+      "sha256": "01361d6325c7b61c782a7e4b4d3282f3c24eb6cedce1e85de243b184ff1d2be3"
+    }
+  },
+  "timeline_event_count": 7,
+  "timeline": [
+    {
+      "frame": 2,
+      "timestamp_utc": "2026-12-21 09:14:12",
+      "src_ip": "10.80.10.53",
+      "dst_ip": "10.80.10.42",
+      "tactic": "Initial Access",
+      "technique": "T1189",
+      "summary": "DNS lookup cdn-updates-sync.com -> 198.51.100.88",
+      "uri": null,
+      "domain": "cdn-updates-sync.com"
+    },
+    {
+      "frame": 6,
+      "timestamp_utc": "2026-12-21 09:14:13",
+      "src_ip": "10.80.10.42",
+      "dst_ip": "198.51.100.88",
+      "tactic": "Initial Access",
+      "technique": "T1105",
+      "summary": "HTTP GET http://cdn-updates-sync.com/updates/invoice_viewer.ps1 (stager download)",
+      "uri": "/updates/invoice_viewer.ps1",
+      "domain": null
+    },
+    {
+      "frame": 16,
+      "timestamp_utc": "2026-12-21 09:14:48",
+      "src_ip": "10.80.10.42",
+      "dst_ip": "10.80.10.15",
+      "tactic": "Collection",
+      "technique": "T1005",
+      "summary": "HTTP GET http://10.80.10.15:8080/finance/q4_ledger.csv (internal finance ledger)",
+      "uri": "/finance/q4_ledger.csv",
+      "domain": null
+    },
+    {
+      "frame": 26,
+      "timestamp_utc": "2026-12-21 09:15:30",
+      "src_ip": "10.80.10.42",
+      "dst_ip": "198.51.100.88",
+      "tactic": "Command & Control",
+      "technique": "T1071.001",
+      "summary": "HTTP POST http://198.51.100.88:8080/api/v1/telemetry (periodic C2 beacon)",
+      "uri": "/api/v1/telemetry",
+      "domain": null
+    },
+    {
+      "frame": 36,
+      "timestamp_utc": "2026-12-21 09:16:00",
+      "src_ip": "10.80.10.42",
+      "dst_ip": "198.51.100.88",
+      "tactic": "Command & Control",
+      "technique": "T1071.001",
+      "summary": "HTTP POST http://198.51.100.88:8080/api/v1/telemetry (periodic C2 beacon)",
+      "uri": "/api/v1/telemetry",
+      "domain": null
+    },
+    {
+      "frame": 46,
+      "timestamp_utc": "2026-12-21 09:16:30",
+      "src_ip": "10.80.10.42",
+      "dst_ip": "198.51.100.88",
+      "tactic": "Command & Control",
+      "technique": "T1071.001",
+      "summary": "HTTP POST http://198.51.100.88:8080/api/v1/telemetry (periodic C2 beacon)",
+      "uri": "/api/v1/telemetry",
+      "domain": null
+    },
+    {
+      "frame": 56,
+      "timestamp_utc": "2026-12-21 09:17:15",
+      "src_ip": "10.80.10.42",
+      "dst_ip": "198.51.100.88",
+      "tactic": "Exfiltration",
+      "technique": "T1041",
+      "summary": "HTTP POST http://198.51.100.88:8080/api/v1/upload (staged data exfiltration)",
+      "uri": "/api/v1/upload",
+      "domain": null
+    }
+  ],
+  "carved_artifacts": [
+    {
+      "filename": "invoice_viewer.ps1",
+      "size_bytes": 324,
+      "sha256": "795ef9bf1f04b21d9e1a51a090ce3287c01b62d2a3847f83a61d91285d9bd02c"
+    },
+    {
+      "filename": "q4_ledger.csv",
+      "size_bytes": 398,
+      "sha256": "716160e0a71e74f43eff6a25b4b3044a4826bfa49fdf91881f5478530eff6919"
+    },
+    {
+      "filename": "telemetry",
+      "size_bytes": 95,
+      "sha256": "d518702afccd3d33d0c095d891240b5144bf5294b1443b69831a23bf53bc1f00"
+    },
+    {
+      "filename": "telemetry(1)",
+      "size_bytes": 27,
+      "sha256": "179ba3d61b14c6046e28720775073d029031e1b31f24a90d7bba0d600e5f43dd"
+    },
+    {
+      "filename": "telemetry(2)",
+      "size_bytes": 95,
+      "sha256": "c1589f604ee6d2b98a5f98a1c51a660083da1b0f8807e771dc1078622ca2e66f"
+    },
+    {
+      "filename": "telemetry(3)",
+      "size_bytes": 27,
+      "sha256": "25de977e09d7102ff68e8cbb77febfe5268b4dffa982c61653d89498fcbab1c6"
+    },
+    {
+      "filename": "telemetry(4)",
+      "size_bytes": 95,
+      "sha256": "4178b3f4ccf8c1d21078836f433750651c3652345511220336ae415326a40c8b"
+    },
+    {
+      "filename": "telemetry(5)",
+      "size_bytes": 27,
+      "sha256": "29605bbcd5681ab7ace931815d829f11c1b97803e81cc0b9a43d0c3c5b4893db"
+    },
+    {
+      "filename": "upload",
+      "size_bytes": 398,
+      "sha256": "716160e0a71e74f43eff6a25b4b3044a4826bfa49fdf91881f5478530eff6919"
+    },
+    {
+      "filename": "upload(1)",
+      "size_bytes": 57,
+      "sha256": "a4f20506da2feffbf1cce71b2bf69cfca5b75105e419c0106fb09c20c70d5f09"
+    }
+  ],
+  "iocs": {
+    "compromised_host": {
+      "ip": "10.80.10.42",
+      "hostname": "FIN-WKSTN-04"
+    },
+    "internal_data_source": "10.80.10.15:8080",
+    "c2_ips": [
+      "198.51.100.88"
+    ],
+    "c2_domains": [
+      "cdn-updates-sync.com"
+    ],
+    "malicious_uris": [
+      "/api/v1/telemetry",
+      "/api/v1/upload",
+      "/finance/q4_ledger.csv",
+      "/updates/invoice_viewer.ps1"
+    ],
+    "artifact_sha256": {
+      "invoice_viewer.ps1": "795ef9bf1f04b21d9e1a51a090ce3287c01b62d2a3847f83a61d91285d9bd02c",
+      "q4_ledger.csv": "716160e0a71e74f43eff6a25b4b3044a4826bfa49fdf91881f5478530eff6919",
+      "telemetry": "d518702afccd3d33d0c095d891240b5144bf5294b1443b69831a23bf53bc1f00",
+      "telemetry(1)": "179ba3d61b14c6046e28720775073d029031e1b31f24a90d7bba0d600e5f43dd",
+      "telemetry(2)": "c1589f604ee6d2b98a5f98a1c51a660083da1b0f8807e771dc1078622ca2e66f",
+      "telemetry(3)": "25de977e09d7102ff68e8cbb77febfe5268b4dffa982c61653d89498fcbab1c6",
+      "telemetry(4)": "4178b3f4ccf8c1d21078836f433750651c3652345511220336ae415326a40c8b",
+      "telemetry(5)": "29605bbcd5681ab7ace931815d829f11c1b97803e81cc0b9a43d0c3c5b4893db",
+      "upload": "716160e0a71e74f43eff6a25b4b3044a4826bfa49fdf91881f5478530eff6919",
+      "upload(1)": "a4f20506da2feffbf1cce71b2bf69cfca5b75105e419c0106fb09c20c70d5f09"
+    }
+  }
+}

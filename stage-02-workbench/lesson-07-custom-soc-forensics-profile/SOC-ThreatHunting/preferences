@@ -1,0 +1,19 @@
+# SOC-ThreatHunting Configuration Profile for Wireshark 4.x
+# Emmanuel Corels Academy — Threat Hunting & Network Forensics with Wireshark
+
+gui.column.format:
+	"No.", "%m",
+	"UTC Time", "%Aut",
+	"Delta", "%Gt",
+	"Source", "%s",
+	"Src Port", "%uS",
+	"Destination", "%d",
+	"Dst Port", "%uD",
+	"Protocol", "%p",
+	"Length", "%L",
+	"Host/SNI/DNS", "%Cus:http.host || tls.handshake.extensions_server_name || dns.qry.name:0:R",
+	"Info", "%i"
+
+gui.qt.font_name: DejaVu Sans Mono,14,-1,5,50,0,0,0,0,0
+gui.layout_type: 1
+gui.packet_list_show_related: TRUE

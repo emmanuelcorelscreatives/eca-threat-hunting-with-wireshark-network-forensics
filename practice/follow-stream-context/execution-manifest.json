@@ -1,5 +1,0 @@
-{
-  "title": "Threat Hunting with Wireshark Course - Stage 6 : Lesson 3 — Follow Streams Without Losing Context",
-  "scriptSha256": "ca92abd62a9d939f17f606d8f028a61e82dec6f66fee0b6118174e30c68a4164",
-  "scope": "Complete synthetic supplementary TCP/UDP Follow Stream kit; actual Linux native execution; not historical narrated case"
-}

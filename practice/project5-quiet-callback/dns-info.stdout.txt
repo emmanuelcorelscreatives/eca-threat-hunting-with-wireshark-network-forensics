@@ -1,5 +1,0 @@
-File name:           dns.pcap
-Number of packets:   12
-Capture duration:    900.020000 seconds
-First packet time:   2025-01-16 12:00:00.000000
-Last packet time:    2025-01-16 12:15:00.020000

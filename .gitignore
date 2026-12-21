@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Generated lab artifacts
+carved_*/
+*.zip
+*.tmp
+*.bak
+
+# Large media (lesson resources ship captures and text only)
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.wav
+*.mp3
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+198.51.100.88
+203.0.113.66
+beacon-sync.evil-telemetry.example
+c2-vault.shadow-ops.example
+PowerShell-Dropper/1.4
+198.51.100.201
+dropper-cdn.bad-actor.example

@@ -1,3 +1,0 @@
-# Scope the Response Without Overreaching — complete practice kit
-
-On Ubuntu, open the separate Observation A and B PCAPNG files in Wireshark. Use the [worksheet](worksheet.md) to classify systems by corroborated activity, unresolved contact, or coverage gaps. Start with [setup](setup.md), then compare the [worked key](answer-guide.md). The packets have no application payload; the fourteen supporting records are authored scenario data, not real identity or compromise evidence.

@@ -1,3 +1,0 @@
-# Use timing and direction to strengthen the case
-
-Open `practice.pcap` in Wireshark on Ubuntu. Use the worksheet and dns-exchange-worksheet.csv to compare request and response directions, timing, and selected candidate strings. Keep `host-events.csv` separate as authored scenario context, not collected endpoint telemetry. Compare your measurements with the answer guide and verified-results.json after completing the exercise.

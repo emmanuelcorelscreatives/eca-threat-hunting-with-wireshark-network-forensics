@@ -1,3 +1,0 @@
-Running as user "root" and group "root". This could be dangerous.
- ** (tshark:1568945) 06:58:43.305401 [Epan WARNING] epan/prefs.c:4972 -- read_prefs_file(): No such preference "gui.colorize_frame" at line 2 of
-preferences (save preferences to remove this warning)

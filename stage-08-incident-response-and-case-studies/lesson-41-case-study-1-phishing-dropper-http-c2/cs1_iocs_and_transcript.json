@@ -1,0 +1,89 @@
+{
+  "case_study": "Case Study 1: Phishing Link to Malware Dropper & HTTP C2 Takeover",
+  "pcap_file": "lesson41_phishing_http_c2.pcapng",
+  "session_id": "CS1-8841",
+  "victim_ip": "10.90.20.18",
+  "victim_user": "CORP\\m.vance",
+  "iocs": {
+    "phishing_domain": "hr-benefits-portal.net",
+    "phishing_ip": "203.0.113.44",
+    "dropper_domain": "cdn-docs-delivery.org",
+    "dropper_url": "http://cdn-docs-delivery.org/dl/benefits_update_2026.ps1",
+    "c2_ip": "198.51.100.77",
+    "c2_port": 8080,
+    "c2_uri": "/api/v2/checkin",
+    "c2_user_agent": "Mozilla/5.0 (Windows NT 10.0; ECA-Agent/4.1)",
+    "c2_session_header": "X-Session-ID: CS1-8841"
+  },
+  "beacon_timing": {
+    "beacon_count": 4,
+    "intervals_sec": [
+      15.1,
+      14.9,
+      15.2
+    ],
+    "mean_interval_sec": 15.067
+  },
+  "transcript": [
+    {
+      "stream": 4,
+      "req_frame": 54,
+      "resp_frame": 56,
+      "timestamp_utc": "Dec 18, 2026 14:12:30.030000000 UTC",
+      "inter_arrival_sec": null,
+      "victim_ip": "10.90.20.18",
+      "c2_server": "198.51.100.77:8080",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; ECA-Agent/4.1)",
+      "stage": "init",
+      "task_id_completed": 0,
+      "victim_output": "(initial check-in)",
+      "next_task_id": 1,
+      "attacker_command": "whoami"
+    },
+    {
+      "stream": 5,
+      "req_frame": 64,
+      "resp_frame": 66,
+      "timestamp_utc": "Dec 18, 2026 14:12:45.130000000 UTC",
+      "inter_arrival_sec": 15.1,
+      "victim_ip": "10.90.20.18",
+      "c2_server": "198.51.100.77:8080",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; ECA-Agent/4.1)",
+      "stage": "result",
+      "task_id_completed": 1,
+      "victim_output": "corp\\m.vance",
+      "next_task_id": 2,
+      "attacker_command": "ipconfig /all"
+    },
+    {
+      "stream": 6,
+      "req_frame": 74,
+      "resp_frame": 76,
+      "timestamp_utc": "Dec 18, 2026 14:13:00.030000000 UTC",
+      "inter_arrival_sec": 14.9,
+      "victim_ip": "10.90.20.18",
+      "c2_server": "198.51.100.77:8080",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; ECA-Agent/4.1)",
+      "stage": "result",
+      "task_id_completed": 2,
+      "victim_output": "Host Name: WKSTN-MVANCE\nIPv4 Address: 10.90.20.18\nSubnet Mask: 255.255.255.0\nDNS Server: 10.90.20.2",
+      "next_task_id": 3,
+      "attacker_command": "dir C:\\Users\\m.vance\\Documents"
+    },
+    {
+      "stream": 7,
+      "req_frame": 84,
+      "resp_frame": 86,
+      "timestamp_utc": "Dec 18, 2026 14:13:15.230000000 UTC",
+      "inter_arrival_sec": 15.2,
+      "victim_ip": "10.90.20.18",
+      "c2_server": "198.51.100.77:8080",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; ECA-Agent/4.1)",
+      "stage": "result",
+      "task_id_completed": 3,
+      "victim_output": "Q4_Payroll_Export.xlsx (48120 bytes)\nHR_Benefits_Roster.csv (19440 bytes)\nSTATUS: ECA-CS1-EXFIL-OK",
+      "next_task_id": 4,
+      "attacker_command": "sleep 300"
+    }
+  ]
+}

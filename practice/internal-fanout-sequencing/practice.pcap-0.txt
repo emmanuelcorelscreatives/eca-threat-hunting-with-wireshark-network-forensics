@@ -1,1 +1,0 @@
-{"synthetic": true, "capture": "practice.pcap", "bytes": 11182, "output": "rebuilt-practice.pcap"}

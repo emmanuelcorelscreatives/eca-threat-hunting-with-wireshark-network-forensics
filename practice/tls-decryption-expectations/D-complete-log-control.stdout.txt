@@ -1,2 +1,0 @@
-10	/academy/case-D	
-17	/academy/case-D	200

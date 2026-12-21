@@ -1,4 +1,0 @@
-File name:           practice.pcap
-Number of packets:   45
-Earliest packet time: 2025-03-04 10:00:00.000000
-Latest packet time:   2025-03-04 10:04:00.080000

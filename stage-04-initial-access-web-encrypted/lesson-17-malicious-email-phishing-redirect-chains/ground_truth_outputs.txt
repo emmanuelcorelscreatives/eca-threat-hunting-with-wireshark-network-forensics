@@ -1,0 +1,198 @@
+=== CMD 1: capinfos ===
+File name:           /workspace/wireshark-course/lesson-17/lesson17_phishing_chain.pcap
+Number of packets:   124
+Capture duration:    75.615000 seconds
+Latest packet time:   2025-12-20 10:15:16.115000
+Data byte rate:      160 bytes/s
+
+=== CMD 2: Protocol Hierarchy ===
+
+===================================================================
+Protocol Hierarchy Statistics
+Filter: 
+
+eth                                      frames:124 bytes:12164
+  ip                                     frames:124 bytes:12164
+    udp                                  frames:12 bytes:1272
+      dns                                frames:12 bytes:1272
+    tcp                                  frames:112 bytes:10892
+      http                               frames:16 bytes:4705
+        data-text-lines                  frames:5 bytes:1464
+        urlencoded-form                  frames:1 bytes:483
+      smtp                               frames:13 bytes:1705
+        imf                              frames:1 bytes:696
+===================================================================
+
+=== CMD 3: SMTP Envelope Commands & Responses ===
+28	11.550000000	2	192.168.70.25	198.51.100.44			220
+30	11.636000000	2	198.51.100.44	192.168.70.25	EHLO	mail.invoice-verify-mail.test	
+32	11.682000000	2	192.168.70.25	198.51.100.44			250
+34	11.758000000	2	198.51.100.44	192.168.70.25	MAIL	FROM:<billing@invoice-verify-mail.test>	
+36	11.794000000	2	192.168.70.25	198.51.100.44			250
+38	11.860000000	2	198.51.100.44	192.168.70.25	RCPT	TO:<sarah.chen@ecacademy-lab.local>	
+40	11.896000000	2	192.168.70.25	198.51.100.44			250
+42	11.962000000	2	198.51.100.44	192.168.70.25	DATA		
+44	11.998000000	2	192.168.70.25	198.51.100.44			354
+48	12.190000000	2	192.168.70.25	198.51.100.44			250
+50	12.246000000	2	198.51.100.44	192.168.70.25	QUIT		
+52	12.282000000	2	192.168.70.25	198.51.100.44			221
+
+=== CMD 4: IMF Spoofed Email Headers ===
+46	2	"Payroll Support" <payroll@ecacademy-lab.local>	"Sarah Chen" <sarah.chen@ecacademy-lab.local>	<collect@drop-box-mail.test>	Urgent: Q4 Direct Deposit Verification Required	
+
+=== CMD 5: Follow SMTP TCP Stream 2 ===
+
+===================================================================
+Follow: tcp,ascii
+Filter: tcp.stream eq 2
+Node 0: 198.51.100.44:49152
+Node 1: 192.168.70.25:25
+	44
+220 mail.ecacademy-lab.local ESMTP Postfix
+
+36
+EHLO mail.invoice-verify-mail.test
+
+	65
+250-mail.ecacademy-lab.local
+250-PIPELINING
+250 SIZE 10240000
+
+46
+MAIL FROM:<billing@invoice-verify-mail.test>
+
+	14
+250 2.1.0 Ok
+
+42
+RCPT TO:<sarah.chen@ecacademy-lab.local>
+
+	14
+250 2.1.5 Ok
+
+6
+DATA
+
+	37
+354 End data with <CR><LF>.<CR><LF>
+
+642
+From: "Payroll Support" <payroll@ecacademy-lab.local>
+To: "Sarah Chen" <sarah.chen@ecacademy-lab.local>
+Reply-To: <collect@drop-box-mail.test>
+Subject: Urgent: Q4 Direct Deposit Verification Required
+Date: Sun, 20 Dec 2026 09:14:12 +0000
+Message-ID: <88421.kp@invoice-verify-mail.test>
+X-Mailer: KingPhisher/1.15
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hello Sarah,
+
+Your Q4 direct deposit routing record requires immediate re-verification
+before payroll closes today at 17:00. Please confirm your account here:
+
+http://click-track.promo-relay.test/r?id=88421&u=schen
+
+Regards,
+Payroll Support Team
+.
+
+	36
+250 2.0.0 Ok: queued as 9A4C72F104
+
+6
+QUIT
+
+	15
+221 2.0.0 Bye
+
+===================================================================
+
+=== CMD 6: DNS Resolution Timeline ===
+2	0.018000000	intranet.ecacademy-lab.local	192.168.70.40
+14	3.718000000	docs.ecacademy-lab.local	192.168.70.42
+58	41.518000000	click-track.promo-relay.test	203.0.113.21
+70	42.068000000	cdn-edge-redirect.test	203.0.113.32
+82	42.618000000	sso-ecacademy-login.test	203.0.113.77
+104	67.918000000	portal.ecacademy-lab.local	192.168.70.50
+
+=== CMD 7: HTTP Requests & 302 Redirect Chain ===
+6	0.140000000	0	192.168.70.105	192.168.70.40	GET	intranet.ecacademy-lab.local	/dashboard		
+8	0.186000000	0	192.168.70.40	192.168.70.105			/dashboard	200	
+18	3.840000000	1	192.168.70.105	192.168.70.42	GET	docs.ecacademy-lab.local	/hr/policies		
+20	3.876000000	1	192.168.70.42	192.168.70.105			/hr/policies	200	
+62	41.640000000	3	192.168.70.105	203.0.113.21	GET	click-track.promo-relay.test	/r?id=88421&u=schen		
+64	41.696000000	3	203.0.113.21	192.168.70.105			/r?id=88421&u=schen	302	http://cdn-edge-redirect.test/verify/step2?t=9f2a
+74	42.190000000	4	192.168.70.105	203.0.113.32	GET	cdn-edge-redirect.test	/verify/step2?t=9f2a		
+76	42.256000000	4	203.0.113.32	192.168.70.105			/verify/step2?t=9f2a	302	http://sso-ecacademy-login.test/auth/signin?email=sarah.chen%40ecacademy-lab.local
+86	42.740000000	5	192.168.70.105	203.0.113.77	GET	sso-ecacademy-login.test	/auth/signin?email=sarah.chen%40ecacademy-lab.local		
+88	42.806000000	5	203.0.113.77	192.168.70.105			/auth/signin?email=sarah.chen%40ecacademy-lab.local	200	
+96	67.540000000	6	192.168.70.105	203.0.113.77	POST	sso-ecacademy-login.test	/auth/capture		
+98	67.596000000	6	203.0.113.77	192.168.70.105			/auth/capture	302	http://portal.ecacademy-lab.local/home
+108	68.040000000	7	192.168.70.105	192.168.70.50	GET	portal.ecacademy-lab.local	/home		
+110	68.076000000	7	192.168.70.50	192.168.70.105			/home	200	
+118	75.540000000	8	192.168.70.105	192.168.70.40	GET	intranet.ecacademy-lab.local	/news		
+120	75.576000000	8	192.168.70.40	192.168.70.105			/news	200	
+
+=== CMD 8: HTTP Referer Chain ===
+74	4	cdn-edge-redirect.test	/verify/step2?t=9f2a	http://click-track.promo-relay.test/r?id=88421&u=schen
+86	5	sso-ecacademy-login.test	/auth/signin?email=sarah.chen%40ecacademy-lab.local	http://cdn-edge-redirect.test/verify/step2?t=9f2a
+96	6	sso-ecacademy-login.test	/auth/capture	http://sso-ecacademy-login.test/auth/signin?email=sarah.chen%40ecacademy-lab.local
+108	7	portal.ecacademy-lab.local	/home	http://sso-ecacademy-login.test/auth/signin?email=sarah.chen%40ecacademy-lab.local
+
+=== CMD 9: Credential Harvest POST Form Fields ===
+96	67.540000000	6	192.168.70.105	203.0.113.77	sso-ecacademy-login.test	/auth/capture	email,pass,mfa_code	sarah.chen@ecacademy-lab.local,AutumnPayroll2026!,492817
+
+=== CMD 10: Follow Credential Harvest TCP Stream 6 ===
+
+===================================================================
+Follow: tcp,ascii
+Filter: tcp.stream eq 6
+Node 0: 192.168.70.105:51204
+Node 1: 203.0.113.77:80
+429
+POST /auth/capture HTTP/1.1
+Host: sso-ecacademy-login.test
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+Referer: http://sso-ecacademy-login.test/auth/signin?email=sarah.chen%40ecacademy-lab.local
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 80
+Connection: close
+
+email=sarah.chen%40ecacademy-lab.local&pass=AutumnPayroll2026%21&mfa_code=492817
+	132
+HTTP/1.1 302 Found
+Server: nginx/1.22.1
+Location: http://portal.ecacademy-lab.local/home
+Content-Length: 0
+Connection: close
+
+
+===================================================================
+
+=== CMD 11: Decoy Redirect Verification (Stream 7) ===
+
+===================================================================
+Follow: tcp,ascii
+Filter: tcp.stream eq 7
+Node 0: 192.168.70.105:51205
+Node 1: 192.168.70.50:80
+292
+GET /home HTTP/1.1
+Host: portal.ecacademy-lab.local
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36
+Referer: http://sso-ecacademy-login.test/auth/signin?email=sarah.chen%40ecacademy-lab.local
+Accept: text/html
+Connection: close
+
+
+	188
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: text/html; charset=utf-8
+Content-Length: 68
+Connection: close
+
+<html><body><h1>EC Academy Employee Portal - Home</h1></body></html>
+===================================================================

@@ -1,0 +1,33 @@
+# Lesson 14 — Wireshark Display Filters
+# Service Fingerprinting, Banner Grabbing & Automated Vulnerability Scanner Noise
+# Instructor: Emmanuel Corels | Emmanuel Corels Academy
+
+# 1. Extract SSH client & server version banners
+ssh.protocol
+
+# 2. Extract FTP banners and enumeration commands (SYST, HELP)
+ftp.response.code || ftp.request.command
+
+# 3. Extract SMTP banners and EHLO probes
+smtp
+
+# 4. Spot abrupt RST / RST-ACK teardowns after banner grabbing
+tcp.flags.reset == 1
+
+# 5. Inspect all HTTP User-Agent headers
+http.user_agent
+
+# 6. Inspect leaked HTTP Server version headers
+http.server
+
+# 7. List all automated vulnerability scanner requests from 192.168.50.105
+ip.src == 192.168.50.105 && http.request
+
+# 8. Catch any buried HTTP 200 OK returned to a scanner IP
+ip.dst == 192.168.50.105 && http.response.code == 200
+
+# 9. Inspect specific reconstructed streams
+tcp.stream eq 2
+tcp.stream eq 5
+tcp.stream eq 6
+tcp.stream eq 11

@@ -1,1 +1,0 @@
-{"synthetic": true, "capture": "baseline-synthetic.pcap", "bytes": 1618, "output": "rebuilt-baseline-synthetic.pcap"}

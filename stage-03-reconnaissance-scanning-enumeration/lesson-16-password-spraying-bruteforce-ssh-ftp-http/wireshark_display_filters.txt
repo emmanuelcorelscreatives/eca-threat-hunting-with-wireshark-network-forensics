@@ -1,0 +1,26 @@
+# Lesson 16 Wireshark Display Filters — Password Spraying & Brute-Force Detection
+# Instructor: Emmanuel Corels — Emmanuel Corels Academy
+
+# All new TCP connection attempts (SYN without ACK)
+tcp.flags.syn == 1 && tcp.flags.ack == 0
+
+# FTP authentication commands and failure/success responses
+ftp.request.command == "USER" || ftp.request.command == "PASS" || ftp.response.code == 530 || ftp.response.code == 230
+
+# Isolate winning FTP stream (compromise + RETR payroll_export_q4.csv)
+tcp.stream == 15
+
+# HTTP login form POST requests
+http.request.method == "POST" && http.request.uri == "/login"
+
+# HTTP auth failures vs successes (spot 200 OK + Set-Cookie)
+http.response.code == 401 || http.response.code == 200
+
+# Isolate winning HTTP password spray stream (grace)
+tcp.stream == 23
+
+# Cleartext SSH client banners before encryption begins
+ssh.protocol && ip.dst == 192.168.60.10
+
+# All SSH connection initiation packets (inter-connection timing)
+tcp.dstport == 22 && tcp.flags.syn == 1 && tcp.flags.ack == 0

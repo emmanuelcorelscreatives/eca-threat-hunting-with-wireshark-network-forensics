@@ -1,0 +1,154 @@
+=== LAB 1 CMD 1: capinfos ===
+File name:           lesson14_service_fingerprinting.pcap
+Number of packets:   204
+Capture duration:    10.961000 seconds
+Latest packet time:   2025-12-20 09:40:10.961000
+Data byte rate:      1468 bytes/s
+
+=== LAB 1 CMD 2: SSH banners ===
+18	1.208000000	192.168.50.10	192.168.50.15	1	SSH-2.0-OpenSSH_8.9p1 Ubuntu-3ubuntu0.6
+20	1.216000000	192.168.50.15	192.168.50.10	1	SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13
+36	5.008000000	192.168.50.10	192.168.50.99	2	SSH-2.0-OpenSSH_8.9p1 Ubuntu-3ubuntu0.6
+38	5.016000000	192.168.50.99	192.168.50.10	2	SSH-2.0-Nmap
+
+=== LAB 1 CMD 3: Follow TCP Stream 2 (SSH banner grab) ===
+
+===================================================================
+Follow: tcp,ascii
+Filter: tcp.stream eq 2
+Node 0: 192.168.50.99:44101
+Node 1: 192.168.50.10:22
+	41
+SSH-2.0-OpenSSH_8.9p1 Ubuntu-3ubuntu0.6
+
+14
+SSH-2.0-Nmap
+
+===================================================================
+
+=== LAB 1 CMD 4: FTP banners & probes ===
+44	5.408000000	192.168.50.10	3		220	(vsFTPd 3.0.5)
+46	5.416000000	192.168.50.99	3	SYST		
+48	5.424000000	192.168.50.10	3		215	UNIX Type: L8
+50	5.432000000	192.168.50.99	3	HELP		
+52	5.440000000	192.168.50.10	3		214	The following commands are recognized.
+
+=== LAB 1 CMD 5: SMTP banners & probes ===
+58	5.858000000	192.168.50.10	4			220	mail.lab.example ESMTP Postfix (Debian)
+60	5.866000000	192.168.50.99	4	EHLO	nmap.probe		
+62	5.874000000	192.168.50.10	4			250	mail.lab.example,PIPELINING,SIZE 10240000
+
+=== LAB 1 CMD 6: Abrupt RST teardowns ===
+40	5.024000000	192.168.50.99	192.168.50.10	22	2	0x0014
+54	5.448000000	192.168.50.99	192.168.50.10	21	3	0x0014
+64	5.882000000	192.168.50.99	192.168.50.10	25	4	0x0014
+
+=== LAB 2 CMD 1: HTTP User-Agents ===
+      5 192.168.50.105	Nikto/2.5.0
+      4 192.168.50.105	Nuclei - Open-source project
+      3 192.168.50.105	Nessus SOAP
+      2 192.168.50.99	Nmap Scripting Engine
+      2 192.168.50.15	Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0
+
+=== LAB 2 CMD 2: HTTP Server header ===
+     16 192.168.50.10	Apache/2.4.57 (Debian)
+
+=== LAB 2 CMD 3: Follow TCP Stream 5 (HTTP GET / HTTP/1.0) ===
+
+===================================================================
+Follow: tcp,ascii
+Filter: tcp.stream eq 5
+Node 0: 192.168.50.99:44104
+Node 1: 192.168.50.10:80
+106
+GET / HTTP/1.0
+Host: 192.168.50.10
+User-Agent: Nmap Scripting Engine
+Accept: */*
+Connection: close
+
+
+	187
+HTTP/1.1 200 OK
+Server: Apache/2.4.57 (Debian)
+X-Powered-By: PHP/8.2.10
+Content-Type: text/html; charset=UTF-8
+Content-Length: 50
+
+<html><body><h1>Internal Portal</h1></body></html>
+===================================================================
+
+=== LAB 2 CMD 4: Follow TCP Stream 6 (HTTP OPTIONS /) ===
+
+===================================================================
+Follow: tcp,ascii
+Filter: tcp.stream eq 6
+Node 0: 192.168.50.99:44105
+Node 1: 192.168.50.10:80
+110
+OPTIONS / HTTP/1.1
+Host: 192.168.50.10
+User-Agent: Nmap Scripting Engine
+Accept: */*
+Connection: close
+
+
+	169
+HTTP/1.1 200 OK
+Server: Apache/2.4.57 (Debian)
+X-Powered-By: PHP/8.2.10
+Content-Type: text/html; charset=UTF-8
+Content-Length: 0
+Allow: GET, POST, OPTIONS, HEAD
+
+
+===================================================================
+
+=== LAB 3 CMD 1: HTTP response codes by client ===
+      7 192.168.50.105	404	Not Found
+      4 192.168.50.105	403	Forbidden
+      2 192.168.50.99	200	OK
+      2 192.168.50.15	200	OK
+      1 192.168.50.105	200	OK
+
+=== LAB 3 CMD 2: Automated vuln scanner requests (192.168.50.105) ===
+88	10.008000000	GET	/cgi-bin/test-cgi	Nikto/2.5.0
+98	10.093000000	GET	/.env	Nikto/2.5.0
+108	10.178000000	GET	/.git/config	Nikto/2.5.0
+118	10.263000000	GET	/phpinfo.php	Nikto/2.5.0
+128	10.348000000	GET	/server-status	Nikto/2.5.0
+138	10.433000000	GET	/actuator/env	Nuclei - Open-source project
+148	10.518000000	GET	/wp-login.php	Nuclei - Open-source project
+158	10.603000000	GET	/admin/config.php	Nuclei - Open-source project
+168	10.688000000	GET	/backup.sql.bak	Nuclei - Open-source project
+178	10.773000000	GET	/xmlrpc.php	Nessus SOAP
+188	10.858000000	GET	/manager/html	Nessus SOAP
+198	10.943000000	GET	/debug/pprof/	Nessus SOAP
+
+=== LAB 3 CMD 3: Buried 200 OK inside scanner storm ===
+130	10.355000000	11	192.168.50.10	200	OK
+
+=== LAB 3 CMD 4: Follow TCP Stream 11 (Exposed /server-status) ===
+
+===================================================================
+Follow: tcp,ascii
+Filter: tcp.stream eq 11
+Node 0: 192.168.50.105:55204
+Node 1: 192.168.50.10:80
+109
+GET /server-status HTTP/1.1
+Host: 192.168.50.10
+User-Agent: Nikto/2.5.0
+Accept: */*
+Connection: close
+
+
+	233
+HTTP/1.1 200 OK
+Server: Apache/2.4.57 (Debian)
+X-Powered-By: PHP/8.2.10
+Content-Type: text/html; charset=UTF-8
+Content-Length: 96
+
+<html><body>Apache Server Status for 192.168.50.10 (Server Version: Apache/2.4.57)</body></html>
+===================================================================

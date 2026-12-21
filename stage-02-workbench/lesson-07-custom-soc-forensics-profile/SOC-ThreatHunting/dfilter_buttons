@@ -1,0 +1,8 @@
+# SOC-ThreatHunting 1-Click Display Filter Buttons
+# Format: "Enabled","Label","Filter Expression","Comment"
+"TRUE","SYN-NoACK","tcp.flags.syn == 1 && tcp.flags.ack == 0","Isolate SYN scans and new outbound connection attempts"
+"TRUE","DNS-Fail","dns.flags.rcode == 3","Isolate NXDOMAIN failures (DGA and typo-squat beacons)"
+"TRUE","HTTP-POST","http.request.method == \x22POST\x22","Isolate cleartext HTTP POST uploads and exfiltration"
+"TRUE","TLS-SNI","tls.handshake.type == 1","Isolate TLS ClientHello packets to inspect SNI hostnames"
+"TRUE","Anomalies","tcp.flags.reset == 1 || dns.flags.rcode == 3 || http.request.method == \x22POST\x22 || (tcp.flags.syn == 1 && tcp.flags.ack == 0)","Unified SOC high-signal anomaly view"
+"TRUE","No-Noise","!(arp || mdns || ssdp || nbns || llmnr)","Strip routine broadcast and discovery noise"

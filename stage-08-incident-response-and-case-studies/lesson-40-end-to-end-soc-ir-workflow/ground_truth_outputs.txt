@@ -1,0 +1,198 @@
+=== MALFORMED CHECK ===
+0
+=== LAB 1.1: SHA256SUM ===
+9323b5c05ee552c4841a97fb2dbe6966cf41363d19118b5f8640731cdd639914  lesson40_soc_ir_incident.pcapng
+=== LAB 1.2: CAPINFOS ===
+File name:           lesson40_soc_ir_incident.pcapng
+Number of packets:   110
+File size:           14 kB
+Capture duration:    193.115000 seconds
+Earliest packet time: 2026-12-21 09:14:02.000000
+Latest packet time:   2026-12-21 09:17:15.115000
+=== LAB 1.3: IO,PHS ===
+
+===================================================================
+Protocol Hierarchy Statistics
+Filter: 
+
+eth                                      frames:110 bytes:10640
+  ip                                     frames:110 bytes:10640
+    udp                                  frames:10 bytes:968
+      dns                                frames:10 bytes:968
+    tcp                                  frames:100 bytes:9672
+      http                               frames:20 bytes:5352
+        data-text-lines                  frames:3 bytes:962
+        json                             frames:9 bytes:2167
+        media                            frames:2 bytes:1174
+===================================================================
+=== LAB 1.4: CONV,IP ===
+================================================================================
+IPv4 Conversations
+Filter:<No Filter>
+                                               |       <-      | |       ->      | |     Total     |    Relative    |   Duration   |
+                                               | Frames  Bytes | | Frames  Bytes | | Frames  Bytes |      Start     |              |
+10.80.10.42          <-> 198.51.100.88             20 2112 bytes      30 3065 bytes      50 5177 bytes    11.000000000       182.1150
+10.80.10.11          <-> 91.189.91.81               4 394 bytes       6 445 bytes      10 839 bytes     1.000000000         0.1150
+10.80.10.22          <-> 10.80.10.10                4 370 bytes       6 438 bytes      10 808 bytes     6.500000000         0.1150
+10.80.10.22          <-> 151.101.1.223              4 392 bytes       6 434 bytes      10 826 bytes    31.000000000         0.1150
+10.80.10.42          <-> 10.80.10.15                4 734 bytes       6 447 bytes      10 1181 bytes    46.000000000         0.1150
+10.80.10.11          <-> 10.80.10.10                4 392 bytes       6 449 bytes      10 841 bytes    68.000000000         0.1150
+10.80.10.11          <-> 10.80.10.53                2 226 bytes       2 157 bytes       4 383 bytes     0.000000000       163.0180
+10.80.10.22          <-> 10.80.10.53                2 230 bytes       2 159 bytes       4 389 bytes     6.000000000        24.0180
+10.80.10.42          <-> 10.80.10.53                1 116 bytes       1 80 bytes        2 196 bytes    10.000000000         0.0180
+================================================================================
+=== LAB 2.1: TIMELINE (UTC) ===
+25	2026-12-21 09:14:12.000000	10.80.10.42	10.80.10.53	cdn-updates-sync.com		
+26	2026-12-21 09:14:12.018000	10.80.10.53	10.80.10.42	cdn-updates-sync.com		
+30	2026-12-21 09:14:13.037000	10.80.10.42	198.51.100.88		GET	/updates/invoice_viewer.ps1
+32	2026-12-21 09:14:13.070000	198.51.100.88	10.80.10.42			/updates/invoice_viewer.ps1
+52	2026-12-21 09:14:48.037000	10.80.10.42	10.80.10.15		GET	/finance/q4_ledger.csv
+54	2026-12-21 09:14:48.070000	10.80.10.15	10.80.10.42			/finance/q4_ledger.csv
+72	2026-12-21 09:15:30.037000	10.80.10.42	198.51.100.88		POST	/api/v1/telemetry
+74	2026-12-21 09:15:30.070000	198.51.100.88	10.80.10.42			/api/v1/telemetry
+82	2026-12-21 09:16:00.037000	10.80.10.42	198.51.100.88		POST	/api/v1/telemetry
+84	2026-12-21 09:16:00.070000	198.51.100.88	10.80.10.42			/api/v1/telemetry
+92	2026-12-21 09:16:30.037000	10.80.10.42	198.51.100.88		POST	/api/v1/telemetry
+94	2026-12-21 09:16:30.070000	198.51.100.88	10.80.10.42			/api/v1/telemetry
+104	2026-12-21 09:17:15.037000	10.80.10.42	198.51.100.88		POST	/api/v1/upload
+106	2026-12-21 09:17:15.070000	198.51.100.88	10.80.10.42			/api/v1/upload
+=== LAB 2.2: SLICE & HASH ===
+9323b5c05ee552c4841a97fb2dbe6966cf41363d19118b5f8640731cdd639914  lesson40_soc_ir_incident.pcapng
+01361d6325c7b61c782a7e4b4d3282f3c24eb6cedce1e85de243b184ff1d2be3  ir_evidence_10_80_10_42.pcapng
+File name:           ir_evidence_10_80_10_42.pcapng
+Number of packets:   62
+File size:           8744 bytes
+=== LAB 2.3: EXPORT HTTP OBJECTS ===
+    1   0.000000  10.80.10.42 → 10.80.10.53  DNS 80 Standard query 0x4201 A cdn-updates-sync.com
+    2   0.018000  10.80.10.53 → 10.80.10.42  DNS 116 Standard query response 0x4201 A cdn-updates-sync.com A 198.51.100.88
+    3   1.000000  10.80.10.42 → 198.51.100.88 TCP 54 54202 → 80 [SYN] Seq=0 Win=8192 Len=0
+    4   1.015000 198.51.100.88 → 10.80.10.42  TCP 54 80 → 54202 [SYN, ACK] Seq=0 Ack=1 Win=8192 Len=0
+    5   1.027000  10.80.10.42 → 198.51.100.88 TCP 54 54202 → 80 [ACK] Seq=1 Ack=1 Win=8192 Len=0
+    6   1.037000  10.80.10.42 → 198.51.100.88 HTTP 186 GET /updates/invoice_viewer.ps1 HTTP/1.1 
+    7   1.045000 198.51.100.88 → 10.80.10.42  TCP 54 80 → 54202 [ACK] Seq=1 Ack=133 Win=8192 Len=0
+    8   1.070000 198.51.100.88 → 10.80.10.42  HTTP 500 HTTP/1.1 200 OK  (text/plain)
+    9   1.078000  10.80.10.42 → 198.51.100.88 TCP 54 54202 → 80 [ACK] Seq=133 Ack=447 Win=8192 Len=0
+   10   1.093000  10.80.10.42 → 198.51.100.88 TCP 54 54202 → 80 [FIN, ACK] Seq=133 Ack=447 Win=8192 Len=0
+   11   1.105000 198.51.100.88 → 10.80.10.42  TCP 54 80 → 54202 [FIN, ACK] Seq=447 Ack=134 Win=8192 Len=0
+   12   1.115000  10.80.10.42 → 198.51.100.88 TCP 54 54202 → 80 [ACK] Seq=134 Ack=448 Win=8192 Len=0
+   13  36.000000  10.80.10.42 → 10.80.10.15  TCP 54 54203 → 8080 [SYN] Seq=0 Win=8192 Len=0
+   14  36.015000  10.80.10.15 → 10.80.10.42  TCP 54 8080 → 54203 [SYN, ACK] Seq=0 Ack=1 Win=8192 Len=0
+   15  36.027000  10.80.10.42 → 10.80.10.15  TCP 54 54203 → 8080 [ACK] Seq=1 Ack=1 Win=8192 Len=0
+   16  36.037000  10.80.10.42 → 10.80.10.15  HTTP 177 GET /finance/q4_ledger.csv HTTP/1.1 
+   17  36.045000  10.80.10.15 → 10.80.10.42  TCP 54 8080 → 54203 [ACK] Seq=1 Ack=124 Win=8192 Len=0
+   18  36.070000  10.80.10.15 → 10.80.10.42  HTTP 572 HTTP/1.1 200 OK  (text/csv)
+   19  36.078000  10.80.10.42 → 10.80.10.15  TCP 54 54203 → 8080 [ACK] Seq=124 Ack=519 Win=8192 Len=0
+   20  36.093000  10.80.10.42 → 10.80.10.15  TCP 54 54203 → 8080 [FIN, ACK] Seq=124 Ack=519 Win=8192 Len=0
+   21  36.105000  10.80.10.15 → 10.80.10.42  TCP 54 8080 → 54203 [FIN, ACK] Seq=519 Ack=125 Win=8192 Len=0
+   22  36.115000  10.80.10.42 → 10.80.10.15  TCP 54 54203 → 8080 [ACK] Seq=125 Ack=520 Win=8192 Len=0
+   23  78.000000  10.80.10.42 → 198.51.100.88 TCP 54 54211 → 8080 [SYN] Seq=0 Win=8192 Len=0
+   24  78.015000 198.51.100.88 → 10.80.10.42  TCP 54 8080 → 54211 [SYN, ACK] Seq=0 Ack=1 Win=8192 Len=0
+   25  78.027000  10.80.10.42 → 198.51.100.88 TCP 54 54211 → 8080 [ACK] Seq=1 Ack=1 Win=8192 Len=0
+   26  78.037000  10.80.10.42 → 198.51.100.88 HTTP/JSON 309 POST /api/v1/telemetry HTTP/1.1 , JSON (application/json)
+   27  78.045000 198.51.100.88 → 10.80.10.42  TCP 54 8080 → 54211 [ACK] Seq=1 Ack=256 Win=8192 Len=0
+   28  78.070000 198.51.100.88 → 10.80.10.42  HTTP/JSON 193 HTTP/1.1 200 OK , JSON (application/json)
+   29  78.078000  10.80.10.42 → 198.51.100.88 TCP 54 54211 → 8080 [ACK] Seq=256 Ack=140 Win=8192 Len=0
+   30  78.093000  10.80.10.42 → 198.51.100.88 TCP 54 54211 → 8080 [FIN, ACK] Seq=256 Ack=140 Win=8192 Len=0
+   31  78.105000 198.51.100.88 → 10.80.10.42  TCP 54 8080 → 54211 [FIN, ACK] Seq=140 Ack=257 Win=8192 Len=0
+   32  78.115000  10.80.10.42 → 198.51.100.88 TCP 54 54211 → 8080 [ACK] Seq=257 Ack=141 Win=8192 Len=0
+   33 108.000000  10.80.10.42 → 198.51.100.88 TCP 54 54212 → 8080 [SYN] Seq=0 Win=8192 Len=0
+   34 108.015000 198.51.100.88 → 10.80.10.42  TCP 54 8080 → 54212 [SYN, ACK] Seq=0 Ack=1 Win=8192 Len=0
+   35 108.027000  10.80.10.42 → 198.51.100.88 TCP 54 54212 → 8080 [ACK] Seq=1 Ack=1 Win=8192 Len=0
+   36 108.037000  10.80.10.42 → 198.51.100.88 HTTP/JSON 309 POST /api/v1/telemetry HTTP/1.1 , JSON (application/json)
+   37 108.045000 198.51.100.88 → 10.80.10.42  TCP 54 8080 → 54212 [ACK] Seq=1 Ack=256 Win=8192 Len=0
+   38 108.070000 198.51.100.88 → 10.80.10.42  HTTP/JSON 193 HTTP/1.1 200 OK , JSON (application/json)
+   39 108.078000  10.80.10.42 → 198.51.100.88 TCP 54 54212 → 8080 [ACK] Seq=256 Ack=140 Win=8192 Len=0
+   40 108.093000  10.80.10.42 → 198.51.100.88 TCP 54 54212 → 8080 [FIN, ACK] Seq=256 Ack=140 Win=8192 Len=0
+   41 108.105000 198.51.100.88 → 10.80.10.42  TCP 54 8080 → 54212 [FIN, ACK] Seq=140 Ack=257 Win=8192 Len=0
+   42 108.115000  10.80.10.42 → 198.51.100.88 TCP 54 54212 → 8080 [ACK] Seq=257 Ack=141 Win=8192 Len=0
+   43 138.000000  10.80.10.42 → 198.51.100.88 TCP 54 54213 → 8080 [SYN] Seq=0 Win=8192 Len=0
+   44 138.015000 198.51.100.88 → 10.80.10.42  TCP 54 8080 → 54213 [SYN, ACK] Seq=0 Ack=1 Win=8192 Len=0
+   45 138.027000  10.80.10.42 → 198.51.100.88 TCP 54 54213 → 8080 [ACK] Seq=1 Ack=1 Win=8192 Len=0
+   46 138.037000  10.80.10.42 → 198.51.100.88 HTTP/JSON 309 POST /api/v1/telemetry HTTP/1.1 , JSON (application/json)
+   47 138.045000 198.51.100.88 → 10.80.10.42  TCP 54 8080 → 54213 [ACK] Seq=1 Ack=256 Win=8192 Len=0
+   48 138.070000 198.51.100.88 → 10.80.10.42  HTTP/JSON 193 HTTP/1.1 200 OK , JSON (application/json)
+   49 138.078000  10.80.10.42 → 198.51.100.88 TCP 54 54213 → 8080 [ACK] Seq=256 Ack=140 Win=8192 Len=0
+   50 138.093000  10.80.10.42 → 198.51.100.88 TCP 54 54213 → 8080 [FIN, ACK] Seq=256 Ack=140 Win=8192 Len=0
+   51 138.105000 198.51.100.88 → 10.80.10.42  TCP 54 8080 → 54213 [FIN, ACK] Seq=140 Ack=257 Win=8192 Len=0
+   52 138.115000  10.80.10.42 → 198.51.100.88 TCP 54 54213 → 8080 [ACK] Seq=257 Ack=141 Win=8192 Len=0
+   53 183.000000  10.80.10.42 → 198.51.100.88 TCP 54 54220 → 8080 [SYN] Seq=0 Win=8192 Len=0
+   54 183.015000 198.51.100.88 → 10.80.10.42  TCP 54 8080 → 54220 [SYN, ACK] Seq=0 Ack=1 Win=8192 Len=0
+   55 183.027000  10.80.10.42 → 198.51.100.88 TCP 54 54220 → 8080 [ACK] Seq=1 Ack=1 Win=8192 Len=0
+   56 183.037000  10.80.10.42 → 198.51.100.88 HTTP 602 POST /api/v1/upload HTTP/1.1  (text/csv)
+   57 183.045000 198.51.100.88 → 10.80.10.42  TCP 54 8080 → 54220 [ACK] Seq=1 Ack=549 Win=8192 Len=0
+   58 183.070000 198.51.100.88 → 10.80.10.42  HTTP/JSON 223 HTTP/1.1 200 OK , JSON (application/json)
+   59 183.078000  10.80.10.42 → 198.51.100.88 TCP 54 54220 → 8080 [ACK] Seq=549 Ack=170 Win=8192 Len=0
+   60 183.093000  10.80.10.42 → 198.51.100.88 TCP 54 54220 → 8080 [FIN, ACK] Seq=549 Ack=170 Win=8192 Len=0
+   61 183.105000 198.51.100.88 → 10.80.10.42  TCP 54 8080 → 54220 [FIN, ACK] Seq=170 Ack=550 Win=8192 Len=0
+   62 183.115000  10.80.10.42 → 198.51.100.88 TCP 54 54220 → 8080 [ACK] Seq=550 Ack=171 Win=8192 Len=0
+total 48
+drwxr-xr-x 2 box box 4096 Dec 21 06:41 .
+drwxr-xr-x 3 box box 4096 Dec 21 06:41 ..
+-rw-r--r-- 1 box box  324 Dec 21 06:41 invoice_viewer.ps1
+-rw-r--r-- 1 box box  398 Dec 21 06:41 q4_ledger.csv
+-rw-r--r-- 1 box box   95 Dec 21 06:41 telemetry
+-rw-r--r-- 1 box box   27 Dec 21 06:41 telemetry(1)
+-rw-r--r-- 1 box box   95 Dec 21 06:41 telemetry(2)
+-rw-r--r-- 1 box box   27 Dec 21 06:41 telemetry(3)
+-rw-r--r-- 1 box box   95 Dec 21 06:41 telemetry(4)
+-rw-r--r-- 1 box box   27 Dec 21 06:41 telemetry(5)
+-rw-r--r-- 1 box box  398 Dec 21 06:41 upload
+-rw-r--r-- 1 box box   57 Dec 21 06:41 upload(1)
+795ef9bf1f04b21d9e1a51a090ce3287c01b62d2a3847f83a61d91285d9bd02c  carved_artifacts/invoice_viewer.ps1
+716160e0a71e74f43eff6a25b4b3044a4826bfa49fdf91881f5478530eff6919  carved_artifacts/q4_ledger.csv
+d518702afccd3d33d0c095d891240b5144bf5294b1443b69831a23bf53bc1f00  carved_artifacts/telemetry
+179ba3d61b14c6046e28720775073d029031e1b31f24a90d7bba0d600e5f43dd  carved_artifacts/telemetry(1)
+c1589f604ee6d2b98a5f98a1c51a660083da1b0f8807e771dc1078622ca2e66f  carved_artifacts/telemetry(2)
+25de977e09d7102ff68e8cbb77febfe5268b4dffa982c61653d89498fcbab1c6  carved_artifacts/telemetry(3)
+4178b3f4ccf8c1d21078836f433750651c3652345511220336ae415326a40c8b  carved_artifacts/telemetry(4)
+29605bbcd5681ab7ace931815d829f11c1b97803e81cc0b9a43d0c3c5b4893db  carved_artifacts/telemetry(5)
+716160e0a71e74f43eff6a25b4b3044a4826bfa49fdf91881f5478530eff6919  carved_artifacts/upload
+a4f20506da2feffbf1cce71b2bf69cfca5b75105e419c0106fb09c20c70d5f09  carved_artifacts/upload(1)
+=== LAB 3: REPORT BUILDER ===
+SOC IR Report generated: 7 timeline events, 10 carved artifacts
+  JSON: soc_ir_report.json
+  MD:   soc_ir_executive_report.md
+--- soc_ir_executive_report.md ---
+# SOC Incident Response Report — ECA-IR-2026-040
+
+## 1. Executive Summary
+- **Severity:** HIGH (Confirmed Internal Data Collection & External Exfiltration)
+- **Compromised Endpoint:** `FIN-WKSTN-04` (`10.80.10.42`)
+- **External C2 Infrastructure:** `cdn-updates-sync.com` (`198.51.100.88`)
+- **Impact:** Synthetic finance ledger (`/finance/q4_ledger.csv`) collected from `10.80.10.15:8080` and exfiltrated via HTTP POST to `198.51.100.88:8080/api/v1/upload`.
+- **Timeline Span:** `2026-12-21 09:14:12 UTC` to `2026-12-21 09:17:15 UTC` (7 key events).
+
+## 2. Chain of Custody (SHA-256)
+- Raw Capture (`lesson40_soc_ir_incident.pcapng`): `9323b5c05ee552c4841a97fb2dbe6966cf41363d19118b5f8640731cdd639914`
+- Sliced Evidence (`ir_evidence_10_80_10_42.pcapng`): `01361d6325c7b61c782a7e4b4d3282f3c24eb6cedce1e85de243b184ff1d2be3`
+
+## 3. Chronological MITRE ATT&CK Timeline (UTC)
+| Frame | Timestamp (UTC) | Tactic | Technique | Action |
+|---:|---|---|---|---|
+| 2 | 2026-12-21 09:14:12 | Initial Access | T1189 | DNS lookup cdn-updates-sync.com -> 198.51.100.88 |
+| 6 | 2026-12-21 09:14:13 | Initial Access | T1105 | HTTP GET http://cdn-updates-sync.com/updates/invoice_viewer.ps1 (stager download) |
+| 16 | 2026-12-21 09:14:48 | Collection | T1005 | HTTP GET http://10.80.10.15:8080/finance/q4_ledger.csv (internal finance ledger) |
+| 26 | 2026-12-21 09:15:30 | Command & Control | T1071.001 | HTTP POST http://198.51.100.88:8080/api/v1/telemetry (periodic C2 beacon) |
+| 36 | 2026-12-21 09:16:00 | Command & Control | T1071.001 | HTTP POST http://198.51.100.88:8080/api/v1/telemetry (periodic C2 beacon) |
+| 46 | 2026-12-21 09:16:30 | Command & Control | T1071.001 | HTTP POST http://198.51.100.88:8080/api/v1/telemetry (periodic C2 beacon) |
+| 56 | 2026-12-21 09:17:15 | Exfiltration | T1041 | HTTP POST http://198.51.100.88:8080/api/v1/upload (staged data exfiltration) |
+
+## 4. Carved HTTP Artifacts
+| Filename | Size (Bytes) | SHA-256 |
+|---|---:|---|
+| `invoice_viewer.ps1` | 324 | `795ef9bf1f04b21d9e1a51a090ce3287c01b62d2a3847f83a61d91285d9bd02c` |
+| `q4_ledger.csv` | 398 | `716160e0a71e74f43eff6a25b4b3044a4826bfa49fdf91881f5478530eff6919` |
+| `telemetry` | 95 | `d518702afccd3d33d0c095d891240b5144bf5294b1443b69831a23bf53bc1f00` |
+| `telemetry(1)` | 27 | `179ba3d61b14c6046e28720775073d029031e1b31f24a90d7bba0d600e5f43dd` |
+| `telemetry(2)` | 95 | `c1589f604ee6d2b98a5f98a1c51a660083da1b0f8807e771dc1078622ca2e66f` |
+| `telemetry(3)` | 27 | `25de977e09d7102ff68e8cbb77febfe5268b4dffa982c61653d89498fcbab1c6` |
+| `telemetry(4)` | 95 | `4178b3f4ccf8c1d21078836f433750651c3652345511220336ae415326a40c8b` |
+| `telemetry(5)` | 27 | `29605bbcd5681ab7ace931815d829f11c1b97803e81cc0b9a43d0c3c5b4893db` |
+| `upload` | 398 | `716160e0a71e74f43eff6a25b4b3044a4826bfa49fdf91881f5478530eff6919` |
+| `upload(1)` | 57 | `a4f20506da2feffbf1cce71b2bf69cfca5b75105e419c0106fb09c20c70d5f09` |
+
+## 5. Immediate Containment & Remediation
+1. Isolate `FIN-WKSTN-04` (`10.80.10.42`) at the EDR and switch port level.
+2. Block `198.51.100.88` and sinkhole `cdn-updates-sync.com` at perimeter firewall and DNS.
+3. Rotate credentials used on `FIN-WKSTN-04` and audit access logs on `10.80.10.15:8080`.
+4. Preserve `lesson40_soc_ir_incident.pcapng` and `ir_evidence_10_80_10_42.pcapng` with verified SHA-256 hashes.

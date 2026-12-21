@@ -1,0 +1,144 @@
+{
+  "case_study": "Lesson 42 - Web Shell Compromise, Internal Pivot & Credential Harvesting",
+  "pcap_file": "lesson42_webshell_pivot_creds.pcapng",
+  "actors": {
+    "external_attacker": "203.0.113.91",
+    "compromised_dmz_server": "172.16.50.10",
+    "internal_vault_server": "10.50.20.25"
+  },
+  "webshell_commands": [
+    {
+      "frame": 64,
+      "time_utc": "Dec 21, 2026 09:15:26.031000000 UTC",
+      "src": "203.0.113.91",
+      "command": "cmd=id"
+    },
+    {
+      "frame": 74,
+      "time_utc": "Dec 21, 2026 09:15:34.031000000 UTC",
+      "src": "203.0.113.91",
+      "command": "cmd=ip addr"
+    },
+    {
+      "frame": 84,
+      "time_utc": "Dec 21, 2026 09:15:43.031000000 UTC",
+      "src": "203.0.113.91",
+      "command": "cmd=cat /var/www/app/.env"
+    }
+  ],
+  "internal_port_probes": {
+    "22": "CLOSED (RST-ACK)",
+    "3306": "CLOSED (RST-ACK)",
+    "5432": "CLOSED (RST-ACK)",
+    "8080": "OPEN (SYN-ACK)"
+  },
+  "stolen_credentials_reused": [
+    {
+      "frame": 103,
+      "time_utc": "Dec 21, 2026 09:16:04.031000000 UTC",
+      "src": "172.16.50.10",
+      "dst": "10.50.20.25:8080",
+      "uri": "/internal/api/export_creds",
+      "decoded_basic": "svc_app_sync:ECA-Lab-Sync-2026!"
+    }
+  ],
+  "harvested_vault_tokens": [
+    {
+      "account": "admin_ops",
+      "token": "eca_tok_admin_9f41b2c8",
+      "scope": "domain:admin"
+    },
+    {
+      "account": "db_readonly",
+      "token": "eca_tok_dbro_7a30e5d1",
+      "scope": "db:read"
+    },
+    {
+      "account": "backup_svc",
+      "token": "eca_tok_bkp_4c88f109",
+      "scope": "vault:backup"
+    }
+  ],
+  "kill_chain_timeline": [
+    {
+      "stage": "1_INITIAL_EXPLOIT_UPLOAD",
+      "frame": 54,
+      "time_utc": "Dec 21, 2026 09:15:18.031000000 UTC",
+      "src": "203.0.113.91",
+      "dst": "172.16.50.10:80",
+      "detail": "POST /admin/upload.php (uploaded health_check.php)"
+    },
+    {
+      "stage": "2_WEBSHELL_EXECUTION",
+      "frame": 64,
+      "time_utc": "Dec 21, 2026 09:15:26.031000000 UTC",
+      "src": "203.0.113.91",
+      "dst": "172.16.50.10:80",
+      "detail": "POST /uploads/health_check.php -> cmd=id"
+    },
+    {
+      "stage": "2_WEBSHELL_EXECUTION",
+      "frame": 74,
+      "time_utc": "Dec 21, 2026 09:15:34.031000000 UTC",
+      "src": "203.0.113.91",
+      "dst": "172.16.50.10:80",
+      "detail": "POST /uploads/health_check.php -> cmd=ip addr"
+    },
+    {
+      "stage": "2_WEBSHELL_EXECUTION",
+      "frame": 84,
+      "time_utc": "Dec 21, 2026 09:15:43.031000000 UTC",
+      "src": "203.0.113.91",
+      "dst": "172.16.50.10:80",
+      "detail": "POST /uploads/health_check.php -> cmd=cat /var/www/app/.env"
+    },
+    {
+      "stage": "3_INTERNAL_PIVOT_PROBE",
+      "frame": 92,
+      "time_utc": "Dec 21, 2026 09:15:52.006000000 UTC",
+      "src": "172.16.50.10",
+      "dst": "10.50.20.25:22",
+      "detail": "TCP probe -> CLOSED (RST-ACK)"
+    },
+    {
+      "stage": "3_INTERNAL_PIVOT_PROBE",
+      "frame": 94,
+      "time_utc": "Dec 21, 2026 09:15:53.006000000 UTC",
+      "src": "172.16.50.10",
+      "dst": "10.50.20.25:3306",
+      "detail": "TCP probe -> CLOSED (RST-ACK)"
+    },
+    {
+      "stage": "3_INTERNAL_PIVOT_PROBE",
+      "frame": 96,
+      "time_utc": "Dec 21, 2026 09:15:54.006000000 UTC",
+      "src": "172.16.50.10",
+      "dst": "10.50.20.25:5432",
+      "detail": "TCP probe -> CLOSED (RST-ACK)"
+    },
+    {
+      "stage": "3_INTERNAL_PIVOT_PROBE",
+      "frame": 98,
+      "time_utc": "Dec 21, 2026 09:15:55.008000000 UTC",
+      "src": "172.16.50.10",
+      "dst": "10.50.20.25:8080",
+      "detail": "TCP probe -> OPEN (SYN-ACK)"
+    },
+    {
+      "stage": "4_CREDENTIAL_HARVEST_API",
+      "frame": 103,
+      "time_utc": "Dec 21, 2026 09:16:04.031000000 UTC",
+      "src": "172.16.50.10",
+      "dst": "10.50.20.25:8080",
+      "detail": "GET /internal/api/export_creds [Basic Auth: svc_app_sync:ECA-Lab-Sync-2026!]"
+    },
+    {
+      "stage": "5_STAGED_EXFILTRATION",
+      "frame": 123,
+      "time_utc": "Dec 21, 2026 09:16:18.031000000 UTC",
+      "src": "203.0.113.91",
+      "dst": "172.16.50.10:80",
+      "detail": "GET /uploads/health_check.php?dl=vault_dump.json (downloaded staged vault dump)"
+    }
+  ]
+}

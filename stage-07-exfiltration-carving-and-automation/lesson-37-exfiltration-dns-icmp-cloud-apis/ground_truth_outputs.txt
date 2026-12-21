@@ -1,0 +1,109 @@
+=== CHECK 0: MALFORMED FRAMES & PACKET COUNT ===
+Malformed frames: 0
+Total packets: 610
+
+=== LAB 1A: INSPECT DNS QUERIES (LENGTH & SUBDOMAIN ANOMALIES) ===
+1	10.60.10.12	api.github.com
+3	10.60.10.12	updates.ubuntu.com
+5	10.60.10.12	cdn.jsdelivr.net
+7	10.60.10.12	docs.python.org
+9	10.60.10.12	ntp.ubuntu.com
+11	10.60.10.12	api.github.com
+13	10.60.10.12	cdn.jsdelivr.net
+15	10.60.10.12	updates.ubuntu.com
+17	10.60.10.12	docs.python.org
+19	10.60.10.12	portal.corp-internal.example
+21	10.60.10.12	api.github.com
+23	10.60.10.12	updates.ubuntu.com
+191	10.60.10.45	01.4543412d455846494c7c5041.cdn-telemetry-sync.net
+193	10.60.10.45	02.59524f4c4c5f51345f323032.cdn-telemetry-sync.net
+195	10.60.10.45	03.367c44425f504153533d5072.cdn-telemetry-sync.net
+197	10.60.10.45	04.30645661756c743939313221.cdn-telemetry-sync.net
+199	10.60.10.45	05.7c4150495f4b45593d736b2d.cdn-telemetry-sync.net
+201	10.60.10.45	06.6c6976652d383834312d7072.cdn-telemetry-sync.net
+203	10.60.10.45	07.6f647c5354415455533d444f.cdn-telemetry-sync.net
+205	10.60.10.45	08.4e45.cdn-telemetry-sync.net
+
+=== LAB 1B: EXTRACT & DECODE HEX-ENCODED DNS TUNNEL PAYLOAD ===
+ECA-EXFIL|PAYROLL_Q4_2026|DB_PASS=Pr0dVault9912!|API_KEY=sk-live-8841-prod|STATUS=DONE
+
+=== LAB 2A: INSPECT ICMP ECHO REQUEST VS REPLY PAYLOAD SIZES ===
+25	10.60.10.12	8.8.8.8	8	1	56
+26	8.8.8.8	10.60.10.12	0	1	56
+27	10.60.10.12	8.8.8.8	8	2	56
+28	8.8.8.8	10.60.10.12	0	2	56
+29	10.60.10.12	8.8.8.8	8	3	56
+30	8.8.8.8	10.60.10.12	0	3	56
+31	10.60.10.12	8.8.8.8	8	4	56
+32	8.8.8.8	10.60.10.12	0	4	56
+33	10.60.10.12	8.8.8.8	8	5	56
+34	8.8.8.8	10.60.10.12	0	5	56
+35	10.60.10.12	8.8.8.8	8	6	56
+36	8.8.8.8	10.60.10.12	0	6	56
+37	10.60.10.12	8.8.8.8	8	7	56
+38	8.8.8.8	10.60.10.12	0	7	56
+39	10.60.10.12	8.8.8.8	8	8	56
+40	8.8.8.8	10.60.10.12	0	8	56
+41	10.60.10.12	8.8.8.8	8	9	56
+42	8.8.8.8	10.60.10.12	0	9	56
+43	10.60.10.12	8.8.8.8	8	10	56
+44	8.8.8.8	10.60.10.12	0	10	56
+207	10.60.10.62	203.0.113.77	8	1	192
+208	203.0.113.77	10.60.10.62	0	1	8
+209	10.60.10.62	203.0.113.77	8	2	192
+210	203.0.113.77	10.60.10.62	0	2	8
+211	10.60.10.62	203.0.113.77	8	3	192
+212	203.0.113.77	10.60.10.62	0	3	8
+213	10.60.10.62	203.0.113.77	8	4	192
+214	203.0.113.77	10.60.10.62	0	4	8
+215	10.60.10.62	203.0.113.77	8	5	192
+216	203.0.113.77	10.60.10.62	0	5	8
+217	10.60.10.62	203.0.113.77	8	6	192
+218	203.0.113.77	10.60.10.62	0	6	8
+
+=== LAB 2B: FILTER OVERSIZED ICMP TYPE 8 REQUESTS & RECONSTRUCT SECRET ===
+[CHUNK 01/06] === ECA STAGED CREDENTIAL & CUSTOMER EXPORT ===
+[CHUNK 02/06] AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE99 | AWS_REGION=us-east-1 | BUCKET=corp-finance-backups-2026
+[CHUNK 03/06] DB_CONN=postgres://svc_backup:V4ult_Exf1l_2026@10.60.20.15:5432/ledger_prod
+[CHUNK 04/06] SSH_HOST=10.60.30.22 | USER=ops_deploy | KEY_FINGERPRINT=SHA256:9xK2mPqR7vL4nW8zT1yB6cF0dG3hJ5kM
+[CHUNK 05/06] CUSTOMER_BATCH=Q4_ENTERPRISE_ACCOUNTS | RECORD_COUNT=14820 | ARCHIVE_SHA256=4b825dc642cb6eb9a060e54bf8d69288
+[CHUNK 06/06] === END OF ICMP COVERT TRANSFER | OPERATOR=SHADOW_EXFIL_NODE_02 ===
+
+=== LAB 3A: EXTRACT TLS SNI SERVER NAMES ===
+0	10.60.10.12	198.51.100.30	443	docs.python.org
+1	10.60.10.12	198.51.100.31	443	portal.corp-internal.example
+2	10.60.10.88	198.51.100.91	443	personal-drop-backup.s3.amazonaws.com
+
+=== LAB 3B: TCP CONVERSATIONS (OUTBOUND VS INBOUND ASYMMETRY) ===
+================================================================================
+TCP Conversations
+Filter:<No Filter>
+                                                           |       <-      | |       ->      | |     Total     |    Relative    |   Duration   |
+                                                           | Frames  Bytes | | Frames  Bytes | | Frames  Bytes |      Start     |              |
+10.60.10.88:54210          <-> 198.51.100.91:443              195 11 kB         197 260 kB        392 271 kB       13.389994000         5.9200
+10.60.10.12:52100          <-> 198.51.100.30:443               39 46 kB          41 3512 bytes      80 49 kB         4.019999000         1.9600
+10.60.10.12:52101          <-> 198.51.100.31:443               32 34 kB          34 3952 bytes      66 38 kB         6.029997000         1.6100
+================================================================================
+
+=== LAB 3C: RUN AUTOMATED COVERT EXFILTRATION HUNTER ===
+=== [1] DNS SUBDOMAIN TUNNELING AUDIT ===
+Source IP       Base Domain                  Queries  AvgLen  Entropy  Status
+10.60.10.12     corp-internal.example              1    28.0     2.58  BENIGN
+10.60.10.12     github.com                         3    14.0     1.58  BENIGN
+10.60.10.12     jsdelivr.net                       2    16.0     1.58  BENIGN
+10.60.10.12     python.org                         2    15.0     2.00  BENIGN
+10.60.10.12     ubuntu.com                         4    17.0     2.93  BENIGN
+10.60.10.45     cdn-telemetry-sync.net             8    47.5     3.53  CRITICAL (DNS TUNNEL)
+
+=== [2] ICMP PAYLOAD SMUGGLING AUDIT ===
+Source IP       Dest IP         ReqPkts  AvgReqB  ReqBytes  RepBytes   Ratio  Status
+10.60.10.12     8.8.8.8              10     56.0       560       560    1.0x  BENIGN
+10.60.10.62     203.0.113.77          6    192.0      1152        48   24.0x  CRITICAL (ICMP SMUGGLING)
+
+=== [3] DISGUISED CLOUD STORAGE API UPLOAD AUDIT ===
+Stream Client IP     TLS SNI                                   OutBytes   InBytes    Ratio  Status
+     0 10.60.10.12   docs.python.org                               1298     44367     0.0x  BENIGN
+     1 10.60.10.12   portal.corp-internal.example                  2116     32807     0.1x  BENIGN
+     2 10.60.10.88   personal-drop-backup.s3.amazonaws.com       249400      1259   198.1x  CRITICAL (CLOUD EXFIL)
+
+=== SUMMARY: 3 COVERT EXFILTRATION CHANNELS FLAGGED (DNS=1, ICMP=1, CLOUD_TLS=1) ===

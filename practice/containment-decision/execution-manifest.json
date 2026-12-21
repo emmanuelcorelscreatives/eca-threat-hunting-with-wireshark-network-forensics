@@ -1,9 +1,0 @@
-{
-  "scriptSource": "concept-material-targeted-repairs-v3/[internal identifier omitted].json",
-  "pcapSha256": "ce2ca86ceca419cf6c34ca1186b12da22b3eaff2f339bfd734a339ffedcb196d",
-  "pcapBytes": 234,
-  "expectedFrames": 3,
-  "actualMalformedFrames": 0,
-  "executionPlatform": "Linux",
-  "windowsExecutionClaimed": false
-}

@@ -1,0 +1,52 @@
+{
+  "watchlist_name": "ECA-SOC-2026-Q4",
+  "updated": "2026-12-21",
+  "malicious_ips": {
+    "198.51.100.214": {
+      "severity": "CRITICAL",
+      "mitre": "T1071.001",
+      "label": "Cobalt Strike HTTP/TLS C2 Server"
+    },
+    "203.0.113.188": {
+      "severity": "HIGH",
+      "mitre": "T1190",
+      "label": "External Web Exploitation Scanner"
+    }
+  },
+  "malicious_domains": {
+    "update-cdn-auth.xyz": {
+      "severity": "CRITICAL",
+      "mitre": "T1071.004",
+      "label": "Finance C2 Staging Domain"
+    },
+    "vault-sync-drop.top": {
+      "severity": "CRITICAL",
+      "mitre": "T1573.002",
+      "label": "Encrypted TLS C2 Drop SNI"
+    },
+    "c2.shadow-relay.net": {
+      "severity": "CRITICAL",
+      "mitre": "T1071.004",
+      "label": "DMZ Post-Exploitation C2 Relay"
+    }
+  },
+  "malicious_user_agents": {
+    "CobaltBeacon/4.9": {
+      "severity": "CRITICAL",
+      "mitre": "T1071.001",
+      "label": "Cobalt Strike Beacon User-Agent"
+    },
+    "sqlmap/1.8": {
+      "severity": "HIGH",
+      "mitre": "T1190",
+      "label": "Automated SQL Injection Scanner"
+    }
+  },
+  "malicious_uri_substrings": {
+    "/cgi-bin/.%2e/etc/passwd": {
+      "severity": "CRITICAL",
+      "mitre": "T1190",
+      "label": "Apache Path Traversal Attempt"
+    }
+  }
+}

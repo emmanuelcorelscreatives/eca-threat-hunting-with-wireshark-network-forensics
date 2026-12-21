@@ -1,0 +1,163 @@
+=== 01. CAPINFOS ===
+File name:           /workspace/wireshark-course/lesson-21/lesson21_tls_metadata_hunt.pcapng
+Number of packets:   65
+File size:           16 kB
+Capture duration:    2.118277 seconds
+Earliest packet time: 2026-12-20 14:59:25.501387
+Latest packet time:   2026-12-20 14:59:27.619664
+
+=== 02. TCP CONVERSATIONS ===
+================================================================================
+TCP Conversations
+Filter:<No Filter>
+                                                           |       <-      | |       ->      | |     Total     |    Relative    |   Duration   |
+                                                           | Frames  Bytes | | Frames  Bytes | | Frames  Bytes |      Start     |              |
+127.0.0.1:56192            <-> 127.0.0.1:9444                   7 3749 bytes      10 2382 bytes      17 6131 bytes     1.965490000         0.1528
+127.0.0.1:43862            <-> 127.0.0.1:9441                   7 2242 bytes       9 1063 bytes      16 3305 bytes     0.000000000         0.1548
+127.0.0.1:45982            <-> 127.0.0.1:9442                   7 2149 bytes       9 1061 bytes      16 3210 bytes     0.657059000         0.1522
+127.0.0.1:59714            <-> 127.0.0.1:9443                   7 2119 bytes       9 1016 bytes      16 3135 bytes     1.311297000         0.1523
+================================================================================
+
+=== 03. ALL TLS CLIENTHELLO FRAMES & SNI (INCLUDING MISSING SNI) ===
+frame.number|tcp.stream|ip.src|ip.dst|tcp.dstport|tls.handshake.extensions_server_name
+4|0|127.0.0.1|127.0.0.1|9441|portal.ecacademy-lab.test
+20|1|127.0.0.1|127.0.0.1|9442|cdn-telemetry-sync.test
+36|2|127.0.0.1|127.0.0.1|9443|
+52|3|127.0.0.1|127.0.0.1|9444|updates.ecacademy-lab.test
+
+=== 04. DIRECT-TO-IP / MISSING SNI HUNT ===
+frame.number|tcp.stream|ip.src|ip.dst|tcp.dstport
+36|2|127.0.0.1|127.0.0.1|9443
+
+=== 05. X.509 CERTIFICATE METADATA (SUBJECT, ISSUER, VALIDITY, SAN) ===
+frame.number|tcp.stream|tcp.srcport|x509sat.uTF8String|x509ce.dNSName|x509af.utcTime
+6|0|9441|Emmanuel Corels Academy,ECAcademy Enterprise Root CA,Emmanuel Corels Academy,portal.ecacademy-lab.test|portal.ecacademy-lab.test|2026-12-20 13:59:23 (UTC),2027-12-20 13:59:23 (UTC)
+22|1|9442|Default Company Ltd,localhost.localdomain,Default Company Ltd,localhost.localdomain||2026-12-20 13:59:24 (UTC),2026-12-23 13:59:24 (UTC)
+38|2|9443|SnakeOil,xj94k2-node.invalid,SnakeOil,xj94k2-node.invalid||2026-12-20 13:59:24 (UTC),2026-12-21 13:59:24 (UTC)
+
+=== 06. DETAILED CERTIFICATE SUBJECT & ISSUER PER STREAM ===
+--- Stream 0 ---
+                        issuer: rdnSequence (0)
+                            rdnSequence: 3 items (id-at-commonName=ECAcademy Enterprise Root CA,id-at-organizationName=Emmanuel Corels Academy,id-at-countryName=US)
+                                RDNSequence item: 1 item (id-at-organizationName=Emmanuel Corels Academy)
+                                    RelativeDistinguishedName item (id-at-organizationName=Emmanuel Corels Academy)
+                                        Object Id: 2.5.4.10 (id-at-organizationName)
+                                RDNSequence item: 1 item (id-at-commonName=ECAcademy Enterprise Root CA)
+                                    RelativeDistinguishedName item (id-at-commonName=ECAcademy Enterprise Root CA)
+                                        Object Id: 2.5.4.3 (id-at-commonName)
+                        validity
+                            notBefore: utcTime (0)
+                                utcTime: 2026-12-20 13:59:23 (UTC)
+                            notAfter: utcTime (0)
+                                utcTime: 2027-12-20 13:59:23 (UTC)
+                        subject: rdnSequence (0)
+                            rdnSequence: 3 items (id-at-commonName=portal.ecacademy-lab.test,id-at-organizationName=Emmanuel Corels Academy,id-at-countryName=US)
+                                RDNSequence item: 1 item (id-at-organizationName=Emmanuel Corels Academy)
+                                    RelativeDistinguishedName item (id-at-organizationName=Emmanuel Corels Academy)
+                                        Object Id: 2.5.4.10 (id-at-organizationName)
+                                RDNSequence item: 1 item (id-at-commonName=portal.ecacademy-lab.test)
+                                    RelativeDistinguishedName item (id-at-commonName=portal.ecacademy-lab.test)
+                                        Object Id: 2.5.4.3 (id-at-commonName)
+                                    GeneralName: dNSName (2)
+                                        dNSName: portal.ecacademy-lab.test
+--- Stream 1 ---
+                        issuer: rdnSequence (0)
+                            rdnSequence: 3 items (id-at-commonName=localhost.localdomain,id-at-organizationName=Default Company Ltd,id-at-countryName=XX)
+                                RDNSequence item: 1 item (id-at-organizationName=Default Company Ltd)
+                                    RelativeDistinguishedName item (id-at-organizationName=Default Company Ltd)
+                                        Object Id: 2.5.4.10 (id-at-organizationName)
+                                RDNSequence item: 1 item (id-at-commonName=localhost.localdomain)
+                                    RelativeDistinguishedName item (id-at-commonName=localhost.localdomain)
+                                        Object Id: 2.5.4.3 (id-at-commonName)
+                        validity
+                            notBefore: utcTime (0)
+                                utcTime: 2026-12-20 13:59:24 (UTC)
+                            notAfter: utcTime (0)
+                                utcTime: 2026-12-23 13:59:24 (UTC)
+                        subject: rdnSequence (0)
+                            rdnSequence: 3 items (id-at-commonName=localhost.localdomain,id-at-organizationName=Default Company Ltd,id-at-countryName=XX)
+                                RDNSequence item: 1 item (id-at-organizationName=Default Company Ltd)
+                                    RelativeDistinguishedName item (id-at-organizationName=Default Company Ltd)
+                                        Object Id: 2.5.4.10 (id-at-organizationName)
+                                RDNSequence item: 1 item (id-at-commonName=localhost.localdomain)
+                                    RelativeDistinguishedName item (id-at-commonName=localhost.localdomain)
+                                        Object Id: 2.5.4.3 (id-at-commonName)
+--- Stream 2 ---
+                        issuer: rdnSequence (0)
+                            rdnSequence: 3 items (id-at-commonName=xj94k2-node.invalid,id-at-organizationName=SnakeOil,id-at-countryName=XX)
+                                RDNSequence item: 1 item (id-at-organizationName=SnakeOil)
+                                    RelativeDistinguishedName item (id-at-organizationName=SnakeOil)
+                                        Object Id: 2.5.4.10 (id-at-organizationName)
+                                RDNSequence item: 1 item (id-at-commonName=xj94k2-node.invalid)
+                                    RelativeDistinguishedName item (id-at-commonName=xj94k2-node.invalid)
+                                        Object Id: 2.5.4.3 (id-at-commonName)
+                        validity
+                            notBefore: utcTime (0)
+                                utcTime: 2026-12-20 13:59:24 (UTC)
+                            notAfter: utcTime (0)
+                                utcTime: 2026-12-21 13:59:24 (UTC)
+                        subject: rdnSequence (0)
+                            rdnSequence: 3 items (id-at-commonName=xj94k2-node.invalid,id-at-organizationName=SnakeOil,id-at-countryName=XX)
+                                RDNSequence item: 1 item (id-at-organizationName=SnakeOil)
+                                    RelativeDistinguishedName item (id-at-organizationName=SnakeOil)
+                                        Object Id: 2.5.4.10 (id-at-organizationName)
+                                RDNSequence item: 1 item (id-at-commonName=xj94k2-node.invalid)
+                                    RelativeDistinguishedName item (id-at-commonName=xj94k2-node.invalid)
+                                        Object Id: 2.5.4.3 (id-at-commonName)
+--- Stream 3 ---
+
+=== 07. TLS 1.2 VS TLS 1.3 SERVERHELLO NEGOTIATED VERSION & CIPHER SUITE ===
+frame.number|tcp.stream|tcp.srcport|tls.handshake.version|tls.handshake.extensions.supported_version|tls.handshake.ciphersuite
+6|0|9441|0x0303||0xc030
+22|1|9442|0x0303||0xc030
+38|2|9443|0x0303||0xc030
+54|3|9444|0x0303|0x0304|0x1302
+
+=== 08. SERVERHELLO CIPHER SUITE NAMES (VERBOSE) ===
+Frame 6: 1443 bytes on wire (11544 bits), 1443 bytes captured (11544 bits)
+    Frame Number: 6
+    Frame Length: 1443 bytes (11544 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+        Version: TLS 1.2 (0x0303)
+            Version: TLS 1.2 (0x0303)
+            Cipher Suite: TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384 (0xc030)
+        Version: TLS 1.2 (0x0303)
+        Version: TLS 1.2 (0x0303)
+        Version: TLS 1.2 (0x0303)
+Frame 22: 1356 bytes on wire (10848 bits), 1356 bytes captured (10848 bits)
+    Frame Number: 22
+    Frame Length: 1356 bytes (10848 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+        Version: TLS 1.2 (0x0303)
+            Version: TLS 1.2 (0x0303)
+            Cipher Suite: TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384 (0xc030)
+        Version: TLS 1.2 (0x0303)
+        Version: TLS 1.2 (0x0303)
+        Version: TLS 1.2 (0x0303)
+Frame 38: 1329 bytes on wire (10632 bits), 1329 bytes captured (10632 bits)
+    Frame Number: 38
+    Frame Length: 1329 bytes (10632 bits)
+    [Frame is marked: False]
+    [Frame is ignored: False]
+        Version: TLS 1.2 (0x0303)
+            Version: TLS 1.2 (0x0303)
+            Cipher Suite: TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384 (0xc030)
+
+=== 09. TLS HANDSHAKE TYPES VISIBLE PER STREAM (PROVING TLS 1.3 ENCRYPTS CERTS) ===
+frame.number|tcp.stream|tcp.dstport|tcp.srcport|tls.handshake.type|tls.handshake.extensions_server_name
+4|0|9441|43862|1|portal.ecacademy-lab.test
+6|0|43862|9441|2,11,12,14|
+8|0|9441|43862|16|
+9|0|43862|9441|4|
+20|1|9442|45982|1|cdn-telemetry-sync.test
+22|1|45982|9442|2,11,12,14|
+24|1|9442|45982|16|
+25|1|45982|9442|4|
+36|2|9443|59714|1|
+38|2|59714|9443|2,11,12,14|
+40|2|9443|59714|16|
+41|2|59714|9443|4|
+52|3|9444|56192|1|updates.ecacademy-lab.test
+54|3|56192|9444|2|

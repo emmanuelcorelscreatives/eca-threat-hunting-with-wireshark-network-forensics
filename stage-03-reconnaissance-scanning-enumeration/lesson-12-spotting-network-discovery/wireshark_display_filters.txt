@@ -1,0 +1,20 @@
+# Lesson 12: Wireshark Display Filters for Network Discovery Hunting
+# Emmanuel Corels Academy | Instructor: Emmanuel Corels
+
+# All ARP Who-has Requests (Layer 2 sweeps)
+arp.opcode == 1
+
+# ARP Requests from specific suspect host
+arp.opcode == 1 && arp.src.proto_ipv4 == 192.168.50.99
+
+# ARP Replies back to suspect scanner (live hosts discovered)
+arp.opcode == 2 && arp.dst.proto_ipv4 == 192.168.50.99
+
+# Pure ICMP Echo Requests (excluding embedded Type 3 error payloads)
+icmp.type == 8 && icmp.type != 3
+
+# ICMP Echo Replies and Router Destination Unreachable responses
+(icmp.type == 0 || icmp.type == 3) && ip.dst == 192.168.50.99
+
+# Benign local multicast/broadcast discovery noise
+mdns || llmnr || nbns

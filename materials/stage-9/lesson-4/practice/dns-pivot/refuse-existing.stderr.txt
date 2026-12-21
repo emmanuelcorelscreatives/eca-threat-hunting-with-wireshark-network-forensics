@@ -1,8 +1,0 @@
-Traceback (most recent call last):
-  File "build_fixtures.py", line 59, in <module>
-    if __name__=='__main__':main()
-                            ^^^^^^
-  File "build_fixtures.py", line 56, in main
-    if (out/name).exists():raise FileExistsError(out/name)
-                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-FileExistsError: client-facing.pcap

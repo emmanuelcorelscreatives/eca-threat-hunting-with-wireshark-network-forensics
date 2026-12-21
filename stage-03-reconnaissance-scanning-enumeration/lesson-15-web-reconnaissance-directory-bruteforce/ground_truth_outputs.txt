@@ -1,0 +1,171 @@
+=== CMD01_CAPINFOS ===
+$ capinfos -c -u -e -y lesson15_web_recon_bruteforce.pcap
+File name:           lesson15_web_recon_bruteforce.pcap
+Number of packets:   352
+Capture duration:    17.659000 seconds
+Latest packet time:   2025-12-20 09:40:17.659000
+Data byte rate:      1818 bytes/s
+
+=== CMD02_STATUS_STACK ===
+$ tshark -r lesson15_web_recon_bruteforce.pcap -Y 'http.response.code' -T fields -e ip.dst -e http.response.code -e http.response.phrase | sort | uniq -c | sort -rn
+     23 192.168.50.99	404	Not Found
+     10 192.168.50.108	404	Not Found
+      4 192.168.50.15	200	OK
+      2 192.168.50.99	403	Forbidden
+      2 192.168.50.99	200	OK
+      1 192.168.50.99	301	Moved Permanently
+      1 192.168.50.108	401	Unauthorized
+      1 192.168.50.108	200	OK
+
+=== CMD03_UA_STACK ===
+$ tshark -r lesson15_web_recon_bruteforce.pcap -Y 'http.user_agent' -T fields -e ip.src -e http.user_agent | sort | uniq -c | sort -rn
+     28 192.168.50.99	gobuster/3.6
+     12 192.168.50.108	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0
+      4 192.168.50.15	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0
+
+=== CMD04_TIMING_BASELINE ===
+$ tshark -r lesson15_web_recon_bruteforce.pcap -Y 'ip.src == 192.168.50.15 && http.request' -T fields -e frame.number -e frame.time_relative -e frame.time_delta_displayed -e http.request.method -e http.request.uri
+4	0.003000000	0.000000000	GET	/
+12	2.453000000	2.450000000	GET	/assets/style.css
+20	5.903000000	3.450000000	GET	/about
+28	9.753000000	3.850000000	GET	/contact
+
+=== CMD05_TIMING_GOBUSTER ===
+$ tshark -r lesson15_web_recon_bruteforce.pcap -Y 'ip.src == 192.168.50.99 && http.request' -T fields -e frame.number -e frame.time_relative -e frame.time_delta_displayed -e http.request.method -e http.request.uri | head -n 12
+36	12.003000000	0.000000000	GET	/secret
+44	12.043000000	0.040000000	GET	/test
+52	12.083000000	0.040000000	GET	/old
+60	12.123000000	0.040000000	GET	/v1
+68	12.163000000	0.040000000	GET	/console
+76	12.203000000	0.040000000	GET	/robots.txt
+84	12.243000000	0.040000000	GET	/db
+92	12.283000000	0.040000000	GET	/staging
+100	12.323000000	0.040000000	GET	/dev
+108	12.363000000	0.040000000	GET	/phpmyadmin
+116	12.403000000	0.040000000	GET	/admin
+124	12.443000000	0.040000000	GET	/private
+
+=== CMD06_TIMING_SPOOFED_UA ===
+$ tshark -r lesson15_web_recon_bruteforce.pcap -Y 'ip.src == 192.168.50.108 && http.request' -T fields -e frame.number -e frame.time_relative -e frame.time_delta_displayed -e http.request.method -e http.request.uri
+260	16.003000000	0.000000000	GET	/api/v1/admin
+268	16.153000000	0.150000000	GET	/api/v1/tokens
+276	16.303000000	0.150000000	GET	/api/v1/keys
+284	16.453000000	0.150000000	GET	/api/v1/users
+292	16.603000000	0.150000000	GET	/api/v1/export
+300	16.753000000	0.150000000	GET	/api/v1/secrets
+308	16.903000000	0.150000000	GET	/api/v1/config
+316	17.053000000	0.150000000	GET	/api/v1/health
+324	17.203000000	0.150000000	GET	/api/v1/internal
+332	17.353000000	0.150000000	GET	/api/v1/debug
+340	17.503000000	0.150000000	GET	/api/v1/billing
+348	17.653000000	0.150000000	GET	/api/v1/backup
+
+=== CMD07_SPOOFED_NON404 ===
+$ tshark -r lesson15_web_recon_bruteforce.pcap -Y 'ip.dst == 192.168.50.108 && http.response.code != 404' -T fields -e frame.number -e frame.time_relative -e tcp.stream -e http.response.code -e http.response.phrase -e http.content_length
+285	16.456000000	35	401	Unauthorized	33
+317	17.056000000	39	200	OK	38
+
+=== CMD08_GOBUSTER_NON404 ===
+$ tshark -r lesson15_web_recon_bruteforce.pcap -Y 'ip.dst == 192.168.50.99 && http.response.code != 404' -T fields -e frame.number -e frame.time_relative -e tcp.stream -e http.response.code -e http.response.phrase -e http.content_length
+77	12.206000000	9	200	OK	75
+117	12.406000000	14	301	Moved Permanently	16
+157	12.606000000	19	403	Forbidden	39
+197	12.806000000	24	403	Forbidden	28
+237	13.006000000	29	200	OK	247
+
+=== CMD09_GOBUSTER_HIT_URIS ===
+$ tshark -r lesson15_web_recon_bruteforce.pcap -Y 'ip.src == 192.168.50.99 && http.request.uri matches "(robots|admin|config|htaccess|backup)"' -T fields -e frame.number -e tcp.stream -e http.request.method -e http.request.uri
+76	9	GET	/robots.txt
+108	13	GET	/phpmyadmin
+116	14	GET	/admin
+156	19	GET	/config/
+196	24	GET	/.htaccess
+236	29	GET	/backup-2026/db_dump.sql
+
+=== CMD10_FOLLOW_ROBOTS ===
+$ tshark -r lesson15_web_recon_bruteforce.pcap -q -z follow,tcp,ascii,9
+
+===================================================================
+Follow: tcp,ascii
+Filter: tcp.stream eq 9
+Node 0: 192.168.50.99:52005
+Node 1: 192.168.50.10:80
+118
+GET /robots.txt HTTP/1.1
+Host: intranet.ecacademy.local
+User-Agent: gobuster/3.6
+Accept: */*
+Connection: close
+
+
+	196
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: text/plain; charset=utf-8
+Content-Length: 75
+Connection: close
+
+User-agent: *
+Disallow: /admin/
+Disallow: /backup-2026/
+Disallow: /config/
+
+===================================================================
+
+=== CMD11_FOLLOW_DB_DUMP ===
+$ tshark -r lesson15_web_recon_bruteforce.pcap -q -z follow,tcp,ascii,29
+
+===================================================================
+Follow: tcp,ascii
+Filter: tcp.stream eq 29
+Node 0: 192.168.50.99:52025
+Node 1: 192.168.50.10:80
+131
+GET /backup-2026/db_dump.sql HTTP/1.1
+Host: intranet.ecacademy.local
+User-Agent: gobuster/3.6
+Accept: */*
+Connection: close
+
+
+	369
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: text/plain; charset=utf-8
+Content-Length: 247
+Connection: close
+
+-- EC Academy Lab Synthetic DB Dump
+CREATE TABLE users (id INT, username VARCHAR(32), role VARCHAR(16));
+INSERT INTO users VALUES (1, 'lab_admin', 'superadmin');
+INSERT INTO users VALUES (2, 'svc_backup', 'operator');
+-- End of synthetic lab dump
+
+===================================================================
+
+=== CMD12_FOLLOW_API_HEALTH ===
+$ tshark -r lesson15_web_recon_bruteforce.pcap -q -z follow,tcp,ascii,39
+
+===================================================================
+Follow: tcp,ascii
+Filter: tcp.stream eq 39
+Node 0: 192.168.50.108:53007
+Node 1: 192.168.50.10:80
+186
+GET /api/v1/health HTTP/1.1
+Host: intranet.ecacademy.local
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0
+Accept: */*
+Connection: close
+
+
+	159
+HTTP/1.1 200 OK
+Server: nginx/1.24.0
+Content-Type: text/plain; charset=utf-8
+Content-Length: 38
+Connection: close
+
+{"status":"healthy","version":"2.4.1"}
+===================================================================
+

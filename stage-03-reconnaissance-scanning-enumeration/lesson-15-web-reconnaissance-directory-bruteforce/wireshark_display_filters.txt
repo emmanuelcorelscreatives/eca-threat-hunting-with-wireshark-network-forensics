@@ -1,0 +1,26 @@
+# Lesson 15: Wireshark Display Filters — Web Reconnaissance & Directory Brute-Forcing
+# Emmanuel Corels Academy
+
+# All HTTP responses (for status code analysis)
+http.response.code
+
+# All HTTP requests with User-Agent header
+http.user_agent
+
+# Baseline workstation HTTP requests (human pacing)
+ip.src == 192.168.50.15 && http.request
+
+# Gobuster directory brute-force requests (40ms pacing)
+ip.src == 192.168.50.99 && http.request
+
+# Chrome-spoofed API fuzzer requests (150ms pacing)
+ip.src == 192.168.50.108 && http.request
+
+# Strip 404 noise to isolate buried 200 / 301 / 401 / 403 hits
+ip.dst == 192.168.50.99 && http.response.code != 404
+ip.dst == 192.168.50.108 && http.response.code != 404
+
+# Follow critical exposed TCP streams
+tcp.stream == 9
+tcp.stream == 29
+tcp.stream == 39
