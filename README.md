@@ -1,5 +1,8 @@
 # Threat Hunting & Network Forensics with Wireshark Mastery
 
+> **Copy-Pasteable Filters, TShark Commands & Line-by-Line Analysis Guide:** Read [COMMANDS_AND_CODE_GUIDE.md](./COMMANDS_AND_CODE_GUIDE.md) for every exact BPF filter, Wireshark display filter, `tshark` command, and protocol explanation across all 8 stages (44 lessons) so you never have to retype filters from video.
+
+
 **Instructor:** Emmanuel Corels · **Emmanuel Corels Academy** · [www.emmanuelcorels.com](https://www.emmanuelcorels.com)
 
 *Beginner-to-Advanced Packet Analysis, Attack Pattern Recognition, C2 Detection, Lateral Movement & Real-World SOC Incident Response*
